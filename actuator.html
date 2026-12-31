@@ -6,7 +6,7 @@
   <title>9:1 cycloidal actuator, by Dominic Nguyen</title>
   <meta name="description" content="A motor, gearbox and driver in one joint, designed for the knees and hips of the next Grass.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/actuator.html">
-  <meta name="theme-color" content="#121314">
+  <meta name="theme-color" content="#17181a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="9:1 cycloidal actuator, by Dominic Nguyen">
   <meta property="og:description" content="A motor, gearbox and driver in one joint, designed for the knees and hips of the next Grass.">
@@ -21,87 +21,94 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="me" href="index.html">Dominic Nguyen</a>
-    <nav aria-label="Main">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
       <ul>
-        <li><a href="index.html#projects">Projects</a></li>
-        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
       </ul>
     </nav>
   </header>
-  <main id="main">
-    <section class="hero">
-      <div class="hero-head">
-        <h1>9:1 cycloidal actuator</h1>
-        <p>A motor, gearbox and driver in one joint, designed for the knees and hips of the next Grass.</p>
+  <main id="main" class="wrap">
+    <article class="story">
+      <h1>9:1 cycloidal actuator</h1>
+      <p class="meta">2026, solo</p>
+      <div class="part-view">
+        <div class="stand" style="--size: 780px">
+          <img src="assets/machines/actuator.webp" srcset="assets/machines/actuator-s.webp 560w, assets/machines/actuator.webp 771w" sizes="(max-width: 860px) 90vw, 780px" width="771" height="365" alt="Actuator pulled apart along its axis to show each part">
+          <ul class="parts">
+            <li class="u" style="--x: 8%; --y: 42%; --t: 19.9cqw; --reach: 110px"><span>Housing</span></li>
+            <li class="u" style="--x: 43%; --y: 30%; --t: 14.2cqw; --reach: 80px"><span>Stator</span></li>
+            <li class="d" style="--x: 56%; --y: 58%; --t: 27.5cqw; --reach: 120px"><span>Cycloidal stage</span></li>
+            <li class="u" style="--x: 70%; --y: 24%; --t: 11.4cqw; --reach: 75px"><span>Rotor</span></li>
+            <li class="d" style="--x: 94%; --y: 50%; --t: 23.7cqw; --reach: 150px"><span>Motor driver</span></li>
+          </ul>
+        </div>
       </div>
-      <div class="machine" style="--size: 980px">
-        <div class="stand"><img src="assets/machines/actuator.webp" srcset="assets/machines/actuator-s.webp 560w, assets/machines/actuator.webp 771w" sizes="(max-width: 860px) 90vw, 980px" width="771" height="365" alt="Actuator pulled apart along its axis to show each part">
-        <ul class="parts">
-          <li class="l" style="--x: 8%; --y: 42%; --t: 19.9cqw; --reach: 60px"><span>Housing</span></li>
-          <li class="u" style="--x: 43%; --y: 30%; --t: 14.2cqw; --reach: 95px"><span>Stator</span></li>
-          <li class="d" style="--x: 56%; --y: 58%; --t: 27.5cqw; --reach: 110px"><span>Cycloidal stage</span></li>
-          <li class="u" style="--x: 70%; --y: 24%; --t: 11.4cqw; --reach: 75px"><span>Rotor</span></li>
-          <li class="d" style="--x: 94%; --y: 50%; --t: 23.7cqw; --reach: 140px"><span>Motor driver</span></li>
-        </ul></div>
-      </div>
-    </section>
-    <section class="credit"><p>A solo project, started in 2026 and still in progress. The design is finished and the rotor and discs are being machined. Assembly and testing come next.</p></section>
+      <p class="lead">A motor, gearbox and driver in one joint, designed for the knees and hips of the next Grass.</p>
+      <p>A solo project, started in 2026 and still in progress. The design is finished and the rotor and discs are being machined. Assembly and testing come next.</p>
 
-    <section class="find">
-      <div class="say">
-        <h2>Nine turns in, one turn out</h2>
-        <p>The yellow shaft sits off centre, so turning it pushes the white disc around inside a ring of fixed pins. Each full turn moves the disc back by just one lobe. With nine lobes, nine turns of the motor make one turn of the joint.</p><p>Drag the drive to turn it yourself.</p>
-      </div>
-      <div class="drive"><svg id="drive" viewBox="-212 -212 424 424" role="img" aria-label="Drawing of a cycloidal drive: a nine-lobed disc rolling inside a ring of ten pins, pushed around by an off-centre input shaft.">
-            <circle r="206" fill="#26282a"/>
-            <circle r="172" fill="#121314"/>
-            <g fill="#121314"><circle cx="180.70" cy="58.71" r="4.5"/><circle cx="111.68" cy="153.71" r="4.5"/><circle cx="0.00" cy="190.00" r="4.5"/><circle cx="-111.68" cy="153.71" r="4.5"/><circle cx="-180.70" cy="58.71" r="4.5"/><circle cx="-180.70" cy="-58.71" r="4.5"/><circle cx="-111.68" cy="-153.71" r="4.5"/><circle cx="-0.00" cy="-190.00" r="4.5"/><circle cx="111.68" cy="-153.71" r="4.5"/><circle cx="180.70" cy="-58.71" r="4.5"/></g>
+      <h2>Nine turns in, one turn out</h2>
+      <p>The yellow shaft sits off centre, so turning it pushes the white disc around inside a ring of fixed pins. Each full turn moves the disc back by just one lobe. With nine lobes, nine turns of the motor make one turn of the joint.</p>
+      <div class="show">
+        <div class="drive">
+          <svg id="drive" viewBox="-212 -212 424 424" role="img" aria-label="Drawing of a cycloidal drive: a nine-lobed disc rolling inside a ring of ten pins, pushed around by an off-centre input shaft.">
+            <circle r="206" fill="#4a4d51"/>
+            <circle r="172" fill="#161718"/>
+            <g fill="#161718"><circle cx="180.70" cy="58.71" r="4.5"/><circle cx="111.68" cy="153.71" r="4.5"/><circle cx="0.00" cy="190.00" r="4.5"/><circle cx="-111.68" cy="153.71" r="4.5"/><circle cx="-180.70" cy="58.71" r="4.5"/><circle cx="-180.70" cy="-58.71" r="4.5"/><circle cx="-111.68" cy="-153.71" r="4.5"/><circle cx="-0.00" cy="-190.00" r="4.5"/><circle cx="111.68" cy="-153.71" r="4.5"/><circle cx="180.70" cy="-58.71" r="4.5"/></g>
             <g fill="#c4c7ca"><circle cx="150.00" cy="0.00" r="13"/><circle cx="121.35" cy="88.17" r="13"/><circle cx="46.35" cy="142.66" r="13"/><circle cx="-46.35" cy="142.66" r="13"/><circle cx="-121.35" cy="88.17" r="13"/><circle cx="-150.00" cy="0.00" r="13"/><circle cx="-121.35" cy="-88.17" r="13"/><circle cx="-46.35" cy="-142.66" r="13"/><circle cx="46.35" cy="-142.66" r="13"/><circle cx="121.35" cy="-88.17" r="13"/></g>
             <g id="drive-disc" transform="translate(2.71828 0)">
               <path d="M129.0 0.0L129.3 -3.3L129.9 -6.2L130.8 -8.7L131.7 -10.8L132.6 -12.7L133.5 -14.5L134.4 -16.3L135.2 -18.1L136.0 -20.1L136.8 -22.2L137.4 -24.5L138.0 -26.9L138.4 -29.4L138.7 -32.1L138.8 -34.9L138.7 -37.8L138.4 -40.7L137.9 -43.7L137.2 -46.7L136.3 -49.6L135.1 -52.4L133.8 -55.2L132.2 -57.8L130.6 -60.2L128.8 -62.5L126.9 -64.6L124.9 -66.4L123.0 -68.1L121.0 -69.6L119.0 -70.9L117.1 -72.0L115.2 -73.0L113.4 -73.9L111.6 -74.7L109.7 -75.5L107.8 -76.4L105.8 -77.4L103.5 -78.8L101.1 -80.6L98.8 -82.9L96.9 -85.6L95.6 -88.3L94.6 -90.7L94.0 -92.9L93.4 -95.0L93.0 -96.9L92.5 -98.8L91.9 -100.8L91.3 -102.8L90.5 -104.9L89.6 -107.1L88.4 -109.3L87.1 -111.5L85.6 -113.7L83.9 -116.0L82.0 -118.1L79.9 -120.2L77.6 -122.1L75.1 -123.9L72.5 -125.6L69.8 -127.0L67.0 -128.2L64.2 -129.3L61.3 -130.1L58.5 -130.6L55.7 -131.0L53.0 -131.2L50.4 -131.2L47.9 -131.1L45.6 -130.8L43.4 -130.5L41.3 -130.0L39.4 -129.5L37.4 -129.0L35.5 -128.4L33.5 -127.8L31.3 -127.3L28.7 -126.9L25.7 -126.7L22.4 -127.0L19.2 -127.9L16.5 -129.0L14.2 -130.3L12.2 -131.6L10.5 -132.8L8.9 -134.0L7.3 -135.2L5.6 -136.3L3.8 -137.4L1.9 -138.5L-0.2 -139.6L-2.5 -140.6L-4.9 -141.4L-7.5 -142.2L-10.3 -142.8L-13.1 -143.2L-16.1 -143.4L-19.1 -143.4L-22.1 -143.2L-25.2 -142.8L-28.2 -142.2L-31.1 -141.3L-33.9 -140.3L-36.6 -139.0L-39.2 -137.7L-41.6 -136.2L-43.7 -134.6L-45.7 -132.9L-47.5 -131.2L-49.1 -129.5L-50.6 -127.8L-51.9 -126.2L-53.1 -124.5L-54.2 -122.9L-55.3 -121.2L-56.5 -119.5L-57.9 -117.6L-59.6 -115.6L-61.8 -113.6L-64.5 -111.7L-67.5 -110.3L-70.3 -109.4L-72.9 -108.9L-75.2 -108.7L-77.3 -108.5L-79.3 -108.4L-81.3 -108.2L-83.3 -108.0L-85.4 -107.7L-87.6 -107.3L-89.9 -106.8L-92.3 -106.1L-94.7 -105.2L-97.1 -104.1L-99.6 -102.8L-102.1 -101.3L-104.5 -99.5L-106.8 -97.6L-109.0 -95.5L-111.1 -93.2L-113.0 -90.8L-114.7 -88.2L-116.2 -85.6L-117.4 -83.0L-118.5 -80.3L-119.4 -77.6L-120.0 -75.0L-120.5 -72.4L-120.8 -70.0L-120.9 -67.6L-120.9 -65.4L-120.9 -63.3L-120.7 -61.3L-120.5 -59.3L-120.3 -57.3L-120.1 -55.2L-119.9 -52.9L-120.0 -50.3L-120.3 -47.3L-121.2 -44.1L-122.6 -41.1L-124.2 -38.6L-125.9 -36.6L-127.5 -34.9L-129.0 -33.4L-130.4 -32.1L-131.8 -30.7L-133.3 -29.2L-134.7 -27.6L-136.1 -25.9L-137.5 -24.0L-138.8 -22.0L-140.1 -19.7L-141.3 -17.3L-142.4 -14.7L-143.3 -11.9L-144.0 -9.1L-144.6 -6.1L-144.9 -3.1L-145.0 -0.0L-144.9 3.1L-144.6 6.1L-144.0 9.1L-143.3 11.9L-142.4 14.7L-141.3 17.3L-140.1 19.7L-138.8 22.0L-137.5 24.0L-136.1 25.9L-134.7 27.6L-133.3 29.2L-131.8 30.7L-130.4 32.1L-129.0 33.4L-127.5 34.9L-125.9 36.6L-124.2 38.6L-122.6 41.1L-121.2 44.1L-120.3 47.3L-120.0 50.3L-119.9 52.9L-120.1 55.2L-120.3 57.3L-120.5 59.3L-120.7 61.3L-120.9 63.3L-120.9 65.4L-120.9 67.6L-120.8 70.0L-120.5 72.4L-120.0 75.0L-119.4 77.6L-118.5 80.3L-117.4 83.0L-116.2 85.6L-114.7 88.2L-113.0 90.8L-111.1 93.2L-109.0 95.5L-106.8 97.6L-104.5 99.5L-102.1 101.3L-99.6 102.8L-97.1 104.1L-94.7 105.2L-92.3 106.1L-89.9 106.8L-87.6 107.3L-85.4 107.7L-83.3 108.0L-81.3 108.2L-79.3 108.4L-77.3 108.5L-75.2 108.7L-72.9 108.9L-70.3 109.4L-67.5 110.3L-64.5 111.7L-61.8 113.6L-59.6 115.6L-57.9 117.6L-56.5 119.5L-55.3 121.2L-54.2 122.9L-53.1 124.5L-51.9 126.2L-50.6 127.8L-49.1 129.5L-47.5 131.2L-45.7 132.9L-43.7 134.6L-41.6 136.2L-39.2 137.7L-36.6 139.0L-33.9 140.3L-31.1 141.3L-28.2 142.2L-25.2 142.8L-22.1 143.2L-19.1 143.4L-16.1 143.4L-13.1 143.2L-10.3 142.8L-7.5 142.2L-4.9 141.4L-2.5 140.6L-0.2 139.6L1.9 138.5L3.8 137.4L5.6 136.3L7.3 135.2L8.9 134.0L10.5 132.8L12.2 131.6L14.2 130.3L16.5 129.0L19.2 127.9L22.4 127.0L25.7 126.7L28.7 126.9L31.3 127.3L33.5 127.8L35.5 128.4L37.4 129.0L39.4 129.5L41.3 130.0L43.4 130.5L45.6 130.8L47.9 131.1L50.4 131.2L53.0 131.2L55.7 131.0L58.5 130.6L61.3 130.1L64.2 129.3L67.0 128.2L69.8 127.0L72.5 125.6L75.1 123.9L77.6 122.1L79.9 120.2L82.0 118.1L83.9 116.0L85.6 113.7L87.1 111.5L88.4 109.3L89.6 107.1L90.5 104.9L91.3 102.8L91.9 100.8L92.5 98.8L93.0 96.9L93.4 95.0L94.0 92.9L94.6 90.7L95.6 88.3L96.9 85.6L98.8 82.9L101.1 80.6L103.5 78.8L105.8 77.4L107.8 76.4L109.7 75.5L111.6 74.7L113.4 73.9L115.2 73.0L117.1 72.0L119.0 70.9L121.0 69.6L123.0 68.1L124.9 66.4L126.9 64.6L128.8 62.5L130.6 60.2L132.2 57.8L133.8 55.2L135.1 52.4L136.3 49.6L137.2 46.7L137.9 43.7L138.4 40.7L138.7 37.8L138.8 34.9L138.7 32.1L138.4 29.4L138.0 26.9L137.4 24.5L136.8 22.2L136.0 20.1L135.2 18.1L134.4 16.3L133.5 14.5L132.6 12.7L131.7 10.8L130.8 8.7L129.9 6.2L129.3 3.3Z" fill="#ececec"/>
-              <g fill="#121314"><circle cx="78.00" cy="0.00" r="17.7183"/><circle cx="39.00" cy="67.55" r="17.7183"/><circle cx="-39.00" cy="67.55" r="17.7183"/><circle cx="-78.00" cy="0.00" r="17.7183"/><circle cx="-39.00" cy="-67.55" r="17.7183"/><circle cx="39.00" cy="-67.55" r="17.7183"/></g>
+              <g fill="#161718"><circle cx="78.00" cy="0.00" r="17.7183"/><circle cx="39.00" cy="67.55" r="17.7183"/><circle cx="-39.00" cy="67.55" r="17.7183"/><circle cx="-78.00" cy="0.00" r="17.7183"/><circle cx="-39.00" cy="-67.55" r="17.7183"/><circle cx="39.00" cy="-67.55" r="17.7183"/></g>
               <circle cx="112" cy="36" r="5" fill="#6a6e73"/>
             </g>
-            <g id="drive-output" fill="#7d8085"><circle cx="78.00" cy="0.00" r="15"/><circle cx="39.00" cy="67.55" r="15"/><circle cx="-39.00" cy="67.55" r="15"/><circle cx="-78.00" cy="0.00" r="15"/><circle cx="-39.00" cy="-67.55" r="15"/><circle cx="39.00" cy="-67.55" r="15"/></g>
+            <g id="drive-output" fill="#8d9196"><circle cx="78.00" cy="0.00" r="15"/><circle cx="39.00" cy="67.55" r="15"/><circle cx="-39.00" cy="67.55" r="15"/><circle cx="-78.00" cy="0.00" r="15"/><circle cx="-39.00" cy="-67.55" r="15"/><circle cx="39.00" cy="-67.55" r="15"/></g>
             <g id="drive-input">
               <circle cx="2.71828" r="40" fill="#efb02e"/>
               <circle r="17" fill="#1b1b1b"/>
               <path d="M-5 -21h10v12h-10z" fill="#1b1b1b" transform="rotate(90)"/>
             </g>
           </svg>
-          <button type="button" id="drive-toggle">Pause</button></div>
-    </section>
-
-    <section class="find">
-      <div class="say">
-        <h2>Why 9:1</h2>
-        <p>A robot that jumps needs joints that are strong but still quick. Beyond about 10:1, extra torque costs too much speed and the leg turns sluggish. A cycloidal stage reaches 9:1 in one step, in a shorter package than a planetary gearbox.</p>
-      </div>
-      <div class="show">
-          <figure><div class="bench"><img src="assets/machines/actuator-section.webp" srcset="assets/machines/actuator-section-s.webp 560w, assets/machines/actuator-section.webp 901w" sizes="(max-width: 860px) 100vw, 60vw" width="901" height="441" alt="Cross-section of the actuator showing the shaft, discs, bearings and driver board" loading="lazy"></div><figcaption>Cut through the middle. The driver board sits in the small box underneath.</figcaption></figure>
+          <p>Drag it to turn it yourself. <button type="button" id="drive-toggle">Pause</button></p>
         </div>
-    </section>
-
-    <section class="find wide">
-      <div class="say">
-        <h2>Print the shell, machine what rolls</h2>
-        <div><p>The housing and output will be printed in carbon-fibre nylon, which is stiff and light. Early tolerance tests ruled that out for the discs, because printed surfaces would be too rough and too loose. The discs and rotor are being cut from metal instead.</p><p>When they arrive I’ll check the fit dry before printing the rest.</p></div>
       </div>
-      
-    </section>
 
-    <a class="next" href="CycloidalReducer.html">
-      <span>Next<strong>25:1 cycloidal reducer</strong></span>
-      <img src="assets/machines/reducer.webp" srcset="assets/machines/reducer-s.webp 560w, assets/machines/reducer.webp 1266w" sizes="400px" width="1266" height="1265" alt="" loading="lazy">
-    </a>
+      <h2>Why 9:1</h2>
+      <p>A robot that jumps needs joints that are strong but still quick. Beyond about 10:1, extra torque costs too much speed and the leg turns sluggish. A cycloidal stage reaches 9:1 in one step, in a shorter package than a planetary gearbox.</p>
+      <div class="show">
+        <figure><div class="stage"><img src="assets/machines/actuator-section.webp" srcset="assets/machines/actuator-section-s.webp 560w, assets/machines/actuator-section.webp 901w" sizes="(max-width: 1000px) 100vw, 1000px" width="901" height="441" alt="Cross-section of the actuator showing the shaft, discs, bearings and driver board" loading="lazy"></div><figcaption>Cut through the middle. The driver board sits in the small box underneath.</figcaption></figure>
+      </div>
+
+      <h2>Print the shell, machine what rolls</h2>
+      <p>The housing and output will be printed in carbon-fibre nylon, which is stiff and light. Early tolerance tests ruled that out for the discs, because printed surfaces would be too rough and too loose. The discs and rotor are being cut from metal instead.</p>
+      <p>When they arrive I’ll check the fit dry before printing the rest.</p>
+
+      <h2>Specs</h2>
+      <dl class="specs">
+        <div><dt>Reduction</dt><dd>9:1, single cycloidal stage</dd></div>
+        <div><dt>Housing and output</dt><dd>Printed carbon-fibre nylon (PA12)</dd></div>
+        <div><dt>Rotor and discs</dt><dd>CNC machined metal</dd></div>
+        <div><dt>Designed in</dt><dd>Onshape</dd></div>
+        <div><dt>Status</dt><dd>Rotor and discs at the machinist</dd></div>
+      </dl>
+      <nav class="around" aria-label="Other projects">
+        <a href="Biped.html"><small>Older</small>Grass, a wheeled biped</a>
+      </nav>
+    </article>
   </main>
   <footer class="end">
-    <p>&copy; 2026 Dominic Nguyen</p>
-    <ul>
-      <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-    </ul>
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
+        <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
