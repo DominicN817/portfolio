@@ -3,103 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dominic Nguyen: robotics projects</title>
-  <meta name="description" content="Robots, actuators and control systems designed and built by Dominic Nguyen, robotics engineer at Robonuchy Technologies Inc.">
+  <title>Dominic Nguyen, robotics engineer</title>
+  <meta name="description" content="Robots, actuators and gearboxes built by Dominic Nguyen, robotics engineer at Robonuchy Technologies Inc.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/">
-  <meta name="theme-color" content="#202123">
+  <meta name="theme-color" content="#121314">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Dominic Nguyen: robotics projects">
-  <meta property="og:description" content="Robots, actuators and control systems designed and built by Dominic Nguyen, robotics engineer at Robonuchy Technologies Inc.">
+  <meta property="og:title" content="Dominic Nguyen, robotics engineer">
+  <meta property="og:description" content="Robots, actuators and gearboxes built by Dominic Nguyen, robotics engineer at Robonuchy Technologies Inc.">
   <meta property="og:url" content="https://dominicn817.github.io/portfolio/">
   <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/index.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="frame">
-    <header class="rail">
-      <h1 class="name"><a href="index.html">Dominic Nguyen</a></h1>
-      <p class="rail-intro">Robotics engineer at Robonuchy Technologies Inc. Here are robots, actuators and control systems I have designed and built.</p>
-      <nav aria-label="Projects">
-        <ul class="rail-projects">
-        <li><a href="Drone.html" data-to="Drone">Trash Retrieval Drone</a></li>
-        <li><a href="Biped.html" data-to="Biped">Wheeled Bipedal Robot</a></li>
-        <li><a href="actuator.html" data-to="actuator">9:1 Internal Cycloidal Actuator</a></li>
-        <li><a href="CycloidalReducer.html" data-to="CycloidalReducer">Cycloidal Reducer</a></li>
-        <li><a href="pms.html" data-to="pms">Propulsive Mechanical Spanner</a></li>
-        <li><a href="Spider.html" data-to="Spider">4-Legged Spider Robot</a></li>
-        </ul>
-      </nav>
-      <ul class="rail-links">
-        <li><a href="#portfolio">All projects</a></li>
-        <li><a href="#contact">About me</a></li>
-        <li><a href="assets/resume.pdf">Resume</a></li>
-        <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-        <li><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
+  <header class="bar">
+    <a class="me" href="index.html">Dominic Nguyen</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
       </ul>
-    </header>
-    <main id="main">
-      <div class="tiles" id="portfolio">
-        <article class="tile wide" id="t-Drone">
-          <div><img src="assets/web/Drone.webp" srcset="assets/web/Drone-800.webp 800w, assets/web/Drone.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="1244" alt="Quadcopter with blue motor mounts and a black claw hanging underneath"></div>
-          <h2><a href="Drone.html">Trash Retrieval Drone</a></h2>
-          <p>A quadcopter that lowers a claw on a winch to pick up litter from terrain that is hard for people to reach. I designed the claw and winch, and 3D printed the parts.</p>
-          <p class="when">2025 – 2026, capstone team of six</p>
-        </article>
-        <article class="tile" id="t-Biped">
-          <div><img src="assets/web/Biped.webp" width="711" height="553" alt="Two-legged robot with wheels for feet standing on grass" loading="lazy"></div>
-          <h2><a href="Biped.html">Wheeled Bipedal Robot</a></h2>
-          <p>Grass balances on two wheels for over five minutes using cascaded PID control, and is driven over Bluetooth. I led the firmware and electrical work.</p>
-          <p class="when">2026, with Nick Yap</p>
-        </article>
-        <article class="tile" id="t-actuator">
-          <div class="sheet"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Exploded view of the actuator showing the housing, stator, cycloidal stage, rotor, back plate and driver board" loading="lazy"></div>
-          <h2><a href="actuator.html">9:1 Internal Cycloidal Actuator</a></h2>
-          <p>A compact joint with the motor, reduction stage and driver electronics in one module, designed to be the knees and hips of my next wheeled biped.</p>
-          <p class="when">2026, solo project</p>
-          <p class="status">In progress: parts at the machinist</p>
-        </article>
-        <article class="tile wide" id="t-CycloidalReducer">
-          <div><img src="assets/web/CycloidalReducer.webp" srcset="assets/web/CycloidalReducer-800.webp 800w, assets/web/CycloidalReducer.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="1244" alt="Round green 3D-printed gearbox on a hexagonal stand" loading="lazy"></div>
-          <h2><a href="CycloidalReducer.html">Cycloidal Reducer</a></h2>
-          <p>A 3D-printed 25:1 gearbox for a NEMA 23 stepper motor, measured at 89% efficiency.</p>
-          <p class="when">2025, solo project</p>
-        </article>
-        <article class="tile" id="t-pms">
-          <div><img src="assets/web/PMS.webp" srcset="assets/web/PMS-800.webp 800w, assets/web/PMS.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1243" alt="VEX robot standing on a table with its two arms folded upright" loading="lazy"></div>
-          <h2><a href="pms.html">Propulsive Mechanical Spanner</a></h2>
-          <p>A robot that folds down its own bridge to cross a gap that keeps getting wider. Built in 29 hours, it placed second of five teams.</p>
-          <p class="when">2026, Hatch VEX hackathon, team of five</p>
-        </article>
-        <article class="tile" id="t-Spider">
-          <div><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1244" alt="Small black four-legged robot with a smiling face on its screen" loading="lazy"></div>
-          <h2><a href="Spider.html">4-Legged Spider Robot</a></h2>
-          <p>A walking robot with eight servos, an ESP32 and a small screen for a face, controlled from a phone.</p>
-          <p class="when">2025, solo project</p>
-        </article>
-      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <h1>I build robots, and the mechanisms that move them.</h1>
+      <p>I’m Dominic Nguyen, a robotics engineer at Robonuchy Technologies Inc. These are things I’ve built. Pick one to see how it works.</p>
+    </section>
+    <nav class="lineup" aria-label="Machines">
+      <ul>
+          <li style="--w: 1.25"><a href="Spider.html"><span class="stand"><img src="assets/machines/spider.webp" srcset="assets/machines/spider-s.webp 560w, assets/machines/spider.webp 1302w" sizes="(max-width: 860px) 30vw, 22vw" width="1302" height="1049" alt="Four-legged robot with a smiling face on its screen"></span><span class="label">Walking spider robot</span></a></li>
+          <li style="--w: 1.75"><a href="Drone.html"><span class="stand"><img src="assets/machines/drone.webp" srcset="assets/machines/drone-s.webp 560w, assets/machines/drone.webp 1169w" sizes="(max-width: 860px) 30vw, 22vw" width="1169" height="767" alt="Quadcopter standing on white printed legs with a claw underneath"></span><span class="label">Trash retrieval drone</span></a></li>
+          <li style="--w: 1.05"><a href="Biped.html"><span class="stand"><img src="assets/machines/grass.webp" width="325" height="416" alt="Two-legged robot with wheels for feet" class="fade-feet"></span><span class="label">Grass, a wheeled biped</span></a></li>
+          <li style="--w: 0.8" class="tall"><a href="gap-crossing-robot.html"><span class="stand"><img src="assets/machines/gap-robot.webp" srcset="assets/machines/gap-robot-s.webp 560w, assets/machines/gap-robot.webp 643w" sizes="(max-width: 860px) 30vw, 22vw" width="643" height="1224" alt="Robot with two long arms folded upright and an apple strapped to its base"></span><span class="label">Gap-crossing robot</span></a></li>
+          <li style="--w: 1.6"><a href="actuator.html"><span class="stand"><img src="assets/machines/actuator.webp" srcset="assets/machines/actuator-s.webp 560w, assets/machines/actuator.webp 771w" sizes="(max-width: 860px) 30vw, 22vw" width="771" height="365" alt="Actuator pulled apart along its axis to show each part"></span><span class="label">9:1 cycloidal actuator</span></a></li>
+          <li style="--w: 1.05"><a href="CycloidalReducer.html"><span class="stand"><img src="assets/machines/reducer.webp" srcset="assets/machines/reducer-s.webp 560w, assets/machines/reducer.webp 1266w" sizes="(max-width: 860px) 30vw, 22vw" width="1266" height="1265" alt="Round green printed gearbox seen from the front"></span><span class="label">25:1 cycloidal reducer</span></a></li>
+      </ul>
+    </nav>
 
-      <section class="about" id="contact">
-        <div>
-          <h2>About me</h2>
-          <p>I am a robotics engineer at Robonuchy Technologies Inc. and a mechatronics graduate from the University of British Columbia, specializing in prototyping and controls. I have a particular passion for hardware, working with sensors, designing and troubleshooting circuitry, and doing the hands-on bench work that brings systems to life.</p>
-          <p>I am most at home when theory meets the physical world. Whether integrating microcontrollers, tuning a control loop, or building out a proof-of-concept from scratch, I enjoy every step of the process from initial schematic to a working system in my hands.</p>
-        </div>
-        <div>
-          <h2>Get in touch</h2>
-          <p>I'm open to any questions about my projects. The best way to reach me is via email.</p>
-          <p><a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
-          <a class="button" href="mailto:DominicNguyen817@gmail.com">Send me an email</a>
-          <p>Elsewhere: <a href="https://linkedin.com/in/dominicn17">LinkedIn</a>, <a href="https://instagram.com/dominicnguyn">Instagram</a>, <a href="assets/resume.pdf">resume</a></p>
-        </div>
-      </section>
-      <footer class="site-foot">&copy; 2026 Dominic Nguyen</footer>
-    </main>
-  </div>
+    <section class="index" id="projects">
+      <h2>Projects</h2>
+      <ol>
+        <li><a href="Biped.html">
+          <span class="title">Grass, a wheeled biped</span>
+          <span class="what">A two-legged robot that balances on its wheels, takes a shove and drives over Bluetooth.</span>
+          <span class="who">2026, with Nick Yap</span>
+        </a></li>
+        <li><a href="Drone.html">
+          <span class="title">Trash retrieval drone</span>
+          <span class="what">A quadcopter that lowers a claw on a winch to pick up litter from places people can’t easily reach.</span>
+          <span class="who">2025–26, team of six</span>
+        </a></li>
+        <li><a href="actuator.html">
+          <span class="title">9:1 cycloidal actuator</span>
+          <span class="what">A motor, gearbox and driver in one joint, for the legs of the next Grass. In progress.</span>
+          <span class="who">2026, solo</span>
+        </a></li>
+        <li><a href="CycloidalReducer.html">
+          <span class="title">25:1 cycloidal reducer</span>
+          <span class="what">A printed gearbox for a stepper motor, measured at 89% efficiency.</span>
+          <span class="who">2025, solo</span>
+        </a></li>
+        <li><a href="gap-crossing-robot.html">
+          <span class="title">Gap-crossing robot</span>
+          <span class="what">A robot that lowers its own arms across a gap, then drives over them.</span>
+          <span class="who">2026, team of five</span>
+        </a></li>
+        <li><a href="Spider.html">
+          <span class="title">Walking spider robot</span>
+          <span class="what">Four legs, eight servos and a face, driven from a phone.</span>
+          <span class="who">2025, solo</span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="now">
+      <div>
+        <h2>On the bench now</h2>
+        <p>Grass balances, but slack in its off-the-shelf gearmotors keeps it rocking slightly. So I’m designing a joint of my own: a 9:1 actuator with the motor, gearbox and driver in a single housing. The precision parts are at the machinist.</p>
+        <p><a href="actuator.html">See inside the actuator</a></p>
+      </div>
+      <div><img src="assets/machines/actuator-section.webp" srcset="assets/machines/actuator-section-s.webp 560w, assets/machines/actuator-section.webp 901w" sizes="(max-width: 860px) 100vw, 60vw" width="901" height="441" alt="Cross-section of the actuator showing the shaft, discs, bearings and driver board" loading="lazy"></div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <div>
+        <p class="big">I studied mechatronics at the University of British Columbia and now work as a robotics engineer at Robonuchy Technologies Inc. I like the point where theory meets hardware: choosing sensors, chasing faults through a circuit, tuning a control loop, and getting from a first schematic to something that works in my hands.</p>
+        <p class="big">If you have a question about anything here, email me at <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="end">
+    <p>&copy; 2026 Dominic Nguyen</p>
+    <ul>
+      <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+    </ul>
+  </footer>
 </body>
 </html>
