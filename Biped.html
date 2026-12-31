@@ -33,22 +33,13 @@
     <article class="story">
       <h1>Grass, a wheeled biped</h1>
       <p class="meta">2026, with Nick Yap</p>
-      <div class="part-view">
-        <div class="stand" style="--size: 360px">
-          <img src="assets/machines/grass.webp" width="325" height="416" alt="Two-legged robot with wheels for feet" class="fade-feet">
-          <ul class="parts">
-            <li class="l" style="--x: 30%; --y: 22%; --t: 28.2cqw; --reach: 130px"><span>Battery and electronics, kept high</span></li>
-            <li class="r" style="--x: 82%; --y: 38%; --t: 48.6cqw; --reach: 90px"><span>Motor wires run inside the legs</span></li>
-            <li class="l" style="--x: 66%; --y: 83%; --t: 106.2cqw; --reach: 250px"><span>Gearmotor with encoder</span></li>
-          </ul>
-        </div>
-      </div>
+      <div class="first"><img src="assets/photos/grass.webp" width="711" height="553" alt="Grass, a two-legged robot with wheels for feet, standing on a lawn in the sun"></div>
       <p class="lead">A two-legged robot that balances on its wheels, takes a shove and drives over Bluetooth. It has stayed up for more than five minutes.</p>
       <p>Built over three months in 2026 with Nick Yap. I led the firmware and electronics.</p>
 
       <h2>See it balance</h2>
       <p>Grass can stand still, drive forward and back, and recover from a push.</p>
-      <div class="show narrow"><a class="film" href="https://www.youtube.com/watch?v=TUqeZ6tmTUU"><img src="assets/photos/grass-outside.webp" width="711" height="553" alt="Grass standing on a lawn in the sun" loading="lazy"><span>Watch on YouTube</span></a></div>
+      <p class="buttons"><a class="button main" href="https://www.youtube.com/watch?v=TUqeZ6tmTUU">Watch on YouTube</a></p>
 
       <h2>Balance is one loop inside another</h2>
       <p>Grass wants to fall over, so it never stops correcting. The outer loop compares wheel speed with the speed I ask for and answers with an angle to lean. The inner loop holds that lean by setting the motor current.</p>
