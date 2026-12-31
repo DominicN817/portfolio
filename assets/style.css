@@ -15,7 +15,6 @@
   --soft: #b0b3b7;
   --rule: #3a3c40;
   --edge: clamp(20px, 4vw, 48px);
-  --studio: radial-gradient(70% 80% at 50% 55%, #82858a 0%, #5d6065 45%, #3b3d41 100%);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -64,10 +63,9 @@ h3 { font-size: 1.25rem; font-weight: 650; line-height: 1.3; }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 48px) clamp(18px, 2.4vw, 28px); }
 .tiles.all { grid-template-columns: repeat(3, 1fr); }
 .tile { position: relative; }
-.stage { display: grid; place-items: center; background: var(--studio); border-radius: 12px; overflow: hidden; }
-.tile .stage { position: relative; aspect-ratio: 16 / 10; }
-.tile .stage img { position: absolute; inset: 9%; width: 82%; height: 82%; object-fit: contain; transition: scale 0.25s; }
-.tile:hover .stage img { scale: 1.05; }
+/* Tiles have the shape of the photos, so nothing is cropped. Drawings sit on white. */
+.photo { aspect-ratio: 9 / 7; background: #fff; border-radius: 12px; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: contain; }
 .tile h3 { margin-top: 16px; }
 .tile h3 a { text-decoration: none; }
 .tile h3 a::after { content: ""; position: absolute; inset: 0; }
@@ -76,52 +74,29 @@ h3 { font-size: 1.25rem; font-weight: 650; line-height: 1.3; }
 .tile .when, .meta { color: var(--soft); font-size: 1rem; }
 .tile:focus-within { outline: 3px solid var(--text); outline-offset: 6px; border-radius: 12px; }
 .tile h3 a:focus-visible { outline: none; }
-/* Grass stood on a lawn, so the wheels fade out instead of ending in grass. */
-.fade-feet { -webkit-mask-image: linear-gradient(#000 86%, transparent 97%); mask-image: linear-gradient(#000 86%, transparent 97%); }
 .shelf-title { padding-block: clamp(24px, 4vw, 52px) clamp(24px, 3vw, 40px); }
 
 /* Project pages read top to bottom, like a build log. */
 .story { padding-top: clamp(20px, 3.4vw, 44px); }
 .story > * { max-width: 720px; margin-inline: auto; }
-.story > .show, .story > .part-view { max-width: 1000px; }
+.story > .show { max-width: 1000px; }
 .story > .show.narrow { max-width: 720px; }
+.story > .first { max-width: 900px; margin-top: clamp(28px, 4vw, 44px); }
+.first img { width: 100%; border-radius: 12px; }
 .meta { margin-top: 12px; }
 .lead { margin-top: 32px; font-size: clamp(1.1875rem, 1.7vw, 1.375rem); line-height: 1.5; }
-.part-view { margin-top: clamp(28px, 4vw, 44px); padding: clamp(40px, 5vw, 64px) var(--edge); background: var(--studio); border-radius: 12px; }
-.stand { position: relative; width: min(var(--size), 100%); margin-inline: auto; }
-.stand img { width: 100%; }
-.parts li { position: absolute; left: var(--x); top: var(--y); }
-.parts li::before { content: ""; position: absolute; left: -6px; top: -6px; width: 12px; height: 12px; border: 2px solid #fff; border-radius: 50%; background: var(--ground); }
-.parts li::after { content: ""; position: absolute; border: 0 solid #fff; }
-.parts .r::after, .parts .l::after { top: -0.5px; width: var(--reach); border-top-width: 1px; }
-.parts .r::after { left: 6px; }
-.parts .l::after { right: 6px; }
-.parts .u::after, .parts .d::after { left: -0.5px; height: var(--reach); border-left-width: 1px; }
-.parts .u::after { bottom: 6px; }
-.parts .d::after { top: 6px; }
-.parts span { position: absolute; width: max-content; max-width: 10em; font-size: 1rem; font-weight: 600; line-height: 1.3; }
-.parts .r span { left: calc(var(--reach) + 14px); translate: 0 -50%; }
-.parts .l span { right: calc(var(--reach) + 14px); translate: 0 -50%; text-align: right; }
-.parts .u span { bottom: calc(var(--reach) + 10px); translate: -50% 0; text-align: center; }
-.parts .d span { top: calc(var(--reach) + 10px); translate: -50% 0; text-align: center; }
 
 .story h2 { margin-top: clamp(52px, 6vw, 76px); }
 .story h2 + p { margin-top: 14px; }
 .story p + p { margin-top: 16px; }
 .lead + p, .meta + p { margin-top: 18px; }
+.story .after { margin-top: 28px; }
 .show { display: grid; gap: 18px; margin-top: 28px; }
-.show.two { grid-template-columns: 1fr 1fr; }
+.show.two { grid-template-columns: var(--cols); }
 .show.three { grid-template-columns: repeat(3, 1fr); }
 .show figure > img { width: 100%; border-radius: 12px; }
-.show.two figure > img, .show.three figure > img { aspect-ratio: 3 / 2; object-fit: cover; }
-.show .stage { aspect-ratio: 16 / 9; position: relative; }
-.show.two .stage { aspect-ratio: 3 / 2; }
-.show .stage img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
+.show.three figure > img { aspect-ratio: 3 / 2; object-fit: cover; }
 figcaption { margin-top: 10px; color: var(--soft); font-size: 1rem; line-height: 1.45; text-align: center; }
-.film { position: relative; display: block; }
-.film img { width: 100%; border-radius: 12px; }
-.film span { white-space: nowrap; position: absolute; left: 50%; top: 50%; translate: -50% -50%; padding: 12px 24px; border-radius: 8px; background: var(--text); color: var(--ground); font-weight: 650; }
-.film:hover span { background: #fff; }
 .loops { padding: clamp(24px, 4vw, 52px); background: var(--raised); border-radius: 12px; }
 .loops svg { width: 100%; }
 .loops text { font: 600 17px "Hanken Grotesk", system-ui, sans-serif; fill: #f1f1f0; }
@@ -149,15 +124,6 @@ figcaption { margin-top: 10px; color: var(--soft); font-size: 1rem; line-height:
   .hello { grid-template-columns: minmax(0, 1fr); }
   .drive svg { width: min(100%, 300px); }
   .tiles.all { grid-template-columns: 1fr 1fr; }
-  /* Labels become numbered dots with a key underneath. */
-  .part-view { padding-bottom: 28px; }
-  .stand { container-type: inline-size; }
-  .parts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; margin-top: 28px; counter-reset: part; }
-  .parts li { position: static; counter-increment: part; }
-  .parts li::before { content: counter(part); left: calc(var(--x) - 12px); top: var(--t); width: 24px; height: 24px; margin-top: -12px; border: 0; background: #fff; color: #17181a; font-size: 1rem; font-weight: 650; line-height: 24px; text-align: center; }
-  .parts li::after { display: none; }
-  .parts li span { position: static; translate: none; width: auto; max-width: none; text-align: left; }
-  .parts span::before { content: counter(part) ". "; }
 }
 @media (max-width: 600px) {
   .tiles, .tiles.all, .show.two, .show.three { grid-template-columns: minmax(0, 1fr); }
@@ -165,4 +131,4 @@ figcaption { margin-top: 10px; color: var(--soft); font-size: 1rem; line-height:
   .loops { overflow-x: auto; padding: 16px; }
   .loops svg { width: 560px; max-width: none; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .tile .stage img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
