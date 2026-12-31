@@ -6,7 +6,7 @@
   <title>25:1 cycloidal reducer, by Dominic Nguyen</title>
   <meta name="description" content="A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/CycloidalReducer.html">
-  <meta name="theme-color" content="#121314">
+  <meta name="theme-color" content="#17181a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="25:1 cycloidal reducer, by Dominic Nguyen">
   <meta property="og:description" content="A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.">
@@ -20,78 +20,77 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="me" href="index.html">Dominic Nguyen</a>
-    <nav aria-label="Main">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
       <ul>
-        <li><a href="index.html#projects">Projects</a></li>
-        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
       </ul>
     </nav>
   </header>
-  <main id="main">
-    <section class="hero">
-      <div class="hero-head">
-        <h1>25:1 cycloidal reducer</h1>
-        <p>A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.</p>
-      </div>
-      <div class="machine" style="--size: 620px">
-        <div class="stand"><img src="assets/machines/reducer.webp" srcset="assets/machines/reducer-s.webp 560w, assets/machines/reducer.webp 1266w" sizes="(max-width: 860px) 90vw, 620px" width="1266" height="1265" alt="Round green printed gearbox seen from the front">
-        <ul class="parts">
-          <li class="r" style="--x: 50%; --y: 49%; --t: 49.0cqw; --reach: 360px"><span>Output</span></li>
-          <li class="r" style="--x: 87%; --y: 36%; --t: 36.0cqw; --reach: 130px"><span>Printed housing</span></li>
-          <li class="l" style="--x: 24%; --y: 27%; --t: 27.0cqw; --reach: 170px"><span>Edge of the disc</span></li>
-        </ul></div>
-      </div>
-    </section>
-    <section class="credit"><p>A solo project, built over two months in 2025 for a NEMA 23 stepper motor.</p></section>
-
-    <section class="find">
-      <div class="say">
-        <h2>26 pins make 25 to 1</h2>
-        <p>An off-centre shaft rolls a lobed disc around a ring of 26 pins. Every turn of the motor moves the disc along by one lobe, so 25 turns in make one turn out. Many pins share the load at once, which keeps the gearbox small for its ratio.</p>
-      </div>
-      <div class="show">
-          <figure><div class="bench"><img src="assets/machines/reducer-front.webp" width="448" height="447" alt="Front view of the gearbox with 26 pins around a lobed disc" loading="lazy"></div><figcaption>The disc in blue, inside its ring of pins.</figcaption></figure>
+  <main id="main" class="wrap">
+    <article class="story">
+      <h1>25:1 cycloidal reducer</h1>
+      <p class="meta">2025, solo</p>
+      <div class="part-view">
+        <div class="stand" style="--size: 440px">
+          <img src="assets/machines/reducer.webp" srcset="assets/machines/reducer-s.webp 560w, assets/machines/reducer.webp 1266w" sizes="(max-width: 860px) 90vw, 440px" width="1266" height="1265" alt="Round green printed gearbox seen from the front">
+          <ul class="parts">
+            <li class="r" style="--x: 50%; --y: 49%; --t: 49.0cqw; --reach: 260px"><span>Output</span></li>
+            <li class="r" style="--x: 94%; --y: 40%; --t: 40.0cqw; --reach: 70px"><span>Printed housing</span></li>
+            <li class="l" style="--x: 24%; --y: 27%; --t: 27.0cqw; --reach: 140px"><span>Edge of the disc</span></li>
+          </ul>
         </div>
-    </section>
-
-    <section class="find">
-      <div class="say">
-        <h2>A second disc cancels the wobble</h2>
-        <p>One disc swinging off centre would shake the gearbox. A second, set half a pitch away, balances it and smooths the output.</p>
       </div>
+      <p class="lead">A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.</p>
+      <p>A solo project, built over two months in 2025 for a NEMA 23 stepper motor.</p>
+
+      <h2>26 pins make 25 to 1</h2>
+      <p>An off-centre shaft rolls a lobed disc around a ring of 26 pins. Every turn of the motor moves the disc along by one lobe, so 25 turns in make one turn out. Many pins share the load at once, which keeps the gearbox small for its ratio.</p>
       <div class="show">
-          <figure><div class="bench"><img src="assets/machines/reducer-section.webp" width="198" height="447" alt="Side section of the gearbox showing two thin discs side by side" loading="lazy"></div><figcaption>The two discs, seen from the side.</figcaption></figure>
-        </div>
-    </section>
-
-    <section class="find wide">
-      <div class="say">
-        <h2>89% efficient, and printed</h2>
-        <div><p>I compared the torque coming out with what the ratio should give. The result was 89%. Machined commercial units usually reach 90 to 95%.</p><p>Most of the loss comes from nylon spacers sliding on the pins they ride on. Grease helped noticeably, and the figure includes it.</p></div>
+        <figure><div class="stage"><img src="assets/machines/reducer-front.webp" width="448" height="447" alt="Front view of the gearbox with 26 pins around a lobed disc" loading="lazy"></div><figcaption>The disc in blue, inside its ring of pins.</figcaption></figure>
       </div>
-      
-    </section>
 
-    <section class="find wide">
-      <div class="say">
-        <h2>What I’d do differently</h2>
-        <div><p>The fit between disc and pins took several prints to get right: too tight and it binds, too loose and it has play. It’s also bigger than it needs to be. I’d replace the pins and spacers with rounded teeth printed straight into a nylon housing, and accept slightly lower efficiency.</p></div>
+      <h2>A second disc cancels the wobble</h2>
+      <p>One disc swinging off centre would shake the gearbox. A second, set half a pitch away, balances it and smooths the output.</p>
+      <div class="show">
+        <figure><div class="stage"><img src="assets/machines/reducer-section.webp" width="198" height="447" alt="Side section of the gearbox showing two thin discs side by side" loading="lazy"></div><figcaption>The two discs, seen from the side.</figcaption></figure>
       </div>
-      
-    </section>
 
-    <a class="next" href="gap-crossing-robot.html">
-      <span>Next<strong>Gap-crossing robot</strong></span>
-      <img src="assets/machines/gap-robot.webp" srcset="assets/machines/gap-robot-s.webp 560w, assets/machines/gap-robot.webp 643w" sizes="400px" width="643" height="1224" alt="" loading="lazy">
-    </a>
+      <h2>89% efficient, and printed</h2>
+      <p>I compared the torque coming out with what the ratio should give. The result was 89%. Machined commercial units usually reach 90 to 95%.</p>
+      <p>Most of the loss comes from nylon spacers sliding on the pins they ride on. Grease helped noticeably, and the figure includes it.</p>
+
+      <h2>What I’d do differently</h2>
+      <p>The fit between disc and pins took several prints to get right: too tight and it binds, too loose and it has play. It’s also bigger than it needs to be. I’d replace the pins and spacers with rounded teeth printed straight into a nylon housing, and accept slightly lower efficiency.</p>
+
+      <h2>Specs</h2>
+      <dl class="specs">
+        <div><dt>Reduction</dt><dd>25:1</dd></div>
+        <div><dt>Efficiency</dt><dd>89%, greased</dd></div>
+        <div><dt>Discs</dt><dd>Two, half a pitch apart</dd></div>
+        <div><dt>Motor</dt><dd>NEMA 23 stepper</dd></div>
+        <div><dt>Materials</dt><dd>Printed PLA, nylon spacers, M3 bolts</dd></div>
+        <div><dt>Designed in</dt><dd>SolidWorks</dd></div>
+      </dl>
+      <nav class="around" aria-label="Other projects">
+        <a href="Drone.html"><small>Newer</small>Trash retrieval drone</a><a href="Spider.html"><small>Older</small>Walking spider robot</a>
+      </nav>
+    </article>
   </main>
   <footer class="end">
-    <p>&copy; 2026 Dominic Nguyen</p>
-    <ul>
-      <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-    </ul>
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
+        <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>

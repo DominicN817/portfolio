@@ -1,4 +1,4 @@
-// Turns the 9:1 cycloidal drive on the actuator page.
+// Turns the 9:1 cycloidal drive on the home and actuator pages.
 // One full turn of the input moves the disc and output back by a ninth of a turn.
 (function () {
   const svg = document.getElementById("drive");

@@ -6,7 +6,7 @@
   <title>Walking spider robot, by Dominic Nguyen</title>
   <meta name="description" content="Four legs, eight servos and a face, driven from a phone.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Spider.html">
-  <meta name="theme-color" content="#121314">
+  <meta name="theme-color" content="#17181a">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Walking spider robot, by Dominic Nguyen">
   <meta property="og:description" content="Four legs, eight servos and a face, driven from a phone.">
@@ -20,63 +20,72 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="me" href="index.html">Dominic Nguyen</a>
-    <nav aria-label="Main">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
       <ul>
-        <li><a href="index.html#projects">Projects</a></li>
-        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
       </ul>
     </nav>
   </header>
-  <main id="main">
-    <section class="hero">
-      <div class="hero-head">
-        <h1>Walking spider robot</h1>
-        <p>Four legs, eight servos and a face, driven from a phone.</p>
-      </div>
-      <div class="machine" style="--size: 760px">
-        <div class="stand"><img src="assets/machines/spider.webp" srcset="assets/machines/spider-s.webp 560w, assets/machines/spider.webp 1302w" sizes="(max-width: 860px) 90vw, 760px" width="1302" height="1049" alt="Four-legged robot with a smiling face on its screen">
-        <ul class="parts">
-          <li class="d" style="--x: 49%; --y: 41%; --t: 33.0cqw; --reach: 250px"><span>A screen for a face</span></li>
-          <li class="r" style="--x: 82%; --y: 33%; --t: 26.6cqw; --reach: 170px"><span>Two servos per leg</span></li>
-          <li class="l" style="--x: 8%; --y: 60%; --t: 48.3cqw; --reach: 40px"><span>Printed in PLA</span></li>
-        </ul></div>
-      </div>
-    </section>
-    <section class="credit"><p>A solo project, built over two months in 2025 to learn how to choose parts, wire them and make them walk.</p></section>
-
-    <section class="find">
-      <div class="say">
-        <h2>It bobs, and I know why</h2>
-        <p>The spider walks by swinging two opposite legs forward while the other two push. Each leg has only two joints, so its foot follows an arc instead of a straight line, and the body rises and falls with every step.</p><p>A third joint at the hip, with the foot’s path worked out by inverse kinematics, would let it glide.</p>
-      </div>
-      <div class="show">
-          <figure><div class="bench"><img src="assets/machines/spider-cad.webp" width="416" height="302" alt="CAD model of the spider without its electronics" loading="lazy"></div><figcaption>The SolidWorks model.</figcaption></figure>
+  <main id="main" class="wrap">
+    <article class="story">
+      <h1>Walking spider robot</h1>
+      <p class="meta">2025, solo</p>
+      <div class="part-view">
+        <div class="stand" style="--size: 560px">
+          <img src="assets/machines/spider.webp" srcset="assets/machines/spider-s.webp 560w, assets/machines/spider.webp 1302w" sizes="(max-width: 860px) 90vw, 560px" width="1302" height="1049" alt="Four-legged robot with a smiling face on its screen">
+          <ul class="parts">
+            <li class="d" style="--x: 49%; --y: 41%; --t: 33.0cqw; --reach: 210px"><span>A screen for a face</span></li>
+            <li class="r" style="--x: 82%; --y: 33%; --t: 26.6cqw; --reach: 130px"><span>Two servos per leg</span></li>
+            <li class="l" style="--x: 8%; --y: 60%; --t: 48.3cqw; --reach: 50px"><span>Printed in PLA</span></li>
+          </ul>
         </div>
-    </section>
-
-    <section class="find">
-      <div class="say">
-        <h2>What broke, and what I learned</h2>
-        <p>Later projects were better for it.</p>
       </div>
-      <dl class="fixes">
-          <div><dt>Eight servos draw a lot of current</dt><dd>I gave them their own supply from the battery. Hard stalls could still dip the voltage enough to restart the ESP32, so I’d add a current sensor.</dd></div>
-          <div><dt>Wires at the hips kept snapping</dt><dd>Each step pulled them tight. I’d design channels and strain relief into the legs from the start.</dd></div>
-        </dl>
-    </section>
+      <p class="lead">Four legs, eight servos and a face, driven from a phone.</p>
+      <p>A solo project, built over two months in 2025 to learn how to choose parts, wire them and make them walk.</p>
 
-    <a class="next" href="Biped.html">
-      <span>Next<strong>Grass, a wheeled biped</strong></span>
-      <img src="assets/machines/grass.webp" width="325" height="416" alt="" class="fade-feet" loading="lazy">
-    </a>
+      <h2>It bobs, and I know why</h2>
+      <p>The spider walks by swinging two opposite legs forward while the other two push. Each leg has only two joints, so its foot follows an arc instead of a straight line, and the body rises and falls with every step.</p>
+      <p>A third joint at the hip, with the foot’s path worked out by inverse kinematics, would let it glide.</p>
+      <div class="show">
+        <figure><div class="stage"><img src="assets/machines/spider-cad.webp" width="416" height="302" alt="CAD model of the spider without its electronics" loading="lazy"></div><figcaption>The SolidWorks model.</figcaption></figure>
+      </div>
+
+      <h2>What broke, and what I learned</h2>
+      <p>Later projects were better for it.</p>
+      <dl class="fixes">
+        <dt>Eight servos draw a lot of current</dt><dd>I gave them their own supply from the battery. Hard stalls could still dip the voltage enough to restart the ESP32, so I’d add a current sensor.</dd>
+        <dt>Wires at the hips kept snapping</dt><dd>Each step pulled them tight. I’d design channels and strain relief into the legs from the start.</dd>
+      </dl>
+
+      <h2>Specs</h2>
+      <dl class="specs">
+        <div><dt>Controller</dt><dd>ESP32</dd></div>
+        <div><dt>Servos</dt><dd>Eight SG90, through a PCA9685 driver</dd></div>
+        <div><dt>Battery</dt><dd>7.4 V, two cells</dd></div>
+        <div><dt>Face</dt><dd>OLED display</dd></div>
+        <div><dt>Remote</dt><dd>Dabble phone app over Bluetooth</dd></div>
+        <div><dt>Structure</dt><dd>Printed PLA, designed in SolidWorks</dd></div>
+      </dl>
+      <nav class="around" aria-label="Other projects">
+        <a href="CycloidalReducer.html"><small>Newer</small>25:1 cycloidal reducer</a>
+      </nav>
+    </article>
   </main>
   <footer class="end">
-    <p>&copy; 2026 Dominic Nguyen</p>
-    <ul>
-      <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-    </ul>
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
+        <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
