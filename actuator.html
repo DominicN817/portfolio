@@ -33,10 +33,10 @@
   <main id="main" class="wrap">
     <article class="story">
       <h1>9:1 cycloidal actuator</h1>
-      <p class="meta">2026, solo</p>
+      <p class="meta">2026, solo, V1</p>
       <div class="first"><img src="assets/photos/actuator.webp" width="867" height="437" alt="The actuator pulled apart along its axis to show each part"></div>
       <p class="lead">A motor, gearbox and driver in one joint, designed for the knees and hips of the next Grass.</p>
-      <p>A solo project, started in 2026 and still in progress. The design is finished and the rotor and discs are being machined. Assembly and testing come next.</p>
+      <p>This is the first version, and it’s built. It showed me that the rotor was too heavy and the joint too slow, so I’ve designed <a href="metal-actuator.html">a lighter, faster V2</a>.</p>
 
       <h2>Nine turns in, one turn out</h2>
       <p>The yellow shaft sits off centre, so turning it pushes the white disc around inside a ring of fixed pins. Each full turn moves the disc back by just one lobe. With nine lobes, nine turns of the motor make one turn of the joint.</p>
@@ -70,19 +70,28 @@
       </div>
 
       <h2>Print the shell, machine what rolls</h2>
-      <p>The housing and output will be printed in carbon-fibre nylon, which is stiff and light. Early tolerance tests ruled that out for the discs, because printed surfaces would be too rough and too loose. The discs and rotor are being cut from metal instead.</p>
-      <p>When they arrive I’ll check the fit dry before printing the rest.</p>
+      <p>The housing and output are printed in carbon-fibre nylon, which is stiff and light. Early tolerance tests ruled that out for the discs, because printed surfaces would be too rough and too loose. The discs and rotor are cut from metal instead.</p>
+
+      <h2>What building it taught me</h2>
+      <dl class="fixes">
+        <dt>The rotor is far too heavy</dt>
+        <dd>I set the frameless rotor into a thick hub. That made it much heavier and larger than it needed to be, so its inertia is very high. The motor has to speed up and slow down all that extra metal every time the joint moves.</dd>
+        <dt>The joint is too slow</dt>
+        <dd>I used the stock WK8110 frameless motor, and it couldn’t turn the joint as fast as I wanted.</dd>
+      </dl>
+      <p class="after"><a href="metal-actuator.html">V2</a> is designed around what the robot needs. It has a custom motor winding for speed, and a new hub that holds the rotor with adhesive to keep it as light as possible.</p>
 
       <h2>Specs</h2>
       <dl class="specs">
         <div><dt>Reduction</dt><dd>9:1, single cycloidal stage</dd></div>
+        <div><dt>Motor</dt><dd>WK8110 frameless, stock winding</dd></div>
         <div><dt>Housing and output</dt><dd>Printed carbon-fibre nylon (PA12)</dd></div>
         <div><dt>Rotor and discs</dt><dd>CNC machined metal</dd></div>
         <div><dt>Designed in</dt><dd>Onshape</dd></div>
-        <div><dt>Status</dt><dd>Rotor and discs at the machinist</dd></div>
+        <div><dt>Status</dt><dd>Built, followed by <a href="metal-actuator.html">V2</a></dd></div>
       </dl>
       <nav class="around" aria-label="Other projects">
-        <a href="Biped.html"><small>Older</small>Grass, a wheeled biped</a>
+        <a href="metal-actuator.html"><small>Newer</small>Metal cycloidal actuator (V2)</a><a href="Biped.html"><small>Older</small>Grass, a wheeled biped</a>
       </nav>
     </article>
   </main>
