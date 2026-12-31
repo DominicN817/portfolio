@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>4-Legged Spider Bot by Dominic Nguyen</title>
+  <title>4-Legged Spider Robot, Dominic Nguyen</title>
   <meta name="description" content="A walking robot with eight servos, an ESP32 and a small screen for a face, controlled from a phone.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Spider.html">
-  <meta name="theme-color" content="#26282a">
+  <meta name="theme-color" content="#202123">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="4-Legged Spider Bot by Dominic Nguyen">
+  <meta property="og:title" content="4-Legged Spider Robot, Dominic Nguyen">
   <meta property="og:description" content="A walking robot with eight servos, an ESP32 and a small screen for a face, controlled from a phone.">
   <meta property="og:url" content="https://dominicn817.github.io/portfolio/Spider.html">
   <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/Spider.jpg">
@@ -17,130 +17,111 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/sections.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-nav on-top">
-    <nav class="wrap" aria-label="Main">
-      <a class="site-name" href="index.html">Dominic Nguyen</a>
-      <ul>
-        <li><a href="index.html#portfolio">Projects</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="assets/resume.pdf">Resume</a></li>
-        <li class="wide-only"><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
-        <li class="wide-only"><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-    <div class="title on-top">
-      <div class="wrap">
-      <h1>4-Legged Spider Bot</h1>
-      <p>Mechanical Design, Electrical, Firmware<br>Dominic Nguyen</p>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="cover"><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" width="1600" height="1244" alt="2DOF 4-Legged Spider Bot"></div>
-
-      <section class="block" id="overview">
-        <h2>Overview</h2>
-        <div class="body">
-          <div class="overview">
-            <div>
-              <p>The Spider Bot is a four-legged walking robot built to develop practical experience with electronic component selection, communication protocols, and servo-driven mechanical design. Each leg has two degrees of freedom driven by a hobby servo, giving the robot eight servos in total across all four legs.</p>
-              <p>The robot is built around an ESP32 microcontroller communicating with a sixteen-channel PWM driver over I2C, which handles all servo signals from a single chip. Power comes from a two-cell lithium polymer battery, with a dedicated power stage to supply the current demands of running all eight servos simultaneously.</p>
-              <p>The mechanical structure is fully 3D printed and was designed in SolidWorks. A small OLED display mounted on the chassis gives the robot a face, lending it the companion-robot character that motivated the project.</p>
-            </div>
-            <dl class="facts">
-              <div><dt>Year</dt><dd>2025</dd></div>
-              <div><dt>Duration</dt><dd>2 months</dd></div>
-              <div><dt>Servos</dt><dd>8x SG90</dd></div>
-              <div><dt>MCU</dt><dd>ESP32</dd></div>
-              <div><dt>Status</dt><dd>Completed</dd></div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="details">
-        <h2>Skills Used</h2>
-        <div class="body">
-          <ul class="skills">
-            <li>CAD / SolidWorks</li>
-            <li>3D Printing (PLA)</li>
-            <li>Servo Control</li>
-            <li>I2C Communication</li>
-            <li>Circuit Design (KiCad)</li>
-            <li>ESP32 Firmware</li>
-            <li>Dabble Bluetooth Control</li>
-            <li>Component Selection</li>
+  <div class="frame">
+    <header class="rail">
+      <p class="name"><a href="index.html">Dominic Nguyen</a></p>
+      <nav aria-label="Projects">
+        <ul class="rail-projects">
+        <li><a href="Drone.html" data-to="Drone">Trash Retrieval Drone</a></li>
+        <li><a href="Biped.html" data-to="Biped">Wheeled Bipedal Robot</a></li>
+        <li><a href="actuator.html" data-to="actuator">9:1 Internal Cycloidal Actuator</a></li>
+        <li><a href="CycloidalReducer.html" data-to="CycloidalReducer">Cycloidal Reducer</a></li>
+        <li><a href="pms.html" data-to="pms">Propulsive Mechanical Spanner</a></li>
+        <li><a href="Spider.html" data-to="Spider" aria-current="page">4-Legged Spider Robot</a>
+          <ul class="rail-sections">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#mechanical-design">Mechanical Design</a></li>
+            <li><a href="#electronics-and-circuit">Electronics and Circuit</a></li>
+            <li><a href="#firmware">Firmware</a></li>
+            <li><a href="#reflection">Reflection</a></li>
           </ul>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Mechanical Design</h2>
-        <div class="body">
-          <div class="pair">
-            <div class="sheet"><img src="assets/web/SpiderCAD.webp" width="527" height="355" alt="Spider Bot CAD render" class="whole" loading="lazy"></div>
-            <div><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 600px) 100vw, 430px" width="1600" height="1244" alt="Spider Bot" loading="lazy"></div>
-          </div>
-          <p>The chassis and all leg components were designed in SolidWorks and printed in PLA. The four legs attach symmetrically to the corners of a central body plate that houses the electronics. Each leg consists of a hip segment driven by the first servo and a lower limb driven by the second, giving each leg its two degrees of freedom.</p>
-          <p>The leg geometry was kept simple to make programming more tractable on a first build. Hot glue tips at the end of each foot improve grip on flat surfaces. All servo mounts use a slotted design so that horn alignment can be adjusted without reprinting parts.</p>
-          <div class="note"><strong>Design note</strong><p>Two degrees of freedom per leg was sufficient to achieve a basic alternating step pattern, but it proved to be a hard limit for smooth movement. With only hip and knee joints, each leg tip traces a simple arc rather than a straight line, causing the body to wobble with each step. A third degree of freedom at the hip would substantially improve the stepping quality in a future revision.</p></div>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Electronics and Circuit</h2>
-        <div class="body">
-          <a class="drawing-link sheet" href="assets/web/SpiderCircuit.webp" title="Open full size"><img src="assets/web/SpiderCircuit.webp" width="844" height="583" alt="Spider Bot schematic" loading="lazy"></a>
-          <p>The circuit was designed in KiCad and centres on three main components working together: the ESP32 as the brain, a PCA9685 sixteen-channel PWM driver handling all servo signals over I2C, and a 7.4V lithium ion battery as the power source.</p>
-          <div class="note"><strong>Component breakdown</strong><p>The ESP32 sends position commands to the PCA9685 over I2C, and the driver generates the corresponding PWM signals for each of the eight servos independently. A buck converter steps the battery voltage down for the logic components, while the servos draw directly from the battery through a shared power rail. An OLED display connects to the ESP32 over a second I2C bus and renders a simple face graphic on the front of the chassis.</p></div>
-          <p>The biggest electrical challenge was current. Eight hobby servos drawing stall current simultaneously can pull far more than a small battery or microcontroller pin can safely supply. Routing all servo power through a dedicated rail from the battery, separate from the logic supply, kept the ESP32 and PCA9685 isolated from the servo current spikes. Managing wire tension from the body to the moving leg joints also required careful routing to prevent wires from binding or pulling at the connectors during movement.</p>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Firmware</h2>
-        <div class="body">
-          <p>The firmware runs on the ESP32 using the Arduino framework. Each servo position is set by writing a target angle to the PCA9685 over I2C, which the driver converts into the appropriate pulse width for that channel. Servo positions for each leg are stored as angle pairs and interpolated smoothly to avoid sharp current spikes from sudden position jumps.</p>
-          <p>Walking uses a simple alternating pattern where two diagonally opposite legs swing forward while the other two push against the ground. This keeps the robot stable with at least two legs on the ground at any point in the cycle. Step timing is handled by a software timer loop on the ESP32, with each phase held for a fixed duration tuned manually to achieve stable forward movement.</p>
-          <p>Control is handled wirelessly through the Dabble app, which communicates with the ESP32 over Bluetooth. Dabble provides a virtual gamepad interface on a smartphone that maps directly to movement commands on the robot, allowing forward, backward, and turning inputs without any custom UI development. The ESP32 receives these commands and translates them into the appropriate step phase for the servos.</p>
-          <div class="note"><strong>Wire tension</strong><p>A recurring issue during testing was wire tension at the hip joints. As each leg swept through its full range of motion, the servo wires running from the body to the lower joints would pull taut and eventually snap under the repeated stress. This required resoldering connections mid-testing and highlighted the need to design dedicated wire routing and strain relief directly into the printed parts from the start, rather than managing cable runs as an afterthought.</p></div>
-        </div>
-      </section>
-
-      <section class="block" id="process">
-        <h2>Reflection</h2>
-        <div class="body">
-          <h3>What Went Well</h3>
-          <p>The I2C communication between the ESP32 and PCA9685 worked reliably from the first test, and the PWM driver made managing eight servos from a single microcontroller straightforward. The mechanical design printed cleanly and assembled without major fitting issues. The project succeeded in its primary goal of building practical experience with electronic component selection, communication protocols, and servo-driven systems, all skills that directly informed later projects.</p>
-          <h3>Challenges</h3>
-          <p>Drawing enough current for all eight servos was the most persistent problem. Even with a dedicated servo power rail, stall events during steps caused voltage sags that occasionally reset the ESP32. Wire tension at the hip joints was a more damaging issue as repeated leg movement would pull the servo wires until they snapped, requiring servo replacements or resoldering. Finally, the two degree of freedom leg arrangement was insufficient for smooth movement, and the body bobbed visibly with each step because the leg tips traced an arc rather than a straight-line path.</p>
-          <h3>What I Would Do Differently</h3>
-          <p>With my new knowledge of inverse kinematics, I would add a third degree of freedom at the hip to allow lateral leg swing and then use IK to properly calculate a linear foot path for each leg rather than relying on a simple fixed angle sequence. Commanding each foot to trace a straight line along the ground makes the body translate smoothly instead of bobbing, and IK makes that straightforward to compute regardless of how many joints are in the chain. For wiring, designing dedicated cable channels and strain relief features into the printed leg parts from revision one would prevent the snapping issue entirely. I would also add a current sensor on the servo power rail so the firmware can detect stall conditions and respond before a voltage sag resets the board.</p>
-        </div>
-      </section>
-    </div>
-    <nav class="next" aria-label="More projects">
-      <div class="wrap">
-        <p>Next project: <a href="actuator.html">9:1 Internal Cycloidal Actuator</a></p>
-        <a href="index.html#portfolio">All projects</a>
-      </div>
-    </nav>
-  </main>
-
-  <footer class="site-foot on-top">
-    <div class="wrap">
-      <p>&copy; 2026 Dominic Nguyen</p>
-      <ul>
+        </li>
+        </ul>
+      </nav>
+      <ul class="rail-links">
+        <li><a href="index.html#portfolio">All projects</a></li>
+        <li><a href="index.html#contact">About me</a></li>
+        <li><a href="assets/resume.pdf">Resume</a></li>
         <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-        <li><a href="https://instagram.com/dominicnguyn">Instagram</a></li>
-        <li><a href="https://linkedin.com/in/dominicn17">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+        <li><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
       </ul>
-    </div>
-  </footer>
+    </header>
+    <main id="main">
+      <div class="open">
+        <h1>4-Legged Spider Robot</h1>
+        <p class="lede">A walking robot with eight servos, an ESP32 and a small screen for a face, controlled from a phone.</p>
+      </div>
+      <div class="cover"><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="1244" alt="2DOF 4-Legged Spider Bot"></div>
+      <dl class="facts">
+        <div><dt>Year</dt><dd>2025</dd></div>
+        <div><dt>Duration</dt><dd>2 months</dd></div>
+        <div><dt>Servos</dt><dd>8x SG90</dd></div>
+        <div><dt>MCU</dt><dd>ESP32</dd></div>
+        <div><dt>Status</dt><dd>Completed</dd></div>
+        <div class="all"><dt>Skills used</dt><dd>CAD / SolidWorks, 3D Printing (PLA), Servo Control, I2C Communication, Circuit Design (KiCad), ESP32 Firmware, Dabble Bluetooth Control, Component Selection</dd></div>
+      </dl>
+
+      <section class="part" id="overview">
+        <h2>Overview</h2>
+        <p>The Spider Bot is a four-legged walking robot built to develop practical experience with electronic component selection, communication protocols, and servo-driven mechanical design. Each leg has two degrees of freedom driven by a hobby servo, giving the robot eight servos in total across all four legs.</p>
+        <p>The robot is built around an ESP32 microcontroller communicating with a sixteen-channel PWM driver over I2C, which handles all servo signals from a single chip. Power comes from a two-cell lithium polymer battery, with a dedicated power stage to supply the current demands of running all eight servos simultaneously.</p>
+        <p>The mechanical structure is fully 3D printed and was designed in SolidWorks. A small OLED display mounted on the chassis gives the robot a face, lending it the companion-robot character that motivated the project.</p>
+      </section>
+
+      <section class="part" id="mechanical-design">
+        <h2>Mechanical Design</h2>
+        <div class="pair">
+          <figure><div class="shot sheet"><img src="assets/web/SpiderCAD.webp" width="527" height="355" alt="Spider Bot CAD render" class="whole" loading="lazy"></div><figcaption>Spider Bot CAD render</figcaption></figure>
+          <figure><div class="shot"><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1244" alt="Spider Bot" loading="lazy"></div><figcaption>Spider Bot</figcaption></figure>
+        </div>
+        <p>The chassis and all leg components were designed in SolidWorks and printed in PLA. The four legs attach symmetrically to the corners of a central body plate that houses the electronics. Each leg consists of a hip segment driven by the first servo and a lower limb driven by the second, giving each leg its two degrees of freedom.</p>
+        <p>The leg geometry was kept simple to make programming more tractable on a first build. Hot glue tips at the end of each foot improve grip on flat surfaces. All servo mounts use a slotted design so that horn alignment can be adjusted without reprinting parts.</p>
+        <div class="note"><strong>Design note</strong><p>Two degrees of freedom per leg was sufficient to achieve a basic alternating step pattern, but it proved to be a hard limit for smooth movement. With only hip and knee joints, each leg tip traces a simple arc rather than a straight line, causing the body to wobble with each step. A third degree of freedom at the hip would substantially improve the stepping quality in a future revision.</p></div>
+      </section>
+
+      <section class="part" id="electronics-and-circuit">
+        <h2>Electronics and Circuit</h2>
+        <figure><a class="shot sheet" href="assets/web/SpiderCircuit.webp"><img src="assets/web/SpiderCircuit.webp" width="844" height="583" alt="Spider Bot schematic" loading="lazy"></a><figcaption>Spider Bot schematic. Select to open full size.</figcaption></figure>
+        <p>The circuit was designed in KiCad and centres on three main components working together: the ESP32 as the brain, a PCA9685 sixteen-channel PWM driver handling all servo signals over I2C, and a 7.4V lithium ion battery as the power source.</p>
+        <div class="note"><strong>Component breakdown</strong><p>The ESP32 sends position commands to the PCA9685 over I2C, and the driver generates the corresponding PWM signals for each of the eight servos independently. A buck converter steps the battery voltage down for the logic components, while the servos draw directly from the battery through a shared power rail. An OLED display connects to the ESP32 over a second I2C bus and renders a simple face graphic on the front of the chassis.</p></div>
+        <p>The biggest electrical challenge was current. Eight hobby servos drawing stall current simultaneously can pull far more than a small battery or microcontroller pin can safely supply. Routing all servo power through a dedicated rail from the battery, separate from the logic supply, kept the ESP32 and PCA9685 isolated from the servo current spikes. Managing wire tension from the body to the moving leg joints also required careful routing to prevent wires from binding or pulling at the connectors during movement.</p>
+      </section>
+
+      <section class="part" id="firmware">
+        <h2>Firmware</h2>
+        <p>The firmware runs on the ESP32 using the Arduino framework. Each servo position is set by writing a target angle to the PCA9685 over I2C, which the driver converts into the appropriate pulse width for that channel. Servo positions for each leg are stored as angle pairs and interpolated smoothly to avoid sharp current spikes from sudden position jumps.</p>
+        <p>Walking uses a simple alternating pattern where two diagonally opposite legs swing forward while the other two push against the ground. This keeps the robot stable with at least two legs on the ground at any point in the cycle. Step timing is handled by a software timer loop on the ESP32, with each phase held for a fixed duration tuned manually to achieve stable forward movement.</p>
+        <p>Control is handled wirelessly through the Dabble app, which communicates with the ESP32 over Bluetooth. Dabble provides a virtual gamepad interface on a smartphone that maps directly to movement commands on the robot, allowing forward, backward, and turning inputs without any custom UI development. The ESP32 receives these commands and translates them into the appropriate step phase for the servos.</p>
+        <div class="note"><strong>Wire tension</strong><p>A recurring issue during testing was wire tension at the hip joints. As each leg swept through its full range of motion, the servo wires running from the body to the lower joints would pull taut and eventually snap under the repeated stress. This required resoldering connections mid-testing and highlighted the need to design dedicated wire routing and strain relief directly into the printed parts from the start, rather than managing cable runs as an afterthought.</p></div>
+      </section>
+
+      <section class="part" id="reflection">
+        <h2>Reflection</h2>
+        <div class="reflect"><h3>What Went Well</h3><p>The I2C communication between the ESP32 and PCA9685 worked reliably from the first test, and the PWM driver made managing eight servos from a single microcontroller straightforward. The mechanical design printed cleanly and assembled without major fitting issues. The project succeeded in its primary goal of building practical experience with electronic component selection, communication protocols, and servo-driven systems, all skills that directly informed later projects.</p></div>
+        <div class="reflect"><h3>Challenges</h3><p>Drawing enough current for all eight servos was the most persistent problem. Even with a dedicated servo power rail, stall events during steps caused voltage sags that occasionally reset the ESP32. Wire tension at the hip joints was a more damaging issue as repeated leg movement would pull the servo wires until they snapped, requiring servo replacements or resoldering. Finally, the two degree of freedom leg arrangement was insufficient for smooth movement, and the body bobbed visibly with each step because the leg tips traced an arc rather than a straight-line path.</p></div>
+        <div class="reflect"><h3>What I Would Do Differently</h3><p>With my new knowledge of inverse kinematics, I would add a third degree of freedom at the hip to allow lateral leg swing and then use IK to properly calculate a linear foot path for each leg rather than relying on a simple fixed angle sequence. Commanding each foot to trace a straight line along the ground makes the body translate smoothly instead of bobbing, and IK makes that straightforward to compute regardless of how many joints are in the chain. For wiring, designing dedicated cable channels and strain relief features into the printed leg parts from revision one would prevent the snapping issue entirely. I would also add a current sensor on the servo power rail so the firmware can detect stall conditions and respond before a voltage sag resets the board.</p></div>
+      </section>
+
+      <section class="more">
+        <h2>More projects</h2>
+        <div class="tiles">
+        <article class="tile" id="t-Drone">
+          <div><img src="assets/web/Drone.webp" srcset="assets/web/Drone-800.webp 800w, assets/web/Drone.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1244" alt="Quadcopter with blue motor mounts and a black claw hanging underneath" loading="lazy"></div>
+          <h2><a href="Drone.html">Trash Retrieval Drone</a></h2>
+        </article>
+        <article class="tile" id="t-Biped">
+          <div><img src="assets/web/Biped.webp" width="711" height="553" alt="Two-legged robot with wheels for feet standing on grass" loading="lazy"></div>
+          <h2><a href="Biped.html">Wheeled Bipedal Robot</a></h2>
+        </article>
+        </div>
+      </section>
+      <footer class="site-foot">&copy; 2026 Dominic Nguyen</footer>
+    </main>
+  </div>
 </body>
 </html>
