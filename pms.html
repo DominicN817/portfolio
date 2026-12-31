@@ -6,6 +6,7 @@
   <title>Propulsive Mechanical Spanner, Dominic Nguyen</title>
   <meta name="description" content="A robot that folds down its own bridge to cross a gap that keeps getting wider. Built in 29 hours, it placed second of five teams.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/pms.html">
+  <meta name="theme-color" content="#22330f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Propulsive Mechanical Spanner, Dominic Nguyen">
   <meta property="og:description" content="A robot that folds down its own bridge to cross a gap that keeps getting wider. Built in 29 hours, it placed second of five teams.">
@@ -138,8 +139,8 @@
         <div class="body">
           <p>We eliminated ideas based on feasibility with the parts on hand, most notably cutting Topple Bot since no chain drive components were available in the VEX kit. Before committing to Wiper Bridge, we checked motor torque and confirmed the ultrasonic range sensor could reliably detect the far table edge.</p>
           <div class="pair">
-            <img src="assets/web/TorqueTest.webp" srcset="assets/web/TorqueTest-800.webp 800w, assets/web/TorqueTest.webp 1600w" sizes="(max-width: 600px) 100vw, 430px" width="1600" height="1157" alt="Checking motor torque on a VEX bracket" loading="lazy">
-            <img src="assets/web/SensorTest.webp" width="389" height="281" alt="Testing the ultrasonic range sensor against the VEX brain" loading="lazy">
+            <div><img src="assets/web/TorqueTest.webp" srcset="assets/web/TorqueTest-800.webp 800w, assets/web/TorqueTest.webp 1600w" sizes="(max-width: 600px) 100vw, 430px" width="1600" height="1157" alt="Checking motor torque on a VEX bracket" loading="lazy"></div>
+            <div><img src="assets/web/SensorTest.webp" width="389" height="281" alt="Testing the ultrasonic range sensor against the VEX brain" loading="lazy"></div>
           </div>
           <p>The team unanimously agreed to proceed with the Wiper Bridge concept.</p>
         </div>
@@ -149,8 +150,8 @@
         <h2>Planning &amp; Sub-Assembly Development</h2>
         <div class="body">
           <div class="pair">
-            <img src="assets/web/Sketch.webp" width="366" height="538" alt="Detailed whiteboard sketch of the Wiper Bridge mechanism" class="whole" loading="lazy">
-            <img src="assets/web/Payload.webp" srcset="assets/web/Payload-800.webp 800w, assets/web/Payload.webp 1536w" sizes="(max-width: 600px) 100vw, 430px" width="1536" height="2048" alt="Payload test with an apple strapped to the base" loading="lazy">
+            <div><img src="assets/web/Sketch.webp" width="366" height="538" alt="Detailed whiteboard sketch of the Wiper Bridge mechanism" class="whole" loading="lazy"></div>
+            <div><img src="assets/web/Payload.webp" srcset="assets/web/Payload-800.webp 800w, assets/web/Payload.webp 1536w" sizes="(max-width: 600px) 100vw, 430px" width="1536" height="2048" alt="Payload test with an apple strapped to the base" loading="lazy"></div>
           </div>
           <p>The mechanical breakdown split the build into front and rear arm sub-assemblies and a central chassis, while the software plan was written out as a state sequence before it was ever built in VEXcode:</p>
           <div class="note"><strong>Planned sequence</strong><p>On a push-button press, the rear arm goes down, driving until its limit switch releases. The rear motor stops. The front arms go down, and all motors drive forward until the ultrasonic sensor detects the far table and bumper. All motors brake, and all arms return to upright to finish the run.</p></div>
@@ -163,9 +164,9 @@
           <div class="picture-full small"><img src="assets/web/Rotating-Mechanism.webp" width="446" height="530" alt="Close-up of the arm rotator gear assembly" loading="lazy"></div>
           <p>The arm rotator went through several rounds of gear-ratio testing to balance arm speed against the torque needed to lift and lower a loaded arm.</p>
           <div class="trio">
-            <img src="assets/web/Deploy1.webp" srcset="assets/web/Deploy1-800.webp 800w, assets/web/Deploy1.webp 1496w" sizes="(max-width: 600px) 100vw, 430px" width="1496" height="1000" alt="Early full-mechanism test, arm one" loading="lazy">
-            <img src="assets/web/Deploy2.webp" srcset="assets/web/Deploy2-800.webp 800w, assets/web/Deploy2.webp 1500w" sizes="(max-width: 600px) 100vw, 430px" width="1500" height="1000" alt="Early full-mechanism test, arm two" loading="lazy">
-            <img src="assets/web/Deploy3.webp" srcset="assets/web/Deploy3-800.webp 800w, assets/web/Deploy3.webp 1519w" sizes="(max-width: 600px) 100vw, 430px" width="1519" height="1000" alt="Early full-mechanism test, arm three" loading="lazy">
+            <div><img src="assets/web/Deploy1.webp" srcset="assets/web/Deploy1-800.webp 800w, assets/web/Deploy1.webp 1496w" sizes="(max-width: 600px) 100vw, 430px" width="1496" height="1000" alt="Early full-mechanism test, arm one" loading="lazy"></div>
+            <div><img src="assets/web/Deploy2.webp" srcset="assets/web/Deploy2-800.webp 800w, assets/web/Deploy2.webp 1500w" sizes="(max-width: 600px) 100vw, 430px" width="1500" height="1000" alt="Early full-mechanism test, arm two" loading="lazy"></div>
+            <div><img src="assets/web/Deploy3.webp" srcset="assets/web/Deploy3-800.webp 800w, assets/web/Deploy3.webp 1519w" sizes="(max-width: 600px) 100vw, 430px" width="1519" height="1000" alt="Early full-mechanism test, arm three" loading="lazy"></div>
           </div>
           <p>This produced a successful run-through with no gap and the switches pressed manually, confirming the mechanism itself worked before wiring in autonomous sensing.</p>
         </div>
@@ -184,8 +185,8 @@
               </tbody>
             </table></div>
           <div class="pair">
-            <img src="assets/web/2Motors.webp" width="772" height="505" alt="Rear arm drive shaft with dual motors" loading="lazy">
-            <img src="assets/web/ReplacementPart.webp" width="986" height="550" alt="Custom fabricated replacement parts" class="whole" loading="lazy">
+            <div><img src="assets/web/2Motors.webp" width="772" height="505" alt="Rear arm drive shaft with dual motors" loading="lazy"></div>
+            <div><img src="assets/web/ReplacementPart.webp" width="986" height="550" alt="Custom fabricated replacement parts" class="whole" loading="lazy"></div>
           </div>
           <div class="table-wrap"><table>
               <thead><tr><th scope="col">Issue</th><th scope="col">Root Cause</th><th scope="col">Solution</th></tr></thead>
@@ -195,8 +196,8 @@
               </tbody>
             </table></div>
           <div class="pair">
-            <img src="assets/web/Standoff.webp" srcset="assets/web/Standoff-800.webp 800w, assets/web/Standoff.webp 1138w" sizes="(max-width: 600px) 100vw, 430px" width="1138" height="617" alt="Mechanical stop added to prevent arm overshoot" loading="lazy">
-            <img src="assets/web/Bumper.webp" srcset="assets/web/Bumper-800.webp 800w, assets/web/Bumper.webp 1138w" sizes="(max-width: 600px) 100vw, 430px" width="1138" height="629" alt="Skid and bumper added in place of free-spinning wheel" loading="lazy">
+            <div><img src="assets/web/Standoff.webp" srcset="assets/web/Standoff-800.webp 800w, assets/web/Standoff.webp 1138w" sizes="(max-width: 600px) 100vw, 430px" width="1138" height="617" alt="Mechanical stop added to prevent arm overshoot" loading="lazy"></div>
+            <div><img src="assets/web/Bumper.webp" srcset="assets/web/Bumper-800.webp 800w, assets/web/Bumper.webp 1138w" sizes="(max-width: 600px) 100vw, 430px" width="1138" height="629" alt="Skid and bumper added in place of free-spinning wheel" loading="lazy"></div>
           </div>
         </div>
       </section>

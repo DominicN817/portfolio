@@ -6,6 +6,7 @@
   <title>Cycloidal Reducer by Dominic Nguyen</title>
   <meta name="description" content="A 3D-printed 25:1 gearbox for a NEMA 23 stepper motor, measured at 89% efficiency.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/CycloidalReducer.html">
+  <meta name="theme-color" content="#22330f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cycloidal Reducer by Dominic Nguyen">
   <meta property="og:description" content="A 3D-printed 25:1 gearbox for a NEMA 23 stepper motor, measured at 89% efficiency.">
@@ -81,7 +82,7 @@
       <section class="block">
         <h2>How a Cycloidal Drive Works</h2>
         <div class="body">
-          <div class="picture-full"><img src="assets/web/ReducerCrossCAD.webp" width="807" height="524" alt="Cycloidal gearbox cross section" loading="lazy"></div>
+          <div class="picture-full sheet"><img src="assets/web/ReducerCrossCAD.webp" width="807" height="524" alt="Cycloidal gearbox cross section" loading="lazy"></div>
           <p>A cycloidal drive reduces speed through the eccentric rolling motion of a cycloidal disc. An eccentric bearing on the input shaft causes the disc to wobble in a circular path. The outer edge of the disc is shaped as a curtate cycloid and rolls against a ring of fixed outer pins on the housing, causing the disc to rotate slowly in the opposite direction to the input. Output pins pass through holes in the disc and transfer this slow rotation to the output shaft, cancelling the wobble and producing smooth, concentric rotation.</p>
           <p>The reduction ratio is determined by the number of outer pins. With 26 pins, the disc completes one full rotation for every twenty-five rotations of the input. Because many pins are in contact with the disc simultaneously, the load is distributed across multiple contact points at once, making cycloidal drives highly compact, backdriveable, and immune to backlash.</p>
           <p>This design uses two cycloidal discs stacked and offset by half a pitch from each other. This balances the eccentric load on the input bearing, reduces vibration at high speed, and smooths the output torque by ensuring continuous engagement between the discs and the pin ring throughout the full rotation cycle.</p>
@@ -91,7 +92,7 @@
       <section class="block">
         <h2>Mechanical Design</h2>
         <div class="body">
-          <div class="picture-full"><img src="assets/web/ReducerCAD.webp" width="784" height="550" alt="Cycloidal gearbox CAD" loading="lazy"></div>
+          <div class="picture-full sheet"><img src="assets/web/ReducerCAD.webp" width="784" height="550" alt="Cycloidal gearbox CAD" loading="lazy"></div>
           <p>The gearbox was modelled in SolidWorks. The cycloidal disc profile was generated parametrically from the pin circle radius, pin radius, and eccentricity, ensuring the disc geometry rolls cleanly against the pin ring without interference or excessive clearance. All major components were designed to be printed on a standard FDM printer in PLA without supports where possible.</p>
           <div class="note"><strong>Key components</strong><p>The assembly consists of a housing with press-fit outer pins, an eccentric input shaft that mounts directly onto the stepper motor shaft, a cycloidal disc with output pin holes, an output carrier with output pins, and a pair of output shaft bearings. The eccentric bearing sits between the input shaft and the disc and is the single most tolerance-sensitive part of the assembly.</p></div>
           <p>Tolerances throughout the design were kept deliberately loose on the first print to allow for manual fit testing and iterative tightening. Clearance between the cycloidal disc and the outer pins was the primary tuning parameter: too tight and the drive binds, too loose and backlash increases. Several disc iterations were printed before a satisfactory running fit was achieved.</p>

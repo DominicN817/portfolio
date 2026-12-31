@@ -6,6 +6,7 @@
   <title>Trash Retrieval Drone by Dominic Nguyen</title>
   <meta name="description" content="A quadcopter that lowers a claw on a winch to pick up litter from terrain that is hard for people to reach. I designed the claw and winch, and 3D printed the parts.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Drone.html">
+  <meta name="theme-color" content="#22330f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Trash Retrieval Drone by Dominic Nguyen">
   <meta property="og:description" content="A quadcopter that lowers a claw on a winch to pick up litter from terrain that is hard for people to reach. I designed the claw and winch, and 3D printed the parts.">
@@ -86,8 +87,8 @@
         <h2>Claw Design &amp; Iteration</h2>
         <div class="body">
           <div class="pair">
-            <img src="assets/web/ClawV1.webp" width="363" height="323" alt="2-Prong Claw Iteration 1" class="whole" loading="lazy">
-            <img src="assets/web/ClawFinal.webp" width="653" height="515" alt="2-Prong Claw Iteration 2 (Final)" loading="lazy">
+            <div class="sheet"><img src="assets/web/ClawV1.webp" width="363" height="323" alt="2-Prong Claw Iteration 1" class="whole" loading="lazy"></div>
+            <div><img src="assets/web/ClawFinal.webp" width="653" height="515" alt="2-Prong Claw Iteration 2 (Final)" loading="lazy"></div>
           </div>
           <p>The claw went through several design generations before reaching the final prototype. Early concepts (an octopus-inspired TPU tentacle, a toothed bear claw with a flexible mesh net, a DC motor-driven crusher claw, and a worm-gear-driven 3-prong design) were each prototyped and evaluated for gripping performance, weight, and reliability. Each design revealed a new failure mode that shaped the next iteration.</p>
           <p>The first iteration of the 2-prong claw used a parallelogram linkage to keep the hands parallel throughout the closing motion, and concave hand profiles to grip tipped-over cylinders like cans and bottles. While effective in isolation, the mechanism was too heavy and oversized for the drone's payload budget.</p>
@@ -110,8 +111,8 @@
         <h2>3D Printing &amp; Drone Hardware</h2>
         <div class="body">
           <div class="pair">
-            <img src="assets/web/CantAngles.webp" width="464" height="188" alt="Canted motor mounts at 5°, 10°, and 15°" class="whole" loading="lazy">
-            <img src="assets/web/DroneFinal.webp" srcset="assets/web/DroneFinal-800.webp 800w, assets/web/DroneFinal.webp 1169w" sizes="(max-width: 600px) 100vw, 430px" width="1169" height="877" alt="Final drone assembly" loading="lazy">
+            <div><img src="assets/web/CantAngles.webp" width="464" height="188" alt="Canted motor mounts at 5°, 10°, and 15°" class="whole" loading="lazy"></div>
+            <div><img src="assets/web/DroneFinal.webp" srcset="assets/web/DroneFinal-800.webp 800w, assets/web/DroneFinal.webp 1169w" sizes="(max-width: 600px) 100vw, 430px" width="1169" height="877" alt="Final drone assembly" loading="lazy"></div>
           </div>
           <p>Nearly every structural part on both drone platforms was 3D printed, making me the production bottleneck and the person most directly responsible for translating design decisions into physical hardware. Parts included the frame plates, landing gear legs, motor mounts, canted motor mounts (iterated at 5°, 10°, and 15°), the winch body, and all claw components. These were printed in either PLA for rigid structure or TPU for flexible gripping elements in earlier claw concepts.</p>
           <p>The canted motor mounts were a focused effort to redirect propeller downdraft away from the centre of the drone, where the claw hangs. Analysis and empirical testing of three cant angles showed that 10° provided the best balance between downdraft deflection and the thrust loss caused by tilting the motors. The 10° mounts were used on the final large-format drone.</p>
