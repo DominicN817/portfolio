@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metal cycloidal actuator, by Dominic Nguyen</title>
+  <meta name="description" content="The second version of my robot joint: lighter, faster and mostly aluminum. Designed in CAD, not built yet.">
+  <link rel="canonical" href="https://dominicn817.github.io/portfolio/metal-actuator.html">
+  <meta name="theme-color" content="#17181a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Metal cycloidal actuator, by Dominic Nguyen">
+  <meta property="og:description" content="The second version of my robot joint: lighter, faster and mostly aluminum. Designed in CAD, not built yet.">
+  <meta property="og:url" content="https://dominicn817.github.io/portfolio/metal-actuator.html">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/metal-actuator.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article class="story">
+      <h1>Metal cycloidal actuator</h1>
+      <p class="meta">2026, solo, V2</p>
+      <div class="first"><img src="assets/photos/metal-actuator.webp" srcset="assets/photos/metal-actuator-s.webp 800w, assets/photos/metal-actuator.webp 1600w" sizes="(max-width: 980px) 92vw, 900px" width="1600" height="1244" alt="CAD picture of the actuator: a black round case with an orange housing and a silver output plate on top"></div>
+      <p class="lead">The second version of my robot joint: lighter, faster and mostly aluminum. Designed in CAD, not built yet.</p>
+      <p>It puts a frameless motor, an 8:1 gearbox and a motor controller in one 102 mm cylinder. Four of them will drive the hips and knees of my <a href="jumping-biped.html">jumping bipedal robot</a>.</p>
+      <p>The CAD is on its seventh revision. No metal parts have been ordered, and a hand-turned PLA copy of the gearbox is at its first test prints. Every picture here is CAD, and every performance figure is calculated or simulated.</p>
+
+      <h2>What V1 taught me</h2>
+      <p>I built the <a href="actuator.html">9:1 actuator</a> first. Its rotor sat in a thick hub that made the rotor far too heavy, and the stock motor winding made the joint too slow.</p>
+      <p>V2 glues the bare rotor ring to a thin aluminum hub, 1.6 mm thick with eight windows cut through it. It’s also designed around a custom winding, about 75 rpm per volt instead of 24. In simulation the stock winding couldn’t make the robot’s 10 cm hop, and the faster one could. I haven’t asked the motor’s maker for it yet.</p>
+      <div class="show">
+        <figure><img src="assets/photos/metal-actuator-section.webp" width="1500" height="806" alt="CAD cross-section showing the thin gold hub under the motor, the gearbox in the middle and the green controller board at the bottom" loading="lazy"><figcaption>CAD, cut through the middle. The gold part is the new hub. The gearbox sits inside the motor, which keeps the whole thing short.</figcaption></figure>
+      </div>
+
+      <h2>Eight turns in, one turn out</h2>
+      <p>The motor turns a shaft with two off-centre lobes. Each lobe pushes an eight-lobed disc around inside nine fixed teeth, and every full turn moves the disc back by one lobe. Six steel pins pick up that slow rotation and ignore the wobble.</p>
+      <p>The two discs move in opposite directions, so they balance each other. They’re the same part, with one flipped over.</p>
+      <div class="show narrow">
+        <figure><img src="assets/photos/metal-actuator-gears.webp" width="1300" height="1000" alt="CAD view from the front: a gray eight-lobed disc inside an orange housing with nine rounded teeth, with six pins through its holes" loading="lazy"><figcaption>CAD, with the output plate and one disc hidden. The teeth are cut straight into the housing.</figcaption></figure>
+      </div>
+
+      <h2>What went wrong on paper</h2>
+      <dl class="fixes">
+        <dt>It was too heavy</dt>
+        <dd>The first revision came to 969 g in CAD, against a target of about 500 g. Cutting the ring teeth into the housing, switching to aluminum and printing the covers brought it to about 551 g. That’s still slightly over.</dd>
+        <dt>It cost too much to machine</dt>
+        <dd>One set of parts was quoted at C$631.83. Loosening the tolerances from ±0.02 to ±0.05 mm cut that to C$402.62, and splitting the housing into two simpler parts helped bring it to C$353.23. The price is more play at the output, estimated at about 1.1°.</dd>
+        <dt>The first test print wobbled</dt>
+        <dd>A 0.2 mm gap around the main bearings was too loose. I tightened it to 0.15 mm and made a gauge with three sizes to compare. I haven’t confirmed the new fit yet.</dd>
+      </dl>
+      <div class="show">
+        <figure><img src="assets/photos/metal-actuator-parts.webp" width="1500" height="570" alt="CAD exploded view with the output plate on the left, then bearing, front ring, orange housing, motor, discs, gold hub, rear shell and controller" loading="lazy"><figcaption>CAD, pulled apart. Output on the left, motor controller on the right.</figcaption></figure>
+      </div>
+
+      <h2>What I don’t know yet</h2>
+      <p>Aluminum gears save money and avoid heat treatment, but I don’t know how long the teeth will last. That’s the main risk. I also need to find out how hot the motor gets inside mostly plastic covers, and whether the gears survive a landing.</p>
+      <p>Next I’ll finish the PLA gearbox, then buy one motor and measure it before ordering any metal. One actuator gets built and tested before the other three.</p>
+
+      <h2>How I worked</h2>
+      <p>I set the requirements, chose the motor and controller, made the trade-offs, got the quotes and printed the test pieces. I used Claude, an AI assistant, to build the CAD models, run the simulations and prepare the drawings from my decisions.</p>
+
+      <h2>Specs</h2>
+      <dl class="specs">
+        <div><dt>Status</dt><dd>Designed in CAD, not built</dd></div>
+        <div><dt>Reduction</dt><dd>8:1, single cycloidal stage</dd></div>
+        <div><dt>Size</dt><dd>102 mm diameter, 49 mm long</dd></div>
+        <div><dt>Weight</dt><dd>About 551 g with motor and controller, from CAD</dd></div>
+        <div><dt>Motor</dt><dd>SteadyWin WK8110 frameless, 24 V, custom winding planned</dd></div>
+        <div><dt>Controller</dt><dd>moteus r4.11</dd></div>
+        <div><dt>Continuous torque</dt><dd>About 5.4 N·m, estimated for an all-metal case. Expect less with printed covers</dd></div>
+        <div><dt>Peak torque</dt><dd>About 11.7 N·m, estimated</dd></div>
+        <div><dt>Top speed</dt><dd>About 225 rpm with no load, estimated for the planned winding</dd></div>
+        <div><dt>Gears, shaft and housing</dt><dd>7075 aluminum</dd></div>
+        <div><dt>Covers</dt><dd>Printed carbon-fibre nylon (PA12)</dd></div>
+      </dl>
+      <nav class="around" aria-label="Other projects">
+        <a href="jumping-biped.html"><small>Newer</small>Jumping bipedal robot</a><a href="actuator.html"><small>Older</small>9:1 cycloidal actuator (V1)</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="end">
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
+        <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

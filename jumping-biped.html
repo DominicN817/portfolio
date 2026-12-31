@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jumping bipedal robot, by Dominic Nguyen</title>
+  <meta name="description" content="A two-legged robot on wheels, designed to hop onto a 10 cm step. It works in simulation and isn’t built yet.">
+  <link rel="canonical" href="https://dominicn817.github.io/portfolio/jumping-biped.html">
+  <meta name="theme-color" content="#17181a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jumping bipedal robot, by Dominic Nguyen">
+  <meta property="og:description" content="A two-legged robot on wheels, designed to hop onto a 10 cm step. It works in simulation and isn’t built yet.">
+  <meta property="og:url" content="https://dominicn817.github.io/portfolio/jumping-biped.html">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/jumping-biped.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article class="story">
+      <h1>Jumping bipedal robot</h1>
+      <p class="meta">2026, solo</p>
+      <div class="first"><img src="assets/photos/jumping-biped.webp" srcset="assets/photos/jumping-biped-s.webp 800w, assets/photos/jumping-biped.webp 1600w" sizes="(max-width: 980px) 92vw, 900px" width="1600" height="1244" alt="CAD picture of the robot: a dark body with orange details, standing on two bent legs with wheels for feet"></div>
+      <p class="lead">A two-legged robot on wheels, designed to hop onto a 10 cm step. It works in simulation and isn’t built yet.</p>
+      <p>I’m designing it for fun, and a big part of the fun is making <a href="metal-actuator.html">my own actuators</a> for the legs. AgileX’s T-REX inspired the backward-bending knees and compact body.</p>
+      <p>So far I’ve printed one small gauge for checking how parts fit. Every picture here is CAD, and nothing has been measured on real hardware.</p>
+
+      <h2>The hop</h2>
+      <p>The robot crouches, pushes off for about 0.1 seconds, tucks its legs, lands on the step and balances again. In simulation it landed all 13 variations I tried. That was with a faster motor winding I don’t have yet, because the stock one is too slow.</p>
+      <p>I first aimed for 20 to 30 cm. I changed that to a 10 cm step, using cautious numbers instead of best-case ones.</p>
+      <div class="show">
+        <figure><img src="assets/photos/jumping-biped-step.webp" width="1500" height="844" alt="CAD side view of the robot standing beside a step a little lower than its wheels" loading="lazy"><figcaption>CAD, with a 10 cm step drawn to the same scale. The wheels are 13 cm across.</figcaption></figure>
+      </div>
+
+      <h2>Keep the motors in the body</h2>
+      <p>Each leg has two actuators, and both stay in the body. One swings the upper leg. The other bends the knee through a crank and a link.</p>
+      <p>The orange spring carries most of the standing weight. In simulation it cuts the torque each hip needs to stand from 2.1 to 0.1 N·m.</p>
+      <div class="show">
+        <figure><img src="assets/photos/jumping-biped-inside.webp" width="1500" height="1125" alt="CAD view with the covers removed, showing the round actuators inside the side plates, a blue battery between them and circuit boards on top" loading="lazy"><figcaption>CAD, with the covers off. The actuators sit behind the side plates, with the battery between them. The plain green board is space for one I plan to design.</figcaption></figure>
+      </div>
+
+      <h2>What went wrong before I built anything</h2>
+      <dl class="fixes">
+        <dt>It tipped over after some landings</dt>
+        <dd>In simulation, the left leg was being controlled with the right leg’s position readings. Giving each leg its own fixed it, and all 13 variations landed.</dd>
+        <dt>The wheel motor didn’t match the model</dt>
+        <dd>My motors have no housing, and the mounting holes in the model were guesses. The mount was redrawn from the maker’s 3D file. It failed its first simulated strength check, so it was thickened until it passed.</dd>
+        <dt>The actuator didn’t fit</dt>
+        <dd>Its 56 mm nose was too big for the 50 and 53 mm holes in the side plates. They’re now 57.2 mm.</dd>
+      </dl>
+
+      <h2>Print what I can</h2>
+      <p>Machined leg parts were estimated at $320 to $700, so I moved to solid PLA legs, PETG side plates and rubbery TPU tires. Metal stays where it carries the load, in the gearboxes and motor hubs.</p>
+      <p>The weakest leg part has a safety factor of 2.09 in a simulated one-legged landing, against a target of 2. I’ll pull-test the printed legs before the first hop.</p>
+
+      <h2>What’s next</h2>
+      <p>One actuator has to be built and bench-tested first. The robot also still needs a power cut-off and low-battery protection. Then I’ll build it, get it balancing and try the step.</p>
+
+      <h2>How I worked</h2>
+      <p>I set the goals and budget, made the design decisions, got the machining quote and ran the first test print. I used Claude, an AI assistant, to produce the CAD models, simulations and parts lists.</p>
+
+      <h2>Specs</h2>
+      <dl class="specs">
+        <div><dt>Status</dt><dd>Designed in CAD and simulated, not built</dd></div>
+        <div><dt>Height</dt><dd>40 cm</dd></div>
+        <div><dt>Body width</dt><dd>About 22 cm</dd></div>
+        <div><dt>Weight</dt><dd>About 8.0 kg, from CAD</dd></div>
+        <div><dt>Leg actuators</dt><dd>Four <a href="metal-actuator.html">8:1 cycloidal actuators</a>, up to 11.7 N·m each in simulation</dd></div>
+        <div><dt>Wheels</dt><dd>130 mm, with airless printed tires</dd></div>
+        <div><dt>Wheel motors</dt><dd>Two GIM6010-8</dd></div>
+        <div><dt>Computer</dt><dd>Raspberry Pi 4</dd></div>
+        <div><dt>Battery</dt><dd>6S, 6500 mAh</dd></div>
+        <div><dt>Structure</dt><dd>Printed PLA and PETG, with TPU tires</dd></div>
+      </dl>
+      <nav class="around" aria-label="Other projects">
+        <a href="metal-actuator.html"><small>Older</small>Metal cycloidal actuator (V2)</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="end">
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
+        <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
