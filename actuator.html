@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>9:1 Internal Cycloidal Actuator by Dominic Nguyen</title>
-  <meta name="description" content="A compact 9:1 joint actuator by Dominic Nguyen, with the motor, cycloidal reduction stage and driver electronics in one module.">
+  <title>9:1 Internal Cycloidal Actuator, Dominic Nguyen</title>
+  <meta name="description" content="A compact joint with the motor, reduction stage and driver electronics in one module, designed to be the knees and hips of my next wheeled biped.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/actuator.html">
-  <meta name="theme-color" content="#26282a">
+  <meta name="theme-color" content="#202123">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="9:1 Internal Cycloidal Actuator by Dominic Nguyen">
-  <meta property="og:description" content="A compact 9:1 joint actuator by Dominic Nguyen, with the motor, cycloidal reduction stage and driver electronics in one module.">
+  <meta property="og:title" content="9:1 Internal Cycloidal Actuator, Dominic Nguyen">
+  <meta property="og:description" content="A compact joint with the motor, reduction stage and driver electronics in one module, designed to be the knees and hips of my next wheeled biped.">
   <meta property="og:url" content="https://dominicn817.github.io/portfolio/actuator.html">
   <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/actuator.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,95 +17,108 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/sections.js" defer></script>
+  <script src="assets/drive.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-nav on-top">
-    <nav class="wrap" aria-label="Main">
-      <a class="site-name" href="index.html">Dominic Nguyen</a>
-      <ul>
-        <li><a href="index.html#portfolio">Projects</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
+  <div class="frame">
+    <header class="rail">
+      <p class="name"><a href="index.html">Dominic Nguyen</a></p>
+      <nav aria-label="Projects">
+        <ul class="rail-projects">
+        <li><a href="Drone.html" data-to="Drone">Trash Retrieval Drone</a></li>
+        <li><a href="Biped.html" data-to="Biped">Wheeled Bipedal Robot</a></li>
+        <li><a href="actuator.html" data-to="actuator" aria-current="page">9:1 Internal Cycloidal Actuator</a>
+          <ul class="rail-sections">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#build-progress">Build Progress</a></li>
+            <li><a href="#mechanical-design">Mechanical Design</a></li>
+            <li><a href="#manufacturing-plan-current-status">Manufacturing Plan &amp; Current Status</a></li>
+            <li><a href="#log-so-far">Log So Far</a></li>
+          </ul>
+        </li>
+        <li><a href="CycloidalReducer.html" data-to="CycloidalReducer">Cycloidal Reducer</a></li>
+        <li><a href="pms.html" data-to="pms">Propulsive Mechanical Spanner</a></li>
+        <li><a href="Spider.html" data-to="Spider">4-Legged Spider Robot</a></li>
+        </ul>
+      </nav>
+      <ul class="rail-links">
+        <li><a href="index.html#portfolio">All projects</a></li>
+        <li><a href="index.html#contact">About me</a></li>
         <li><a href="assets/resume.pdf">Resume</a></li>
-        <li class="wide-only"><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
-        <li class="wide-only"><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+        <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+        <li><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
       </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-    <div class="title on-top">
-      <div class="wrap">
-      <h1>9:1 Internal Cycloidal Actuator</h1>
-      <p>Mechanical Design, CAD, Manufacturing<br>Dominic Nguyen</p>
-      <p class="status">In progress: parts at the machinist</p>
+    </header>
+    <main id="main">
+      <div class="open">
+        <h1>9:1 Internal Cycloidal Actuator</h1>
+        <p class="lede">A compact joint with the motor, reduction stage and driver electronics in one module, designed to be the knees and hips of my next wheeled biped.</p>
+        <p class="status">In progress: parts at the machinist</p>
       </div>
-    </div>
-    <div class="wrap">
-      <div class="cover drawing sheet"><img src="assets/web/Actuatorxsection.webp" srcset="assets/web/Actuatorxsection-800.webp 800w, assets/web/Actuatorxsection.webp 1023w" sizes="(max-width: 1240px) 100vw, 1240px" width="1023" height="546" alt="9:1 Internal Cycloidal Actuator cross-section"></div>
+      <div class="cover sheet"><img src="assets/web/Actuatorxsection.webp" srcset="assets/web/Actuatorxsection-800.webp 800w, assets/web/Actuatorxsection.webp 1023w" sizes="(max-width: 900px) 100vw, 1100px" width="1023" height="546" alt="9:1 Internal Cycloidal Actuator cross-section"></div>
+      <dl class="facts">
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Status</dt><dd>In Progress</dd></div>
+        <div><dt>My Role</dt><dd>Solo Project</dd></div>
+        <div><dt>Reduction</dt><dd>9:1</dd></div>
+        <div><dt>Application</dt><dd>Grass v2 — Knee / Hip Joint</dd></div>
+        <div class="all"><dt>Skills used</dt><dd>CAD / OnShape, Cycloidal Drive Design, CNC Machining (Outsourced), 3D Printing (PA12 CF), DFM for CNC, Bearing &amp; Tolerance Stackup</dd></div>
+      </dl>
 
-      <section class="block" id="overview">
+      <section class="part" id="overview">
         <h2>Overview</h2>
-        <div class="body">
-          <div class="overview">
-            <div>
-              <p>This is an internal cycloidal actuator with a 9:1 reduction ratio, designed as a compact, high-torque joint module. Unlike a planetary gearbox, the cycloidal stage transmits torque through rolling contact between an eccentric cycloidal disc and a ring of internal pins, giving high reduction in a short axial length with low backlash.</p>
-              <p>The actuator integrates the motor, cycloidal reduction stage, output bearing, and driver electronics into a single self-contained module, so it can be dropped directly into a joint without external gearing or mounting brackets.</p>
-              <p>The end goal is to use this actuator as the knee and hip joints of the next version of Grass, giving the robot the torque density and backlash performance needed to jump and turn, which the original brushed-gearmotor drivetrain couldn't support.</p>
-            </div>
-            <dl class="facts">
-              <div><dt>Year</dt><dd>2026</dd></div>
-              <div><dt>Status</dt><dd>In Progress</dd></div>
-              <div><dt>My Role</dt><dd>Solo Project</dd></div>
-              <div><dt>Reduction</dt><dd>9:1</dd></div>
-              <div><dt>Application</dt><dd>Grass v2 — Knee / Hip Joint</dd></div>
-            </dl>
-          </div>
-        </div>
+        <p>This is an internal cycloidal actuator with a 9:1 reduction ratio, designed as a compact, high-torque joint module. Unlike a planetary gearbox, the cycloidal stage transmits torque through rolling contact between an eccentric cycloidal disc and a ring of internal pins, giving high reduction in a short axial length with low backlash.</p>
+        <p>The actuator integrates the motor, cycloidal reduction stage, output bearing, and driver electronics into a single self-contained module, so it can be dropped directly into a joint without external gearing or mounting brackets.</p>
+        <p>The end goal is to use this actuator as the knee and hip joints of the next version of Grass, giving the robot the torque density and backlash performance needed to jump and turn, which the original brushed-gearmotor drivetrain couldn't support.</p>
       </section>
 
-      <section class="block" id="progress-tracker">
+      <section class="part" id="build-progress">
         <h2>Build Progress</h2>
-        <div class="body">
-          <ol class="stages">
+        <ol class="stages">
             <li class="done">Concept</li>
             <li class="done">CAD Complete</li>
             <li class="current" aria-current="step">Machining</li>
             <li>Assembly</li>
             <li>Testing</li>
           </ol>
-        </div>
       </section>
 
-      <section class="block" id="details">
-        <h2>Skills Used</h2>
-        <div class="body">
-          <ul class="skills">
-            <li>CAD / OnShape</li>
-            <li>Cycloidal Drive Design</li>
-            <li>CNC Machining (Outsourced)</li>
-            <li>3D Printing (PA12 CF)</li>
-            <li>DFM for CNC</li>
-            <li>Bearing &amp; Tolerance Stackup</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="block">
+      <section class="part" id="mechanical-design">
         <h2>Mechanical Design</h2>
-        <div class="body">
-          <div class="picture-full sheet"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Cycloidal actuator exploded view" loading="lazy"></div>
-          <p>The actuator is built around an internal cycloidal stage: a ring of pins in a fixed housing, an eccentric-driven cycloidal disc that rolls against them, and an output flange that picks up the disc's counter-rotation through a set of output pins. The motor drives the eccentric shaft directly, so the entire reduction happens in one stage rather than a stacked gear train.</p>
-          <p>Structural and housing components are designed to be 3D printed in PA12 carbon-fibre reinforced nylon, chosen for its stiffness-to-weight ratio and dimensional stability compared to standard nylon or PLA. The cycloidal disc and rotor, which see the highest contact stresses and need tight tolerances on the eccentric bore and pin profile, are being outsourced to a CNC machining company rather than printed, since the load-bearing rolling contact surfaces need better surface finish and dimensional accuracy than FDM printing can reliably hold.</p>
-          <div class="note"><strong>Key design decisions</strong><p>The 9:1 ratio was chosen to keep the actuator within quasi-direct-drive territory, where the practical ceiling sits around 10:1. Pushing the ratio higher would trade away output speed for torque, making the joint feel sluggish and working against the fast, dynamic leg movement needed to get Grass jumping. The rotor and cycloidal discs were split out from the printed housing early in the design, once early tolerance studies showed printed pin-and-disc contact surfaces would introduce too much backlash for a jumping robot's joints.</p></div>
-        </div>
+        <figure><div class="shot sheet"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Cycloidal actuator exploded view" loading="lazy"></div><figcaption>Cycloidal actuator exploded view</figcaption></figure>
+        <figure class="drive">
+          <svg id="drive" viewBox="-212 -212 424 424" role="img" aria-label="Drawing of a cycloidal drive: a nine-lobed disc rolling inside a ring of ten pins, pushed around by an off-centre input shaft.">
+            <circle r="206" fill="#4a4d51"/>
+            <circle r="172" fill="#161718"/>
+            <g fill="#161718"><circle cx="180.70" cy="58.71" r="4.5"/><circle cx="111.68" cy="153.71" r="4.5"/><circle cx="0.00" cy="190.00" r="4.5"/><circle cx="-111.68" cy="153.71" r="4.5"/><circle cx="-180.70" cy="58.71" r="4.5"/><circle cx="-180.70" cy="-58.71" r="4.5"/><circle cx="-111.68" cy="-153.71" r="4.5"/><circle cx="-0.00" cy="-190.00" r="4.5"/><circle cx="111.68" cy="-153.71" r="4.5"/><circle cx="180.70" cy="-58.71" r="4.5"/></g>
+            <g fill="#c4c7ca"><circle cx="150.00" cy="0.00" r="13"/><circle cx="121.35" cy="88.17" r="13"/><circle cx="46.35" cy="142.66" r="13"/><circle cx="-46.35" cy="142.66" r="13"/><circle cx="-121.35" cy="88.17" r="13"/><circle cx="-150.00" cy="0.00" r="13"/><circle cx="-121.35" cy="-88.17" r="13"/><circle cx="-46.35" cy="-142.66" r="13"/><circle cx="46.35" cy="-142.66" r="13"/><circle cx="121.35" cy="-88.17" r="13"/></g>
+            <g id="drive-disc" transform="translate(2.71828 0)">
+              <path d="M129.0 0.0L129.3 -3.3L129.9 -6.2L130.8 -8.7L131.7 -10.8L132.6 -12.7L133.5 -14.5L134.4 -16.3L135.2 -18.1L136.0 -20.1L136.8 -22.2L137.4 -24.5L138.0 -26.9L138.4 -29.4L138.7 -32.1L138.8 -34.9L138.7 -37.8L138.4 -40.7L137.9 -43.7L137.2 -46.7L136.3 -49.6L135.1 -52.4L133.8 -55.2L132.2 -57.8L130.6 -60.2L128.8 -62.5L126.9 -64.6L124.9 -66.4L123.0 -68.1L121.0 -69.6L119.0 -70.9L117.1 -72.0L115.2 -73.0L113.4 -73.9L111.6 -74.7L109.7 -75.5L107.8 -76.4L105.8 -77.4L103.5 -78.8L101.1 -80.6L98.8 -82.9L96.9 -85.6L95.6 -88.3L94.6 -90.7L94.0 -92.9L93.4 -95.0L93.0 -96.9L92.5 -98.8L91.9 -100.8L91.3 -102.8L90.5 -104.9L89.6 -107.1L88.4 -109.3L87.1 -111.5L85.6 -113.7L83.9 -116.0L82.0 -118.1L79.9 -120.2L77.6 -122.1L75.1 -123.9L72.5 -125.6L69.8 -127.0L67.0 -128.2L64.2 -129.3L61.3 -130.1L58.5 -130.6L55.7 -131.0L53.0 -131.2L50.4 -131.2L47.9 -131.1L45.6 -130.8L43.4 -130.5L41.3 -130.0L39.4 -129.5L37.4 -129.0L35.5 -128.4L33.5 -127.8L31.3 -127.3L28.7 -126.9L25.7 -126.7L22.4 -127.0L19.2 -127.9L16.5 -129.0L14.2 -130.3L12.2 -131.6L10.5 -132.8L8.9 -134.0L7.3 -135.2L5.6 -136.3L3.8 -137.4L1.9 -138.5L-0.2 -139.6L-2.5 -140.6L-4.9 -141.4L-7.5 -142.2L-10.3 -142.8L-13.1 -143.2L-16.1 -143.4L-19.1 -143.4L-22.1 -143.2L-25.2 -142.8L-28.2 -142.2L-31.1 -141.3L-33.9 -140.3L-36.6 -139.0L-39.2 -137.7L-41.6 -136.2L-43.7 -134.6L-45.7 -132.9L-47.5 -131.2L-49.1 -129.5L-50.6 -127.8L-51.9 -126.2L-53.1 -124.5L-54.2 -122.9L-55.3 -121.2L-56.5 -119.5L-57.9 -117.6L-59.6 -115.6L-61.8 -113.6L-64.5 -111.7L-67.5 -110.3L-70.3 -109.4L-72.9 -108.9L-75.2 -108.7L-77.3 -108.5L-79.3 -108.4L-81.3 -108.2L-83.3 -108.0L-85.4 -107.7L-87.6 -107.3L-89.9 -106.8L-92.3 -106.1L-94.7 -105.2L-97.1 -104.1L-99.6 -102.8L-102.1 -101.3L-104.5 -99.5L-106.8 -97.6L-109.0 -95.5L-111.1 -93.2L-113.0 -90.8L-114.7 -88.2L-116.2 -85.6L-117.4 -83.0L-118.5 -80.3L-119.4 -77.6L-120.0 -75.0L-120.5 -72.4L-120.8 -70.0L-120.9 -67.6L-120.9 -65.4L-120.9 -63.3L-120.7 -61.3L-120.5 -59.3L-120.3 -57.3L-120.1 -55.2L-119.9 -52.9L-120.0 -50.3L-120.3 -47.3L-121.2 -44.1L-122.6 -41.1L-124.2 -38.6L-125.9 -36.6L-127.5 -34.9L-129.0 -33.4L-130.4 -32.1L-131.8 -30.7L-133.3 -29.2L-134.7 -27.6L-136.1 -25.9L-137.5 -24.0L-138.8 -22.0L-140.1 -19.7L-141.3 -17.3L-142.4 -14.7L-143.3 -11.9L-144.0 -9.1L-144.6 -6.1L-144.9 -3.1L-145.0 -0.0L-144.9 3.1L-144.6 6.1L-144.0 9.1L-143.3 11.9L-142.4 14.7L-141.3 17.3L-140.1 19.7L-138.8 22.0L-137.5 24.0L-136.1 25.9L-134.7 27.6L-133.3 29.2L-131.8 30.7L-130.4 32.1L-129.0 33.4L-127.5 34.9L-125.9 36.6L-124.2 38.6L-122.6 41.1L-121.2 44.1L-120.3 47.3L-120.0 50.3L-119.9 52.9L-120.1 55.2L-120.3 57.3L-120.5 59.3L-120.7 61.3L-120.9 63.3L-120.9 65.4L-120.9 67.6L-120.8 70.0L-120.5 72.4L-120.0 75.0L-119.4 77.6L-118.5 80.3L-117.4 83.0L-116.2 85.6L-114.7 88.2L-113.0 90.8L-111.1 93.2L-109.0 95.5L-106.8 97.6L-104.5 99.5L-102.1 101.3L-99.6 102.8L-97.1 104.1L-94.7 105.2L-92.3 106.1L-89.9 106.8L-87.6 107.3L-85.4 107.7L-83.3 108.0L-81.3 108.2L-79.3 108.4L-77.3 108.5L-75.2 108.7L-72.9 108.9L-70.3 109.4L-67.5 110.3L-64.5 111.7L-61.8 113.6L-59.6 115.6L-57.9 117.6L-56.5 119.5L-55.3 121.2L-54.2 122.9L-53.1 124.5L-51.9 126.2L-50.6 127.8L-49.1 129.5L-47.5 131.2L-45.7 132.9L-43.7 134.6L-41.6 136.2L-39.2 137.7L-36.6 139.0L-33.9 140.3L-31.1 141.3L-28.2 142.2L-25.2 142.8L-22.1 143.2L-19.1 143.4L-16.1 143.4L-13.1 143.2L-10.3 142.8L-7.5 142.2L-4.9 141.4L-2.5 140.6L-0.2 139.6L1.9 138.5L3.8 137.4L5.6 136.3L7.3 135.2L8.9 134.0L10.5 132.8L12.2 131.6L14.2 130.3L16.5 129.0L19.2 127.9L22.4 127.0L25.7 126.7L28.7 126.9L31.3 127.3L33.5 127.8L35.5 128.4L37.4 129.0L39.4 129.5L41.3 130.0L43.4 130.5L45.6 130.8L47.9 131.1L50.4 131.2L53.0 131.2L55.7 131.0L58.5 130.6L61.3 130.1L64.2 129.3L67.0 128.2L69.8 127.0L72.5 125.6L75.1 123.9L77.6 122.1L79.9 120.2L82.0 118.1L83.9 116.0L85.6 113.7L87.1 111.5L88.4 109.3L89.6 107.1L90.5 104.9L91.3 102.8L91.9 100.8L92.5 98.8L93.0 96.9L93.4 95.0L94.0 92.9L94.6 90.7L95.6 88.3L96.9 85.6L98.8 82.9L101.1 80.6L103.5 78.8L105.8 77.4L107.8 76.4L109.7 75.5L111.6 74.7L113.4 73.9L115.2 73.0L117.1 72.0L119.0 70.9L121.0 69.6L123.0 68.1L124.9 66.4L126.9 64.6L128.8 62.5L130.6 60.2L132.2 57.8L133.8 55.2L135.1 52.4L136.3 49.6L137.2 46.7L137.9 43.7L138.4 40.7L138.7 37.8L138.8 34.9L138.7 32.1L138.4 29.4L138.0 26.9L137.4 24.5L136.8 22.2L136.0 20.1L135.2 18.1L134.4 16.3L133.5 14.5L132.6 12.7L131.7 10.8L130.8 8.7L129.9 6.2L129.3 3.3Z" fill="#ececec"/>
+              <g fill="#161718"><circle cx="78.00" cy="0.00" r="17.7183"/><circle cx="39.00" cy="67.55" r="17.7183"/><circle cx="-39.00" cy="67.55" r="17.7183"/><circle cx="-78.00" cy="0.00" r="17.7183"/><circle cx="-39.00" cy="-67.55" r="17.7183"/><circle cx="39.00" cy="-67.55" r="17.7183"/></g>
+              <circle cx="112" cy="36" r="5" fill="#6a6e73"/>
+            </g>
+            <g id="drive-output" fill="#8d9196"><circle cx="78.00" cy="0.00" r="15"/><circle cx="39.00" cy="67.55" r="15"/><circle cx="-39.00" cy="67.55" r="15"/><circle cx="-78.00" cy="0.00" r="15"/><circle cx="-39.00" cy="-67.55" r="15"/><circle cx="39.00" cy="-67.55" r="15"/></g>
+            <g id="drive-input">
+              <circle cx="2.71828" r="40" fill="#efb02e"/>
+              <circle r="17" fill="#1b1b1b"/>
+              <path d="M-5 -21h10v12h-10z" fill="#1b1b1b" transform="rotate(90)"/>
+            </g>
+          </svg>
+          <figcaption>How a 9:1 cycloidal drive works. The yellow input turns nine times for every turn of the white disc. Drag it to turn it yourself.
+            <br><button type="button" id="drive-toggle">Pause the drive</button></figcaption>
+        </figure>
+        <p>The actuator is built around an internal cycloidal stage: a ring of pins in a fixed housing, an eccentric-driven cycloidal disc that rolls against them, and an output flange that picks up the disc's counter-rotation through a set of output pins. The motor drives the eccentric shaft directly, so the entire reduction happens in one stage rather than a stacked gear train.</p>
+        <p>Structural and housing components are designed to be 3D printed in PA12 carbon-fibre reinforced nylon, chosen for its stiffness-to-weight ratio and dimensional stability compared to standard nylon or PLA. The cycloidal disc and rotor, which see the highest contact stresses and need tight tolerances on the eccentric bore and pin profile, are being outsourced to a CNC machining company rather than printed, since the load-bearing rolling contact surfaces need better surface finish and dimensional accuracy than FDM printing can reliably hold.</p>
+        <div class="note"><strong>Key design decisions</strong><p>The 9:1 ratio was chosen to keep the actuator within quasi-direct-drive territory, where the practical ceiling sits around 10:1. Pushing the ratio higher would trade away output speed for torque, making the joint feel sluggish and working against the fast, dynamic leg movement needed to get Grass jumping. The rotor and cycloidal discs were split out from the printed housing early in the design, once early tolerance studies showed printed pin-and-disc contact surfaces would introduce too much backlash for a jumping robot's joints.</p></div>
       </section>
 
-      <section class="block">
+      <section class="part" id="manufacturing-plan-current-status">
         <h2>Manufacturing Plan &amp; Current Status</h2>
-        <div class="body">
-          <p>CAD for the full assembly is complete, including the housing, eccentric shaft, cycloidal discs, output flange, and driver enclosure. The rotor and cycloidal discs have been sent out to a CNC machining company, since these parts carry the tightest tolerances in the assembly and directly determine backlash and rolling smoothness. Every other structural part, including the housing, output flange, and bearing carriers, will be 3D printed in-house out of PA12 CF once the machined parts are back, so fit can be verified before committing to a full print run.</p>
-          <div class="table-wrap"><table>
+        <p>CAD for the full assembly is complete, including the housing, eccentric shaft, cycloidal discs, output flange, and driver enclosure. The rotor and cycloidal discs have been sent out to a CNC machining company, since these parts carry the tightest tolerances in the assembly and directly determine backlash and rolling smoothness. Every other structural part, including the housing, output flange, and bearing carriers, will be 3D printed in-house out of PA12 CF once the machined parts are back, so fit can be verified before committing to a full print run.</p>
+        <div class="table-wrap"><table>
               <thead><tr><th scope="col">Component</th><th scope="col">Process</th><th scope="col">Material</th></tr></thead>
               <tbody>
               <tr><td>Rotor / Eccentric Shaft</td><td data-label="Process">CNC Machining (outsourced)</td><td data-label="Material">TBD — metal</td></tr>
@@ -114,39 +127,31 @@
               <tr><td>Bearing Carriers / Covers</td><td data-label="Process">3D Printing (in-house)</td><td data-label="Material">PA12 Carbon Fibre</td></tr>
               </tbody>
             </table></div>
-          <p>Next steps once the machined parts arrive are a dry fit-check of the pin and disc contact surfaces, followed by printing the remaining housing components and doing a first full assembly.</p>
-        </div>
+        <p>Next steps once the machined parts arrive are a dry fit-check of the pin and disc contact surfaces, followed by printing the remaining housing components and doing a first full assembly.</p>
       </section>
 
-      <section class="block" id="process">
+      <section class="part" id="log-so-far">
         <h2>Log So Far</h2>
-        <div class="body">
-          <h3>Going With Internal Cycloidal Over Planetary</h3>
-          <p>An internal cycloidal stage was chosen over a planetary gearbox for the reduction, since it offers a higher single-stage ratio and lower backlash in a shorter axial length, which matters for keeping the joint compact on a robot leg.</p>
-          <h3>Splitting Machined and Printed Parts</h3>
-          <p>Early tolerance studies on printed pin-and-disc contact surfaces showed enough backlash and surface roughness to rule out fully 3D-printed reduction components for a jumping application. The rotor and cycloidal discs were split out to be CNC machined, while the rest of the housing stays 3D printed in PA12 CF to keep cost and lead time down.</p>
-          <h3>Currently Waiting on Machined Parts</h3>
-          <p>CAD is finalized and the rotor and cycloidal discs are currently at the machinist. Next up is a dry fit-check of those parts once they arrive, before printing the rest of the housing and doing a first full assembly.</p>
+        <div class="reflect"><h3>Going With Internal Cycloidal Over Planetary</h3><p>An internal cycloidal stage was chosen over a planetary gearbox for the reduction, since it offers a higher single-stage ratio and lower backlash in a shorter axial length, which matters for keeping the joint compact on a robot leg.</p></div>
+        <div class="reflect"><h3>Splitting Machined and Printed Parts</h3><p>Early tolerance studies on printed pin-and-disc contact surfaces showed enough backlash and surface roughness to rule out fully 3D-printed reduction components for a jumping application. The rotor and cycloidal discs were split out to be CNC machined, while the rest of the housing stays 3D printed in PA12 CF to keep cost and lead time down.</p></div>
+        <div class="reflect"><h3>Currently Waiting on Machined Parts</h3><p>CAD is finalized and the rotor and cycloidal discs are currently at the machinist. Next up is a dry fit-check of those parts once they arrive, before printing the rest of the housing and doing a first full assembly.</p></div>
+      </section>
+
+      <section class="more">
+        <h2>More projects</h2>
+        <div class="tiles">
+        <article class="tile" id="t-CycloidalReducer">
+          <div><img src="assets/web/CycloidalReducer.webp" srcset="assets/web/CycloidalReducer-800.webp 800w, assets/web/CycloidalReducer.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1244" alt="Round green 3D-printed gearbox on a hexagonal stand" loading="lazy"></div>
+          <h2><a href="CycloidalReducer.html">Cycloidal Reducer</a></h2>
+        </article>
+        <article class="tile" id="t-pms">
+          <div><img src="assets/web/PMS.webp" srcset="assets/web/PMS-800.webp 800w, assets/web/PMS.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1243" alt="VEX robot standing on a table with its two arms folded upright" loading="lazy"></div>
+          <h2><a href="pms.html">Propulsive Mechanical Spanner</a></h2>
+        </article>
         </div>
       </section>
-    </div>
-    <nav class="next" aria-label="More projects">
-      <div class="wrap">
-        <p>Next project: <a href="Drone.html">Trash Retrieval Drone</a></p>
-        <a href="index.html#portfolio">All projects</a>
-      </div>
-    </nav>
-  </main>
-
-  <footer class="site-foot on-top">
-    <div class="wrap">
-      <p>&copy; 2026 Dominic Nguyen</p>
-      <ul>
-        <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-        <li><a href="https://instagram.com/dominicnguyn">Instagram</a></li>
-        <li><a href="https://linkedin.com/in/dominicn17">LinkedIn</a></li>
-      </ul>
-    </div>
-  </footer>
+      <footer class="site-foot">&copy; 2026 Dominic Nguyen</footer>
+    </main>
+  </div>
 </body>
 </html>

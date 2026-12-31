@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trash Retrieval Drone by Dominic Nguyen</title>
+  <title>Trash Retrieval Drone, Dominic Nguyen</title>
   <meta name="description" content="A quadcopter that lowers a claw on a winch to pick up litter from terrain that is hard for people to reach. I designed the claw and winch, and 3D printed the parts.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Drone.html">
-  <meta name="theme-color" content="#26282a">
+  <meta name="theme-color" content="#202123">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Trash Retrieval Drone by Dominic Nguyen">
+  <meta property="og:title" content="Trash Retrieval Drone, Dominic Nguyen">
   <meta property="og:description" content="A quadcopter that lowers a claw on a winch to pick up litter from terrain that is hard for people to reach. I designed the claw and winch, and 3D printed the parts.">
   <meta property="og:url" content="https://dominicn817.github.io/portfolio/Drone.html">
   <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/Drone.jpg">
@@ -17,138 +17,117 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/sections.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-nav on-top">
-    <nav class="wrap" aria-label="Main">
-      <a class="site-name" href="index.html">Dominic Nguyen</a>
-      <ul>
-        <li><a href="index.html#portfolio">Projects</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-        <li><a href="assets/resume.pdf">Resume</a></li>
-        <li class="wide-only"><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
-        <li class="wide-only"><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-    <div class="title on-top">
-      <div class="wrap">
-      <h1>Trash Retrieval Drone</h1>
-      <p>3D Printing, Mechanical Design, Capstone Team Project<br>Dominic Nguyen</p>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="cover"><img src="assets/web/Drone.webp" srcset="assets/web/Drone-800.webp 800w, assets/web/Drone.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" width="1600" height="1244" alt="Trash Retrieval Drone"></div>
-
-      <section class="block" id="overview">
-        <h2>Overview</h2>
-        <div class="body">
-          <div class="overview">
-            <div>
-              <p>The Trash Retrieval Drone is an 8-month UBC MECH 458 capstone project developed for client Dr. Mike Van der Loos, inspired by his experience with persistent litter along trails near Mt. Everest Base Camp in Nepal. The goal was to build a semi-autonomous drone capable of locating and retrieving scattered litter from terrain that is difficult or dangerous for people to access.</p>
-              <p>The final system is a quadcopter with a custom 2-prong claw suspended by a motor-driven winch. The operator flies the drone to a litter item using a live camera feed, lowers the claw via the winch, grips the item, and returns it for deposit. The integrated prototype successfully collected approximately 50% of target litter types and demonstrated a best-case retrieval time of 1 minute 24 seconds.</p>
-              <p>My primary contributions were designing, iterating, and integrating the pickup mechanism (the claw and winch system) and producing 3D-printed components across both drone platforms throughout the project.</p>
-            </div>
-            <dl class="facts">
-              <div><dt>Year</dt><dd>2025 – 2026</dd></div>
-              <div><dt>Duration</dt><dd>8 months</dd></div>
-              <div><dt>My Role</dt><dd>Manipulator Design &amp; 3D Printing</dd></div>
-              <div><dt>Team Size</dt><dd>6 members</dd></div>
-              <div><dt>Platform</dt><dd>Quadcopter (4S LiPo)</dd></div>
-              <div><dt>Controller</dt><dd>Pixhawk (ArduPilot)</dd></div>
-              <div><dt>Status</dt><dd>Delivered to Client</dd></div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="details">
-        <h2>Skills Used</h2>
-        <div class="body">
-          <ul class="skills">
-            <li>CAD / SolidWorks</li>
-            <li>3D Printing (PLA &amp; TPU)</li>
-            <li>Mechanism Design</li>
-            <li>Servo Actuation</li>
-            <li>DC Motor &amp; H-Bridge</li>
-            <li>Rapid Prototyping</li>
-            <li>Downdraft Analysis</li>
-            <li>Systems Integration</li>
-            <li>Design Iteration</li>
-            <li>Verification &amp; Validation</li>
+  <div class="frame">
+    <header class="rail">
+      <p class="name"><a href="index.html">Dominic Nguyen</a></p>
+      <nav aria-label="Projects">
+        <ul class="rail-projects">
+        <li><a href="Drone.html" data-to="Drone" aria-current="page">Trash Retrieval Drone</a>
+          <ul class="rail-sections">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#claw-design-iteration">Claw Design &amp; Iteration</a></li>
+            <li><a href="#winch-system">Winch System</a></li>
+            <li><a href="#3d-printing-drone-hardware">3D Printing &amp; Drone Hardware</a></li>
+            <li><a href="#reflection">Reflection</a></li>
           </ul>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Claw Design &amp; Iteration</h2>
-        <div class="body">
-          <div class="pair">
-            <div class="sheet"><img src="assets/web/ClawV1.webp" width="363" height="323" alt="2-Prong Claw Iteration 1" class="whole" loading="lazy"></div>
-            <div><img src="assets/web/ClawFinal.webp" width="653" height="515" alt="2-Prong Claw Iteration 2 (Final)" loading="lazy"></div>
-          </div>
-          <p>The claw went through several design generations before reaching the final prototype. Early concepts (an octopus-inspired TPU tentacle, a toothed bear claw with a flexible mesh net, a DC motor-driven crusher claw, and a worm-gear-driven 3-prong design) were each prototyped and evaluated for gripping performance, weight, and reliability. Each design revealed a new failure mode that shaped the next iteration.</p>
-          <p>The first iteration of the 2-prong claw used a parallelogram linkage to keep the hands parallel throughout the closing motion, and concave hand profiles to grip tipped-over cylinders like cans and bottles. While effective in isolation, the mechanism was too heavy and oversized for the drone's payload budget.</p>
-          <div class="note"><strong>Key design shift</strong><p>The second iteration replaced the parallelogram linkage with a simple direct-drive gear system, swapped to a lighter 9-gram servo, and enlarged the hand profiles to reduce alignment sensitivity during pickup. These changes cut significant weight from the manipulator, directly reducing propeller downdraft, while maintaining the gripping capability needed for the target litter range. This version was carried into the final prototype.</p></div>
-          <p>The final claw was able to pick up nearly every litter item in our target collection when tested independently from flight, confirming the mechanism design was sound. The remaining challenge shifted to the interaction between downdraft and light items such as wrappers and chips bags, which would blow away before the claw could reach them.</p>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>Winch System</h2>
-        <div class="body">
-          <div class="picture-full"><img src="assets/web/Winch.webp" width="593" height="416" alt="Winch assembly" loading="lazy"></div>
-          <p>The winch suspends the claw below the drone on two parallel fishing lines, allowing it to be lowered to ground level while the drone holds altitude above the worst of the downdraft. Keeping the drone higher during pickup was critical: flight tests showed the large-format drone could hover as low as 30 cm before disturbing lightweight litter, while the claw could descend a further 50–70 cm on the winch line to reach the item.</p>
-          <p>The winch drum and housing were fully 3D-printed in PLA. A small pre-geared hobby DC motor drives the drum and is self-locking when unpowered, preventing the claw from free-spooling during flight. Two parallel lines run from the spool to the claw, stopping it from rotating or angling as it raises and lowers. This is a subtle but important detail for repeatable alignment over a target.</p>
-          <div class="note"><strong>Control integration</strong><p>The winch motor is driven through an H-bridge wired to two PWM outputs on the Pixhawk flight controller. Running the PWM channels at maximum and minimum duty cycle approximates a logic-level on/off signal, which is all the H-bridge needs for directional control. The operator raises and lowers the claw from the same radio controller used to fly the drone, without needing a separate transmitter channel.</p></div>
-        </div>
-      </section>
-
-      <section class="block">
-        <h2>3D Printing &amp; Drone Hardware</h2>
-        <div class="body">
-          <div class="pair">
-            <div><img src="assets/web/CantAngles.webp" width="464" height="188" alt="Canted motor mounts at 5°, 10°, and 15°" class="whole" loading="lazy"></div>
-            <div><img src="assets/web/DroneFinal.webp" srcset="assets/web/DroneFinal-800.webp 800w, assets/web/DroneFinal.webp 1169w" sizes="(max-width: 600px) 100vw, 430px" width="1169" height="877" alt="Final drone assembly" loading="lazy"></div>
-          </div>
-          <p>Nearly every structural part on both drone platforms was 3D printed, making me the production bottleneck and the person most directly responsible for translating design decisions into physical hardware. Parts included the frame plates, landing gear legs, motor mounts, canted motor mounts (iterated at 5°, 10°, and 15°), the winch body, and all claw components. These were printed in either PLA for rigid structure or TPU for flexible gripping elements in earlier claw concepts.</p>
-          <p>The canted motor mounts were a focused effort to redirect propeller downdraft away from the centre of the drone, where the claw hangs. Analysis and empirical testing of three cant angles showed that 10° provided the best balance between downdraft deflection and the thrust loss caused by tilting the motors. The 10° mounts were used on the final large-format drone.</p>
-          <div class="note"><strong>Rapid iteration in practice</strong><p>The claw went through five distinct concept designs and two additional sub-iterations on the final 2-prong geometry over the course of the project. With each design change came new parts to print, fit-check, test, and revise. Managing this cycle quickly, tuning wall thicknesses, tolerances, and infill to hit weight targets without sacrificing part integrity, was as important to the outcome as the design decisions themselves.</p></div>
-        </div>
-      </section>
-
-      <section class="block" id="process">
-        <h2>Reflection</h2>
-        <div class="body">
-          <h3>What Went Well</h3>
-          <p>The final 2-prong claw was a genuinely strong result: simple, light, and capable of gripping almost every item in the litter collection when tested on the bench. The iterative design process worked well; each rejected concept (bear claw, crusher, 3-prong) taught us something concrete that narrowed the design space toward the final solution. The winch integration was also clean; the parallel fishing-line approach eliminated claw rotation and made the whole lowering sequence predictable enough for an operator to use under time pressure. The large drone's GPS loiter mode also exceeded expectations and made in-flight operation far more manageable.</p>
-          <h3>Challenges</h3>
-          <p>Rotor downdraft was the most persistent and underestimated problem. Light items like wrappers, chip bags, and loose paper would simply blow away before the claw reached them, regardless of how well the drone was positioned. The winch-plus-large-drone combination mitigated this substantially, but not completely. The servo wire running from the drone body down to the claw was also a recurring operational headache: being solid-core, it was semi-rigid, which interfered with winch motion and occasionally snagged on landing. With more time, making the claw wireless and battery-operated would eliminate that entire failure mode. We also did not reach any meaningful level of automation, which had been a primary project objective.</p>
-          <h3>What I Would Do Differently</h3>
-          <p>I would prioritise the wire management problem earlier. Designing dedicated cable guides into the winch housing and claw body from the first iteration, rather than treating it as a final-integration detail, would have saved a lot of operational frustration during testing. I would also explore a wireless claw earlier in the project: removing the tethered servo wire entirely simplifies the winch mechanism, removes a failure point, and makes deployment and retrieval much smoother. On the downdraft side, I'd investigate upward-facing propellers or a ring shroud to reduce downwash at the claw level, given how significantly it limited success with lightweight litter.</p>
-        </div>
-      </section>
-    </div>
-    <nav class="next" aria-label="More projects">
-      <div class="wrap">
-        <p>Next project: <a href="pms.html">Propulsive Mechanical Spanner</a></p>
-        <a href="index.html#portfolio">All projects</a>
-      </div>
-    </nav>
-  </main>
-
-  <footer class="site-foot on-top">
-    <div class="wrap">
-      <p>&copy; 2026 Dominic Nguyen</p>
-      <ul>
+        </li>
+        <li><a href="Biped.html" data-to="Biped">Wheeled Bipedal Robot</a></li>
+        <li><a href="actuator.html" data-to="actuator">9:1 Internal Cycloidal Actuator</a></li>
+        <li><a href="CycloidalReducer.html" data-to="CycloidalReducer">Cycloidal Reducer</a></li>
+        <li><a href="pms.html" data-to="pms">Propulsive Mechanical Spanner</a></li>
+        <li><a href="Spider.html" data-to="Spider">4-Legged Spider Robot</a></li>
+        </ul>
+      </nav>
+      <ul class="rail-links">
+        <li><a href="index.html#portfolio">All projects</a></li>
+        <li><a href="index.html#contact">About me</a></li>
+        <li><a href="assets/resume.pdf">Resume</a></li>
         <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-        <li><a href="https://instagram.com/dominicnguyn">Instagram</a></li>
-        <li><a href="https://linkedin.com/in/dominicn17">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+        <li><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
       </ul>
-    </div>
-  </footer>
+    </header>
+    <main id="main">
+      <div class="open">
+        <h1>Trash Retrieval Drone</h1>
+        <p class="lede">A quadcopter that lowers a claw on a winch to pick up litter from terrain that is hard for people to reach. I designed the claw and winch, and 3D printed the parts.</p>
+      </div>
+      <div class="cover"><img src="assets/web/Drone.webp" srcset="assets/web/Drone-800.webp 800w, assets/web/Drone.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="1244" alt="Trash Retrieval Drone"></div>
+      <dl class="facts">
+        <div><dt>Year</dt><dd>2025 – 2026</dd></div>
+        <div><dt>Duration</dt><dd>8 months</dd></div>
+        <div><dt>My Role</dt><dd>Manipulator Design &amp; 3D Printing</dd></div>
+        <div><dt>Team Size</dt><dd>6 members</dd></div>
+        <div><dt>Platform</dt><dd>Quadcopter (4S LiPo)</dd></div>
+        <div><dt>Controller</dt><dd>Pixhawk (ArduPilot)</dd></div>
+        <div><dt>Status</dt><dd>Delivered to Client</dd></div>
+        <div class="all"><dt>Skills used</dt><dd>CAD / SolidWorks, 3D Printing (PLA &amp; TPU), Mechanism Design, Servo Actuation, DC Motor &amp; H-Bridge, Rapid Prototyping, Downdraft Analysis, Systems Integration, Design Iteration, Verification &amp; Validation</dd></div>
+      </dl>
+
+      <section class="part" id="overview">
+        <h2>Overview</h2>
+        <p>The Trash Retrieval Drone is an 8-month UBC MECH 458 capstone project developed for client Dr. Mike Van der Loos, inspired by his experience with persistent litter along trails near Mt. Everest Base Camp in Nepal. The goal was to build a semi-autonomous drone capable of locating and retrieving scattered litter from terrain that is difficult or dangerous for people to access.</p>
+        <p>The final system is a quadcopter with a custom 2-prong claw suspended by a motor-driven winch. The operator flies the drone to a litter item using a live camera feed, lowers the claw via the winch, grips the item, and returns it for deposit. The integrated prototype successfully collected approximately 50% of target litter types and demonstrated a best-case retrieval time of 1 minute 24 seconds.</p>
+        <p>My primary contributions were designing, iterating, and integrating the pickup mechanism (the claw and winch system) and producing 3D-printed components across both drone platforms throughout the project.</p>
+      </section>
+
+      <section class="part" id="claw-design-iteration">
+        <h2>Claw Design &amp; Iteration</h2>
+        <div class="pair">
+          <figure><div class="shot sheet"><img src="assets/web/ClawV1.webp" width="363" height="323" alt="2-Prong Claw Iteration 1" class="whole" loading="lazy"></div><figcaption>2-Prong Claw Iteration 1</figcaption></figure>
+          <figure><div class="shot"><img src="assets/web/ClawFinal.webp" width="653" height="515" alt="2-Prong Claw Iteration 2 (Final)" loading="lazy"></div><figcaption>2-Prong Claw Iteration 2 (Final)</figcaption></figure>
+        </div>
+        <p>The claw went through several design generations before reaching the final prototype. Early concepts (an octopus-inspired TPU tentacle, a toothed bear claw with a flexible mesh net, a DC motor-driven crusher claw, and a worm-gear-driven 3-prong design) were each prototyped and evaluated for gripping performance, weight, and reliability. Each design revealed a new failure mode that shaped the next iteration.</p>
+        <p>The first iteration of the 2-prong claw used a parallelogram linkage to keep the hands parallel throughout the closing motion, and concave hand profiles to grip tipped-over cylinders like cans and bottles. While effective in isolation, the mechanism was too heavy and oversized for the drone's payload budget.</p>
+        <div class="note"><strong>Key design shift</strong><p>The second iteration replaced the parallelogram linkage with a simple direct-drive gear system, swapped to a lighter 9-gram servo, and enlarged the hand profiles to reduce alignment sensitivity during pickup. These changes cut significant weight from the manipulator, directly reducing propeller downdraft, while maintaining the gripping capability needed for the target litter range. This version was carried into the final prototype.</p></div>
+        <p>The final claw was able to pick up nearly every litter item in our target collection when tested independently from flight, confirming the mechanism design was sound. The remaining challenge shifted to the interaction between downdraft and light items such as wrappers and chips bags, which would blow away before the claw could reach them.</p>
+      </section>
+
+      <section class="part" id="winch-system">
+        <h2>Winch System</h2>
+        <figure><div class="shot"><img src="assets/web/Winch.webp" width="593" height="416" alt="Winch assembly" loading="lazy"></div><figcaption>Winch assembly</figcaption></figure>
+        <p>The winch suspends the claw below the drone on two parallel fishing lines, allowing it to be lowered to ground level while the drone holds altitude above the worst of the downdraft. Keeping the drone higher during pickup was critical: flight tests showed the large-format drone could hover as low as 30 cm before disturbing lightweight litter, while the claw could descend a further 50–70 cm on the winch line to reach the item.</p>
+        <p>The winch drum and housing were fully 3D-printed in PLA. A small pre-geared hobby DC motor drives the drum and is self-locking when unpowered, preventing the claw from free-spooling during flight. Two parallel lines run from the spool to the claw, stopping it from rotating or angling as it raises and lowers. This is a subtle but important detail for repeatable alignment over a target.</p>
+        <div class="note"><strong>Control integration</strong><p>The winch motor is driven through an H-bridge wired to two PWM outputs on the Pixhawk flight controller. Running the PWM channels at maximum and minimum duty cycle approximates a logic-level on/off signal, which is all the H-bridge needs for directional control. The operator raises and lowers the claw from the same radio controller used to fly the drone, without needing a separate transmitter channel.</p></div>
+      </section>
+
+      <section class="part" id="3d-printing-drone-hardware">
+        <h2>3D Printing &amp; Drone Hardware</h2>
+        <div class="pair">
+          <figure><div class="shot"><img src="assets/web/CantAngles.webp" width="464" height="188" alt="Canted motor mounts at 5°, 10°, and 15°" class="whole" loading="lazy"></div><figcaption>Canted motor mounts at 5°, 10°, and 15°</figcaption></figure>
+          <figure><div class="shot"><img src="assets/web/DroneFinal.webp" srcset="assets/web/DroneFinal-800.webp 800w, assets/web/DroneFinal.webp 1169w" sizes="(max-width: 640px) 100vw, 550px" width="1169" height="877" alt="Final drone assembly" loading="lazy"></div><figcaption>Final drone assembly</figcaption></figure>
+        </div>
+        <p>Nearly every structural part on both drone platforms was 3D printed, making me the production bottleneck and the person most directly responsible for translating design decisions into physical hardware. Parts included the frame plates, landing gear legs, motor mounts, canted motor mounts (iterated at 5°, 10°, and 15°), the winch body, and all claw components. These were printed in either PLA for rigid structure or TPU for flexible gripping elements in earlier claw concepts.</p>
+        <p>The canted motor mounts were a focused effort to redirect propeller downdraft away from the centre of the drone, where the claw hangs. Analysis and empirical testing of three cant angles showed that 10° provided the best balance between downdraft deflection and the thrust loss caused by tilting the motors. The 10° mounts were used on the final large-format drone.</p>
+        <div class="note"><strong>Rapid iteration in practice</strong><p>The claw went through five distinct concept designs and two additional sub-iterations on the final 2-prong geometry over the course of the project. With each design change came new parts to print, fit-check, test, and revise. Managing this cycle quickly, tuning wall thicknesses, tolerances, and infill to hit weight targets without sacrificing part integrity, was as important to the outcome as the design decisions themselves.</p></div>
+      </section>
+
+      <section class="part" id="reflection">
+        <h2>Reflection</h2>
+        <div class="reflect"><h3>What Went Well</h3><p>The final 2-prong claw was a genuinely strong result: simple, light, and capable of gripping almost every item in the litter collection when tested on the bench. The iterative design process worked well; each rejected concept (bear claw, crusher, 3-prong) taught us something concrete that narrowed the design space toward the final solution. The winch integration was also clean; the parallel fishing-line approach eliminated claw rotation and made the whole lowering sequence predictable enough for an operator to use under time pressure. The large drone's GPS loiter mode also exceeded expectations and made in-flight operation far more manageable.</p></div>
+        <div class="reflect"><h3>Challenges</h3><p>Rotor downdraft was the most persistent and underestimated problem. Light items like wrappers, chip bags, and loose paper would simply blow away before the claw reached them, regardless of how well the drone was positioned. The winch-plus-large-drone combination mitigated this substantially, but not completely. The servo wire running from the drone body down to the claw was also a recurring operational headache: being solid-core, it was semi-rigid, which interfered with winch motion and occasionally snagged on landing. With more time, making the claw wireless and battery-operated would eliminate that entire failure mode. We also did not reach any meaningful level of automation, which had been a primary project objective.</p></div>
+        <div class="reflect"><h3>What I Would Do Differently</h3><p>I would prioritise the wire management problem earlier. Designing dedicated cable guides into the winch housing and claw body from the first iteration, rather than treating it as a final-integration detail, would have saved a lot of operational frustration during testing. I would also explore a wireless claw earlier in the project: removing the tethered servo wire entirely simplifies the winch mechanism, removes a failure point, and makes deployment and retrieval much smoother. On the downdraft side, I'd investigate upward-facing propellers or a ring shroud to reduce downwash at the claw level, given how significantly it limited success with lightweight litter.</p></div>
+      </section>
+
+      <section class="more">
+        <h2>More projects</h2>
+        <div class="tiles">
+        <article class="tile" id="t-Biped">
+          <div><img src="assets/web/Biped.webp" width="711" height="553" alt="Two-legged robot with wheels for feet standing on grass" loading="lazy"></div>
+          <h2><a href="Biped.html">Wheeled Bipedal Robot</a></h2>
+        </article>
+        <article class="tile" id="t-actuator">
+          <div class="sheet"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Exploded view of the actuator showing the housing, stator, cycloidal stage, rotor, back plate and driver board" loading="lazy"></div>
+          <h2><a href="actuator.html">9:1 Internal Cycloidal Actuator</a></h2>
+        </article>
+        </div>
+      </section>
+      <footer class="site-foot">&copy; 2026 Dominic Nguyen</footer>
+    </main>
+  </div>
 </body>
 </html>
