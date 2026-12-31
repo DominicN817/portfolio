@@ -1,0 +1,10 @@
+# dominicn817.github.io/portfolio
+
+Plain HTML pages published with GitHub Pages. Pushing to `main` updates the live site.
+
+- `index.html` is the home page and `projects.html` lists every project. Each project has its own page.
+- `assets/style.css` is the look of every page.
+- `assets/drive.js` turns the cycloidal drive on the home and actuator pages.
+- `assets/photos` holds the pictures the pages use, saved smaller (the `-s` copies are for small screens), and `assets/share` the previews shown when a link is shared.
+
+To add a project, copy an existing project page, then add a tile for it in `projects.html`, and in `index.html` if it is one of the four latest. Update the "Newer" and "Older" links on the pages next to it.

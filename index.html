@@ -1,550 +1,113 @@
 <!DOCTYPE html>
-<html class="no-js">
+<html lang="en">
 <head>
-    <title>Dominic Nguyen — Project Portfolio</title>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-    <link href='https://fonts.googleapis.com/css?family=Dosis:200,300,400,500|Lato:300,400,700,900,300italic,400italic,700italic,900italic|Raleway:400,200,300,500,100|Titillium+Web:400,200,300italic,300,200italic' rel='stylesheet' type='text/css'>
-
-    <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-        :root {
-            --dark:   #1a1a1a;
-            --mid:    #2d2d2d;
-            --light:  #f5f5f5;
-            --white:  #ffffff;
-            --accent: #888;
-            --border: #e0e0e0;
-            --status: #b98c2c;
-        }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: 'Lato', sans-serif;
-            font-weight: 300;
-            color: var(--dark);
-            background: var(--white);
-            line-height: 1.7;
-        }
-
-        #navigation {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: var(--dark);
-            padding: 18px 0;
-        }
-
-        .nav-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 30px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo-text {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 300;
-            font-size: 1.4rem;
-            color: var(--white);
-            text-decoration: none;
-            letter-spacing: 0.05em;
-        }
-
-        .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 32px;
-            list-style: none;
-        }
-
-        .nav-links a {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.78rem;
-            letter-spacing: 0.18em;
-            color: var(--accent);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-
-        .nav-links a:hover { color: var(--white); }
-
-        .nav-social {
-            display: flex;
-            gap: 10px;
-            align-items: center;
-            padding-left: 16px;
-            border-left: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .nav-social a {
-            width: 28px;
-            height: 28px;
-            border: 1px solid rgba(255,255,255,0.2);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            text-decoration: none;
-            text-transform: none;
-            font-size: 0.68rem;
-            font-family: 'Raleway', sans-serif;
-            transition: border-color 0.2s, color 0.2s;
-        }
-
-        .nav-social a:hover {
-            border-color: var(--white);
-            color: var(--white);
-        }
-
-        #header {
-            background: var(--dark);
-            color: var(--white);
-            padding: 130px 30px 110px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        #header::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: repeating-linear-gradient(
-                0deg,
-                transparent,
-                transparent 39px,
-                rgba(255,255,255,0.025) 39px,
-                rgba(255,255,255,0.025) 40px
-            );
-            pointer-events: none;
-        }
-
-        .hero-eyebrow {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.78rem;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 22px;
-        }
-
-        #header h1 {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 200;
-            font-size: clamp(3rem, 8vw, 6rem);
-            letter-spacing: 0.06em;
-            line-height: 1;
-            margin-bottom: 20px;
-        }
-
-        #header h4 {
-            font-family: 'Lato', sans-serif;
-            font-weight: 300;
-            font-size: 1rem;
-            color: var(--accent);
-            letter-spacing: 0.12em;
-        }
-
-        .scroll-hint {
-            margin-top: 60px;
-            display: inline-block;
-            font-family: 'Raleway', sans-serif;
-            font-size: 0.72rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--accent);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-
-        .scroll-hint:hover { color: var(--white); }
-
-        .scroll-hint::after {
-            content: '';
-            display: block;
-            width: 1px;
-            height: 40px;
-            background: var(--accent);
-            margin: 10px auto 0;
-            transition: background 0.2s;
-        }
-
-        .scroll-hint:hover::after { background: var(--white); }
-
-        .section-wrap {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 80px 30px;
-        }
-
-        .block_title {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 200;
-            font-size: 2rem;
-            letter-spacing: 0.08em;
-            color: var(--dark);
-            text-align: center;
-            margin-bottom: 14px;
-        }
-
-        .section-rule {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-bottom: 60px;
-        }
-
-        .section-rule::before,
-        .section-rule::after {
-            content: '';
-            flex: 1;
-            height: 1px;
-            background: var(--border);
-        }
-
-        #portfolio { background: var(--light); }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .project-card {
-            position: relative;
-            overflow: hidden;
-            background: var(--dark);
-        }
-
-        .project-card img {
-            width: 100%;
-            display: block;
-            aspect-ratio: 4/3;
-            object-fit: cover;
-            transition: opacity 0.4s, transform 0.4s;
-        }
-
-        .project-card:hover img {
-            opacity: 0.35;
-            transform: scale(1.04);
-        }
-
-        .project-caption {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            padding: 28px;
-            opacity: 0;
-            transition: opacity 0.3s;
-        }
-
-        .project-card:hover .project-caption { opacity: 1; }
-
-        .project-caption h3 {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 300;
-            font-size: 1.2rem;
-            letter-spacing: 0.06em;
-            color: var(--white);
-            margin-bottom: 4px;
-        }
-
-        .project-caption span {
-            font-family: 'Raleway', sans-serif;
-            font-size: 0.75rem;
-            letter-spacing: 0.12em;
-            color: var(--accent);
-            display: block;
-            margin-bottom: 18px;
-        }
-
-        .btn-outline {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.75rem;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--white);
-            border: 1px solid rgba(255,255,255,0.5);
-            padding: 10px 22px;
-            text-decoration: none;
-            display: inline-block;
-            align-self: flex-start;
-            transition: background 0.2s, border-color 0.2s;
-        }
-
-        .btn-outline:hover {
-            background: var(--white);
-            color: var(--dark);
-            border-color: var(--white);
-        }
-
-        /* ── In-Progress badge on an active project card ── */
-        .status-badge {
-            position: absolute;
-            top: 16px;
-            left: 16px;
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            font-family: 'Raleway', sans-serif;
-            font-size: 0.65rem;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--white);
-            background: rgba(26,26,26,0.75);
-            border: 1px solid rgba(255,255,255,0.25);
-            padding: 6px 12px;
-            z-index: 2;
-        }
-
-        .status-badge .status-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--status);
-            flex-shrink: 0;
-        }
-
-        #contact { background: var(--mid); color: var(--white); }
-        #contact .block_title { color: var(--white); }
-        #contact .section-rule::before,
-        #contact .section-rule::after { background: rgba(255,255,255,0.15); }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: start;
-        }
-
-        .con-title {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 300;
-            font-size: 1.3rem;
-            letter-spacing: 0.08em;
-            margin-bottom: 20px;
-            color: var(--white);
-        }
-
-        .about-text {
-            font-size: 0.95rem;
-            color: rgba(255,255,255,0.6);
-            margin-bottom: 28px;
-            line-height: 1.8;
-        }
-
-        .address-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .address-list li {
-            font-size: 0.88rem;
-            color: rgba(255,255,255,0.5);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .btn-submit {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.78rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--white);
-            border: 1px solid rgba(255,255,255,0.4);
-            background: transparent;
-            padding: 13px 32px;
-            cursor: pointer;
-            transition: background 0.2s, color 0.2s;
-        }
-
-        .btn-submit:hover {
-            background: var(--white);
-            color: var(--dark);
-        }
-
-        #social {
-            background: var(--dark);
-            padding: 24px 30px;
-            text-align: center;
-            font-family: 'Raleway', sans-serif;
-            font-size: 0.72rem;
-            letter-spacing: 0.2em;
-            text-transform: none;
-            color: var(--accent);
-        }
-        
-        .social-label {
-            text-transform: Uppercase;
-            letter-spacing: 0.25em;
-            margin-bottom: 12px;
-        }
-        @media (max-width: 900px) {
-            .projects-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-
-        @media (max-width: 640px) {
-            .projects-grid { grid-template-columns: 1fr; }
-            .contact-grid  { grid-template-columns: 1fr; gap: 40px; }
-            .nav-links     { display: none; }
-            .nav-social    { display: none; }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dominic Nguyen, robotics engineer</title>
+  <meta name="description" content="Robots, actuators and gearboxes built by Dominic Nguyen, robotics engineer at Robonuchy Technologies Inc.">
+  <link rel="canonical" href="https://dominicn817.github.io/portfolio/">
+  <meta name="theme-color" content="#17181a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dominic Nguyen, robotics engineer">
+  <meta property="og:description" content="Robots, actuators and gearboxes built by Dominic Nguyen, robotics engineer at Robonuchy Technologies Inc.">
+  <meta property="og:url" content="https://dominicn817.github.io/portfolio/">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/index.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/drive.js" defer></script>
 </head>
-<body id="body">
-
-    <section id="navigation">
-        <div class="nav-inner">
-            <a href="#body" class="logo-text">Dominic Nguyen</a>
-            <div class="nav-right">
-                <ul class="nav-links">
-                    <li><a href="#portfolio">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <div class="nav-social">
-                    <a href="https://instagram.com/dominicnguyen" title="Instagram">ig</a>
-                    <a href="https://www.linkedin.com/in/dominicn17" title="LinkedIn">in</a>
-                </div>
-            </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hello">
+      <div>
+        <h1>Dominic Nguyen</h1>
+        <p class="role">Robotics engineer at Robonuchy Technologies Inc.</p>
+        <p class="bio">I build robots and the mechanisms that move them. I studied mechatronics at the University of British Columbia, and I like the point where theory meets hardware. Here you’ll find what I’ve made, what went wrong along the way and how I fixed it.</p>
+        <div class="buttons">
+          <a class="button main" href="projects.html">See all projects</a>
+          <a class="button" href="mailto:DominicNguyen817@gmail.com">Ask me a question</a>
+        </div>
+      </div>
+      <div class="drive">
+          <svg id="drive" viewBox="-212 -212 424 424" role="img" aria-label="Drawing of a cycloidal drive: a nine-lobed disc rolling inside a ring of ten pins, pushed around by an off-centre input shaft.">
+            <circle r="206" fill="#4a4d51"/>
+            <circle r="172" fill="#161718"/>
+            <g fill="#161718"><circle cx="180.70" cy="58.71" r="4.5"/><circle cx="111.68" cy="153.71" r="4.5"/><circle cx="0.00" cy="190.00" r="4.5"/><circle cx="-111.68" cy="153.71" r="4.5"/><circle cx="-180.70" cy="58.71" r="4.5"/><circle cx="-180.70" cy="-58.71" r="4.5"/><circle cx="-111.68" cy="-153.71" r="4.5"/><circle cx="-0.00" cy="-190.00" r="4.5"/><circle cx="111.68" cy="-153.71" r="4.5"/><circle cx="180.70" cy="-58.71" r="4.5"/></g>
+            <g fill="#c4c7ca"><circle cx="150.00" cy="0.00" r="13"/><circle cx="121.35" cy="88.17" r="13"/><circle cx="46.35" cy="142.66" r="13"/><circle cx="-46.35" cy="142.66" r="13"/><circle cx="-121.35" cy="88.17" r="13"/><circle cx="-150.00" cy="0.00" r="13"/><circle cx="-121.35" cy="-88.17" r="13"/><circle cx="-46.35" cy="-142.66" r="13"/><circle cx="46.35" cy="-142.66" r="13"/><circle cx="121.35" cy="-88.17" r="13"/></g>
+            <g id="drive-disc" transform="translate(2.71828 0)">
+              <path d="M129.0 0.0L129.3 -3.3L129.9 -6.2L130.8 -8.7L131.7 -10.8L132.6 -12.7L133.5 -14.5L134.4 -16.3L135.2 -18.1L136.0 -20.1L136.8 -22.2L137.4 -24.5L138.0 -26.9L138.4 -29.4L138.7 -32.1L138.8 -34.9L138.7 -37.8L138.4 -40.7L137.9 -43.7L137.2 -46.7L136.3 -49.6L135.1 -52.4L133.8 -55.2L132.2 -57.8L130.6 -60.2L128.8 -62.5L126.9 -64.6L124.9 -66.4L123.0 -68.1L121.0 -69.6L119.0 -70.9L117.1 -72.0L115.2 -73.0L113.4 -73.9L111.6 -74.7L109.7 -75.5L107.8 -76.4L105.8 -77.4L103.5 -78.8L101.1 -80.6L98.8 -82.9L96.9 -85.6L95.6 -88.3L94.6 -90.7L94.0 -92.9L93.4 -95.0L93.0 -96.9L92.5 -98.8L91.9 -100.8L91.3 -102.8L90.5 -104.9L89.6 -107.1L88.4 -109.3L87.1 -111.5L85.6 -113.7L83.9 -116.0L82.0 -118.1L79.9 -120.2L77.6 -122.1L75.1 -123.9L72.5 -125.6L69.8 -127.0L67.0 -128.2L64.2 -129.3L61.3 -130.1L58.5 -130.6L55.7 -131.0L53.0 -131.2L50.4 -131.2L47.9 -131.1L45.6 -130.8L43.4 -130.5L41.3 -130.0L39.4 -129.5L37.4 -129.0L35.5 -128.4L33.5 -127.8L31.3 -127.3L28.7 -126.9L25.7 -126.7L22.4 -127.0L19.2 -127.9L16.5 -129.0L14.2 -130.3L12.2 -131.6L10.5 -132.8L8.9 -134.0L7.3 -135.2L5.6 -136.3L3.8 -137.4L1.9 -138.5L-0.2 -139.6L-2.5 -140.6L-4.9 -141.4L-7.5 -142.2L-10.3 -142.8L-13.1 -143.2L-16.1 -143.4L-19.1 -143.4L-22.1 -143.2L-25.2 -142.8L-28.2 -142.2L-31.1 -141.3L-33.9 -140.3L-36.6 -139.0L-39.2 -137.7L-41.6 -136.2L-43.7 -134.6L-45.7 -132.9L-47.5 -131.2L-49.1 -129.5L-50.6 -127.8L-51.9 -126.2L-53.1 -124.5L-54.2 -122.9L-55.3 -121.2L-56.5 -119.5L-57.9 -117.6L-59.6 -115.6L-61.8 -113.6L-64.5 -111.7L-67.5 -110.3L-70.3 -109.4L-72.9 -108.9L-75.2 -108.7L-77.3 -108.5L-79.3 -108.4L-81.3 -108.2L-83.3 -108.0L-85.4 -107.7L-87.6 -107.3L-89.9 -106.8L-92.3 -106.1L-94.7 -105.2L-97.1 -104.1L-99.6 -102.8L-102.1 -101.3L-104.5 -99.5L-106.8 -97.6L-109.0 -95.5L-111.1 -93.2L-113.0 -90.8L-114.7 -88.2L-116.2 -85.6L-117.4 -83.0L-118.5 -80.3L-119.4 -77.6L-120.0 -75.0L-120.5 -72.4L-120.8 -70.0L-120.9 -67.6L-120.9 -65.4L-120.9 -63.3L-120.7 -61.3L-120.5 -59.3L-120.3 -57.3L-120.1 -55.2L-119.9 -52.9L-120.0 -50.3L-120.3 -47.3L-121.2 -44.1L-122.6 -41.1L-124.2 -38.6L-125.9 -36.6L-127.5 -34.9L-129.0 -33.4L-130.4 -32.1L-131.8 -30.7L-133.3 -29.2L-134.7 -27.6L-136.1 -25.9L-137.5 -24.0L-138.8 -22.0L-140.1 -19.7L-141.3 -17.3L-142.4 -14.7L-143.3 -11.9L-144.0 -9.1L-144.6 -6.1L-144.9 -3.1L-145.0 -0.0L-144.9 3.1L-144.6 6.1L-144.0 9.1L-143.3 11.9L-142.4 14.7L-141.3 17.3L-140.1 19.7L-138.8 22.0L-137.5 24.0L-136.1 25.9L-134.7 27.6L-133.3 29.2L-131.8 30.7L-130.4 32.1L-129.0 33.4L-127.5 34.9L-125.9 36.6L-124.2 38.6L-122.6 41.1L-121.2 44.1L-120.3 47.3L-120.0 50.3L-119.9 52.9L-120.1 55.2L-120.3 57.3L-120.5 59.3L-120.7 61.3L-120.9 63.3L-120.9 65.4L-120.9 67.6L-120.8 70.0L-120.5 72.4L-120.0 75.0L-119.4 77.6L-118.5 80.3L-117.4 83.0L-116.2 85.6L-114.7 88.2L-113.0 90.8L-111.1 93.2L-109.0 95.5L-106.8 97.6L-104.5 99.5L-102.1 101.3L-99.6 102.8L-97.1 104.1L-94.7 105.2L-92.3 106.1L-89.9 106.8L-87.6 107.3L-85.4 107.7L-83.3 108.0L-81.3 108.2L-79.3 108.4L-77.3 108.5L-75.2 108.7L-72.9 108.9L-70.3 109.4L-67.5 110.3L-64.5 111.7L-61.8 113.6L-59.6 115.6L-57.9 117.6L-56.5 119.5L-55.3 121.2L-54.2 122.9L-53.1 124.5L-51.9 126.2L-50.6 127.8L-49.1 129.5L-47.5 131.2L-45.7 132.9L-43.7 134.6L-41.6 136.2L-39.2 137.7L-36.6 139.0L-33.9 140.3L-31.1 141.3L-28.2 142.2L-25.2 142.8L-22.1 143.2L-19.1 143.4L-16.1 143.4L-13.1 143.2L-10.3 142.8L-7.5 142.2L-4.9 141.4L-2.5 140.6L-0.2 139.6L1.9 138.5L3.8 137.4L5.6 136.3L7.3 135.2L8.9 134.0L10.5 132.8L12.2 131.6L14.2 130.3L16.5 129.0L19.2 127.9L22.4 127.0L25.7 126.7L28.7 126.9L31.3 127.3L33.5 127.8L35.5 128.4L37.4 129.0L39.4 129.5L41.3 130.0L43.4 130.5L45.6 130.8L47.9 131.1L50.4 131.2L53.0 131.2L55.7 131.0L58.5 130.6L61.3 130.1L64.2 129.3L67.0 128.2L69.8 127.0L72.5 125.6L75.1 123.9L77.6 122.1L79.9 120.2L82.0 118.1L83.9 116.0L85.6 113.7L87.1 111.5L88.4 109.3L89.6 107.1L90.5 104.9L91.3 102.8L91.9 100.8L92.5 98.8L93.0 96.9L93.4 95.0L94.0 92.9L94.6 90.7L95.6 88.3L96.9 85.6L98.8 82.9L101.1 80.6L103.5 78.8L105.8 77.4L107.8 76.4L109.7 75.5L111.6 74.7L113.4 73.9L115.2 73.0L117.1 72.0L119.0 70.9L121.0 69.6L123.0 68.1L124.9 66.4L126.9 64.6L128.8 62.5L130.6 60.2L132.2 57.8L133.8 55.2L135.1 52.4L136.3 49.6L137.2 46.7L137.9 43.7L138.4 40.7L138.7 37.8L138.8 34.9L138.7 32.1L138.4 29.4L138.0 26.9L137.4 24.5L136.8 22.2L136.0 20.1L135.2 18.1L134.4 16.3L133.5 14.5L132.6 12.7L131.7 10.8L130.8 8.7L129.9 6.2L129.3 3.3Z" fill="#ececec"/>
+              <g fill="#161718"><circle cx="78.00" cy="0.00" r="17.7183"/><circle cx="39.00" cy="67.55" r="17.7183"/><circle cx="-39.00" cy="67.55" r="17.7183"/><circle cx="-78.00" cy="0.00" r="17.7183"/><circle cx="-39.00" cy="-67.55" r="17.7183"/><circle cx="39.00" cy="-67.55" r="17.7183"/></g>
+              <circle cx="112" cy="36" r="5" fill="#6a6e73"/>
+            </g>
+            <g id="drive-output" fill="#8d9196"><circle cx="78.00" cy="0.00" r="15"/><circle cx="39.00" cy="67.55" r="15"/><circle cx="-39.00" cy="67.55" r="15"/><circle cx="-78.00" cy="0.00" r="15"/><circle cx="-39.00" cy="-67.55" r="15"/><circle cx="39.00" cy="-67.55" r="15"/></g>
+            <g id="drive-input">
+              <circle cx="2.71828" r="40" fill="#efb02e"/>
+              <circle r="17" fill="#1b1b1b"/>
+              <path d="M-5 -21h10v12h-10z" fill="#1b1b1b" transform="rotate(90)"/>
+            </g>
+          </svg>
+          <p>A 9:1 cycloidal drive, like the one in my current project. Drag it to turn it. <button type="button" id="drive-toggle">Pause</button></p>
         </div>
     </section>
 
-    <header id="header">
-        <p class="hero-eyebrow">Project Portfolio</p>
-        <h1>Dominic<br>Nguyen</h1>
-        <h4>A Collection of my Works</h4>
-        <a href="#portfolio" class="scroll-hint">Explore</a>
-    </header>
-
-    <section id="portfolio">
-        <div class="section-wrap">
-            <div class="section-rule"><h2 class="block_title">Projects</h2></div>
-            <div class="projects-grid">
-
-                <!-- In-Progress Project -->
-                <div class="project-card">
-                    <span class="status-badge"><span class="status-dot"></span>In Progress</span>
-                    <img src="assets/images/ActuatorIcon.jpg" alt="9:1 Internal Cycloidal Actuator">
-                    <div class="project-caption">
-                        <h3>9:1 Internal Cycloidal Actuator</h3>
-                        <span>Dominic Nguyen</span>
-                        <a href="actuator.html" class="btn-outline">Take a look</a>
-                    </div>
-                </div>
-
-                <!-- Completed Projects -->
-                <div class="project-card">
-                    <img src="assets/images/Drone.jpg" alt="Trash Retrieval Drone">
-                    <div class="project-caption">
-                        <h3>Trash Retrieval Drone</h3>
-                        <span>Capstone Team 21</span>
-                        <a href="Drone.html" class="btn-outline">Take a look</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="assets/images/PMS.jpg" alt="Propulsive Mechanical Spanner">
-                    <div class="project-caption">
-                        <h3>Propulsive Mechanical Spanner</h3>
-                        <span>Team Woman in STEM &middot; Hatch VEX Hackathon</span>
-                        <a href="pms.html" class="btn-outline">Take a look</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="assets/images/Biped.png" alt="Wheeled Bipedal Robot">
-                    <div class="project-caption">
-                        <h3>Wheeled Bipedal Robot</h3>
-                        <span>Dominic Nguyen &amp; Nick Yap</span>
-                        <a href="Biped.html" class="btn-outline">Take a look</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="assets/images/CycloidalReducer.jpg" alt="Cycloidal Reducer">
-                    <div class="project-caption">
-                        <h3>Cycloidal Reducer</h3>
-                        <span>Dominic Nguyen</span>
-                        <a href="CycloidalReducer.html" class="btn-outline">Take a look</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="assets/images/Spider.jpg" alt="4-Legged Spider Robot">
-                    <div class="project-caption">
-                        <h3>4-Legged Spider Robot</h3>
-                        <span>Dominic Nguyen</span>
-                        <a href="Spider.html" class="btn-outline">Take a look</a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
+    <section aria-labelledby="latest">
+      <div class="shelf-head">
+        <h2 id="latest">Latest projects</h2>
+        <a href="projects.html">View all projects</a>
+      </div>
+      <div class="tiles">
+        <article class="tile">
+          <div class="photo"><img src="assets/photos/actuator.webp" width="867" height="437" alt="The actuator pulled apart along its axis to show each part"></div>
+          <h3><a href="actuator.html">9:1 cycloidal actuator</a></h3>
+          <p>A motor, gearbox and driver in one joint, for the legs of the next Grass. In progress.</p>
+          <p class="when">2026, solo</p>
+        </article>
+        <article class="tile">
+          <div class="photo"><img src="assets/photos/grass.webp" width="711" height="553" alt="Grass, a two-legged robot with wheels for feet, standing on a lawn in the sun"></div>
+          <h3><a href="Biped.html">Grass, a wheeled biped</a></h3>
+          <p>A two-legged robot that balances on its wheels, takes a shove and drives over Bluetooth.</p>
+          <p class="when">2026, with Nick Yap</p>
+        </article>
+        <article class="tile">
+          <div class="photo"><img src="assets/photos/gap-robot.webp" srcset="assets/photos/gap-robot-s.webp 800w, assets/photos/gap-robot.webp 1600w" sizes="(max-width: 600px) 92vw, 570px" width="1600" height="1243" alt="The robot on a table with its two long arms folded upright, behind a tape measure"></div>
+          <h3><a href="gap-crossing-robot.html">Gap-crossing robot</a></h3>
+          <p>A robot that lowers its own arms across a gap, then drives over them.</p>
+          <p class="when">2026, team of five</p>
+        </article>
+        <article class="tile">
+          <div class="photo"><img src="assets/photos/drone.webp" srcset="assets/photos/drone-s.webp 800w, assets/photos/drone.webp 1600w" sizes="(max-width: 600px) 92vw, 570px" width="1600" height="1244" alt="The quadcopter on a wooden floor with its claw underneath"></div>
+          <h3><a href="Drone.html">Trash retrieval drone</a></h3>
+          <p>A quadcopter that lowers a claw on a winch to pick up litter from places people can’t easily reach.</p>
+          <p class="when">2025–26, team of six</p>
+        </article>
+      </div>
     </section>
-
-    <section id="contact">
-        <div class="section-wrap">
-            <div class="section-rule"><h2 class="block_title">Contact</h2></div>
-            <div class="contact-grid">
-
-                <div>
-                    <h2 class="con-title">About me</h2>
-                    <p class="about-text">I am a mechatronics graduate from the University of British Columbia, specializing in prototyping and controls. I have a particular passion for hardware, working with sensors, designing and troubleshooting circuitry, and doing the hands-on bench work that brings systems to life. I am most at home when theory meets the physical world. Whether integrating microcontrollers, tuning a control loop, or building out a proof-of-concept from scratch, I enjoy every step of the process from initial schematic to a working system in my hands.</p>
-                    <ul class="address-list">
-                        <li>✉ <span>DominicNguyen817@gmail.com</span></li>
-                    </ul>
-                    <a href="assets/resume.pdf" target="_blank"
-                       style="display:inline-flex; align-items:center; gap:8px; margin-top:20px;
-                              font-family:'Raleway',sans-serif; font-size:0.82rem; letter-spacing:0.15em;
-                              text-transform:uppercase; color:rgba(255,255,255,0.55); text-decoration:none;
-                              transition:color 0.2s;"
-                       onmouseover="this.style.color='#fff'"
-                       onmouseout="this.style.color='rgba(255,255,255,0.55)'">
-                        View Resume &rarr;
-                    </a>
-                </div>
-
-                <div>
-                    <h2 class="con-title">Get in touch</h2>
-                    <p class="about-text">The best way to reach me is via email. I'm open to work opportunities, collaborations, and any questions about my projects.</p>
-                    <a href="mailto:DominicNguyen817@gmail.com" class="btn-submit" style="display:inline-block; text-decoration:none;">Send me an email</a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <div id="social">
-        <p class="social-label">Find me on</p>
-        <div class="nav-social" style="justify-content: center; border-left: none; padding-left: 0; margin-bottom: 12px;">
-            <a href="https://instagram.com/dominicnguyn" title="Instagram">ig</a>
-            <a href="https://linkedin.com/in/dominicn17" title="LinkedIn">in</a>
-        </div>
+  </main>
+  <footer class="end">
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
         <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
     </div>
-
+  </footer>
 </body>
 </html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gap-crossing robot, by Dominic Nguyen</title>
+  <meta name="description" content="A robot that lowers its own arms across a gap, then drives over them. Built in 29 hours, it placed second of five teams.">
+  <link rel="canonical" href="https://dominicn817.github.io/portfolio/gap-crossing-robot.html">
+  <meta name="theme-color" content="#17181a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gap-crossing robot, by Dominic Nguyen">
+  <meta property="og:description" content="A robot that lowers its own arms across a gap, then drives over them. Built in 29 hours, it placed second of five teams.">
+  <meta property="og:url" content="https://dominicn817.github.io/portfolio/gap-crossing-robot.html">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/gap-robot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="index.html"><img src="assets/favicon.svg" width="46" height="46" alt="Dominic Nguyen, home"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article class="story">
+      <h1>Gap-crossing robot</h1>
+      <p class="meta">2026, team of five</p>
+      <div class="first"><img src="assets/photos/gap-robot.webp" srcset="assets/photos/gap-robot-s.webp 800w, assets/photos/gap-robot.webp 1600w" sizes="(max-width: 1000px) 92vw, 900px" width="1600" height="1243" alt="The robot on a table with its two long arms folded upright, behind a tape measure"></div>
+      <p class="lead">A robot that lowers its own arms across a gap, then drives over them. Built in 29 hours, it placed second of five teams.</p>
+      <p>Made with Emma, Michael, Arman and Nicholas at the Hatch VEX hackathon, part of the 2026 UBC Senior Engineering Design Competition. Michael and I led the mechanical work.</p>
+
+      <h2>The gap grew two inches every round</h2>
+      <p>Three designs were on the table in the first hour. We picked the one that moves like a pair of windshield wipers: arms swing down to make a bridge, the body rolls across, and the arms fold back up on the far side. We built it with torque to spare, so we could keep lengthening the arms as the gap grew.</p>
+      <div class="show three">
+        <figure><img src="assets/photos/arms-1.webp" width="1496" height="1000" alt="Robot on a table with both arms folded up" loading="lazy"><figcaption>Arms up</figcaption></figure>
+        <figure><img src="assets/photos/arms-2.webp" width="1500" height="1000" alt="Robot with its arms part way down" loading="lazy"><figcaption>Coming down</figcaption></figure>
+        <figure><img src="assets/photos/arms-3.webp" width="1500" height="987" alt="Robot with both arms flat, spanning outward" loading="lazy"><figcaption>Down, ready to cross</figcaption></figure>
+      </div>
+
+      <h2>What broke, and what fixed it</h2>
+      <p>Five problems showed up in testing.</p>
+      <dl class="fixes">
+        <dt>It stopped before clearing the gap</dt><dd>A limit switch was bouncing and ending the run early. We used an ultrasonic sensor instead.</dd>
+        <dt>The rear arm wouldn’t lift</dt><dd>It rubbed on the chassis and lacked torque. We swapped in a slimmer channel and put a second motor on the shaft.</dd>
+        <dt>Gears spun freely on their shafts</dt><dd>The shaft locks were failing, so we made our own.</dd>
+        <dt>The body caught on the arms</dt><dd>We swapped its free-spinning wheels for skids and bumpers.</dd>
+        <dt>The arms swung back too far</dt><dd>Slack in the motors let them overshoot. We added a hard stop.</dd>
+      </dl>
+
+      <h2>The team</h2>
+      <p>With more time we’d make it lighter, tune the gear ratios properly and design out the quick fixes.</p>
+      <div class="show">
+        <figure><img src="assets/photos/team.webp" width="1500" height="845" alt="Five teammates holding the finished robot in front of a whiteboard" loading="lazy"></figure>
+      </div>
+
+      <h2>Specs</h2>
+      <dl class="specs">
+        <div><dt>Build time</dt><dd>29 hours</dd></div>
+        <div><dt>Result</dt><dd>Second of five teams</dd></div>
+        <div><dt>Parts</dt><dd>VEX kit, plus a few we made</dd></div>
+        <div><dt>Far-side sensing</dt><dd>Ultrasonic range sensor</dd></div>
+        <div><dt>Rear arm</dt><dd>Two motors on one shaft</dd></div>
+      </dl>
+      <nav class="around" aria-label="Other projects">
+        <a href="Biped.html"><small>Newer</small>Grass, a wheeled biped</a><a href="Drone.html"><small>Older</small>Trash retrieval drone</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="end">
+    <div class="wrap">
+      <div>
+        <p>Questions about a project? <a href="mailto:DominicNguyen817@gmail.com">DominicNguyen817@gmail.com</a></p>
+        <p>&copy; 2026 Dominic Nguyen</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
