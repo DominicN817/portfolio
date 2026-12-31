@@ -6,6 +6,7 @@
   <title>9:1 Internal Cycloidal Actuator by Dominic Nguyen</title>
   <meta name="description" content="A compact 9:1 joint actuator by Dominic Nguyen, with the motor, cycloidal reduction stage and driver electronics in one module.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/actuator.html">
+  <meta name="theme-color" content="#22330f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="9:1 Internal Cycloidal Actuator by Dominic Nguyen">
   <meta property="og:description" content="A compact 9:1 joint actuator by Dominic Nguyen, with the motor, cycloidal reduction stage and driver electronics in one module.">
@@ -41,7 +42,7 @@
       </div>
     </div>
     <div class="wrap">
-      <div class="cover drawing"><img src="assets/web/Actuatorxsection.webp" srcset="assets/web/Actuatorxsection-800.webp 800w, assets/web/Actuatorxsection.webp 1023w" sizes="(max-width: 1240px) 100vw, 1240px" width="1023" height="546" alt="9:1 Internal Cycloidal Actuator cross-section"></div>
+      <div class="cover drawing sheet"><img src="assets/web/Actuatorxsection.webp" srcset="assets/web/Actuatorxsection-800.webp 800w, assets/web/Actuatorxsection.webp 1023w" sizes="(max-width: 1240px) 100vw, 1240px" width="1023" height="546" alt="9:1 Internal Cycloidal Actuator cross-section"></div>
 
       <section class="block" id="overview">
         <h2>Overview</h2>
@@ -93,7 +94,7 @@
       <section class="block">
         <h2>Mechanical Design</h2>
         <div class="body">
-          <div class="picture-full"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Cycloidal actuator exploded view" loading="lazy"></div>
+          <div class="picture-full sheet"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Cycloidal actuator exploded view" loading="lazy"></div>
           <p>The actuator is built around an internal cycloidal stage: a ring of pins in a fixed housing, an eccentric-driven cycloidal disc that rolls against them, and an output flange that picks up the disc's counter-rotation through a set of output pins. The motor drives the eccentric shaft directly, so the entire reduction happens in one stage rather than a stacked gear train.</p>
           <p>Structural and housing components are designed to be 3D printed in PA12 carbon-fibre reinforced nylon, chosen for its stiffness-to-weight ratio and dimensional stability compared to standard nylon or PLA. The cycloidal disc and rotor, which see the highest contact stresses and need tight tolerances on the eccentric bore and pin profile, are being outsourced to a CNC machining company rather than printed, since the load-bearing rolling contact surfaces need better surface finish and dimensional accuracy than FDM printing can reliably hold.</p>
           <div class="note"><strong>Key design decisions</strong><p>The 9:1 ratio was chosen to keep the actuator within quasi-direct-drive territory, where the practical ceiling sits around 10:1. Pushing the ratio higher would trade away output speed for torque, making the joint feel sluggish and working against the fast, dynamic leg movement needed to get Grass jumping. The rotor and cycloidal discs were split out from the printed housing early in the design, once early tolerance studies showed printed pin-and-disc contact surfaces would introduce too much backlash for a jumping robot's joints.</p></div>

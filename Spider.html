@@ -6,6 +6,7 @@
   <title>4-Legged Spider Bot by Dominic Nguyen</title>
   <meta name="description" content="A walking robot with eight servos, an ESP32 and a small screen for a face, controlled from a phone.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Spider.html">
+  <meta name="theme-color" content="#22330f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="4-Legged Spider Bot by Dominic Nguyen">
   <meta property="og:description" content="A walking robot with eight servos, an ESP32 and a small screen for a face, controlled from a phone.">
@@ -82,8 +83,8 @@
         <h2>Mechanical Design</h2>
         <div class="body">
           <div class="pair">
-            <img src="assets/web/SpiderCAD.webp" width="527" height="355" alt="Spider Bot CAD render" class="whole" loading="lazy">
-            <img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 600px) 100vw, 430px" width="1600" height="1244" alt="Spider Bot" loading="lazy">
+            <div class="sheet"><img src="assets/web/SpiderCAD.webp" width="527" height="355" alt="Spider Bot CAD render" class="whole" loading="lazy"></div>
+            <div><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 600px) 100vw, 430px" width="1600" height="1244" alt="Spider Bot" loading="lazy"></div>
           </div>
           <p>The chassis and all leg components were designed in SolidWorks and printed in PLA. The four legs attach symmetrically to the corners of a central body plate that houses the electronics. Each leg consists of a hip segment driven by the first servo and a lower limb driven by the second, giving each leg its two degrees of freedom.</p>
           <p>The leg geometry was kept simple to make programming more tractable on a first build. Hot glue tips at the end of each foot improve grip on flat surfaces. All servo mounts use a slotted design so that horn alignment can be adjusted without reprinting parts.</p>
@@ -94,7 +95,7 @@
       <section class="block">
         <h2>Electronics and Circuit</h2>
         <div class="body">
-          <a class="drawing-link" href="assets/web/SpiderCircuit.webp" title="Open full size"><img src="assets/web/SpiderCircuit.webp" width="844" height="583" alt="Spider Bot schematic" loading="lazy"></a>
+          <a class="drawing-link sheet" href="assets/web/SpiderCircuit.webp" title="Open full size"><img src="assets/web/SpiderCircuit.webp" width="844" height="583" alt="Spider Bot schematic" loading="lazy"></a>
           <p>The circuit was designed in KiCad and centres on three main components working together: the ESP32 as the brain, a PCA9685 sixteen-channel PWM driver handling all servo signals over I2C, and a 7.4V lithium ion battery as the power source.</p>
           <div class="note"><strong>Component breakdown</strong><p>The ESP32 sends position commands to the PCA9685 over I2C, and the driver generates the corresponding PWM signals for each of the eight servos independently. A buck converter steps the battery voltage down for the logic components, while the servos draw directly from the battery through a shared power rail. An OLED display connects to the ESP32 over a second I2C bus and renders a simple face graphic on the front of the chassis.</p></div>
           <p>The biggest electrical challenge was current. Eight hobby servos drawing stall current simultaneously can pull far more than a small battery or microcontroller pin can safely supply. Routing all servo power through a dedicated rail from the battery, separate from the logic supply, kept the ESP32 and PCA9685 isolated from the servo current spikes. Managing wire tension from the body to the moving leg joints also required careful routing to prevent wires from binding or pulling at the connectors during movement.</p>

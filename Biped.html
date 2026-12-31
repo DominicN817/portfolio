@@ -6,6 +6,7 @@
   <title>Wheeled Bipedal Robot by Dominic Nguyen</title>
   <meta name="description" content="Grass balances on two wheels using cascaded PID control and is driven over Bluetooth. I led the firmware and electrical work.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Biped.html">
+  <meta name="theme-color" content="#22330f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Wheeled Bipedal Robot by Dominic Nguyen">
   <meta property="og:description" content="Grass balances on two wheels using cascaded PID control and is driven over Bluetooth. I led the firmware and electrical work.">
@@ -100,7 +101,7 @@
       <section class="block">
         <h2>Components &amp; Circuit</h2>
         <div class="body">
-          <a class="drawing-link" href="assets/web/GrassCircuit.webp" title="Open full size"><img src="assets/web/GrassCircuit.webp" srcset="assets/web/GrassCircuit-800.webp 800w, assets/web/GrassCircuit.webp 1026w" sizes="(max-width: 960px) 100vw, 860px" width="1026" height="705" alt="Grass circuit" loading="lazy"></a>
+          <a class="drawing-link sheet" href="assets/web/GrassCircuit.webp" title="Open full size"><img src="assets/web/GrassCircuit.webp" srcset="assets/web/GrassCircuit-800.webp 800w, assets/web/GrassCircuit.webp 1026w" sizes="(max-width: 960px) 100vw, 860px" width="1026" height="705" alt="Grass circuit" loading="lazy"></a>
           <p>The electronics were selected by first calculating the maximum torque needed at a significant tilt angle, then working outward from the motor spec to choose every other part. Budget was a hard constraint, with a target of under two hundred dollars for all components.</p>
           <div class="table-wrap"><table>
               <thead><tr><th scope="col">Module</th><th scope="col">Component</th><th scope="col">Key Specs</th></tr></thead>
@@ -120,7 +121,7 @@
       <section class="block">
         <h2>Control Theory</h2>
         <div class="body">
-          <a class="drawing-link" href="assets/web/BipedBlockDiagram.webp" title="Open full size"><img src="assets/web/BipedBlockDiagram.webp" width="1787" height="682" alt="Cascaded PID block diagram" loading="lazy"></a>
+          <a class="drawing-link sheet" href="assets/web/BipedBlockDiagram.webp" title="Open full size"><img src="assets/web/BipedBlockDiagram.webp" width="1787" height="682" alt="Cascaded PID block diagram" loading="lazy"></a>
           <p>The robot is modelled as a wheeled inverted pendulum. Two cascaded PID controllers form the core of the balance and motion system:</p>
           <div class="note"><strong>Inner loop: Balancing PID</strong><p>Takes the current tilt angle from the IMU and a tilt setpoint from the outer loop. Outputs a desired motor current, capped at a safe maximum. The duty cycle is then calculated from the motor armature equation, accounting for back-EMF, rather than relying on simple open-loop voltage control. This loop runs on a dedicated core of the ESP32 at a high fixed frequency.</p></div>
           <div class="note"><strong>Outer loop: Velocity PID</strong><p>Takes a user-commanded velocity setpoint and the current wheel velocity from the encoder. Outputs a tilt angle setpoint for the inner loop. Setting the velocity setpoint to zero makes Grass stand still; non-zero values cause controlled forward or backward motion. Capping the maximum duty cycle was critical, as uncapped PWM caused repeated motor overheating during early testing.</p></div>
