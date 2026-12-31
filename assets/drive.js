@@ -39,7 +39,7 @@
     cancelAnimationFrame(frame);
     last = 0;
     if (running && visible && !held) frame = requestAnimationFrame(tick);
-    button.textContent = running ? "Pause the drive" : "Run the drive";
+    button.textContent = running ? "Pause" : "Run";
   }
 
   function pointerAngle(event) {

@@ -3,156 +3,106 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wheeled Bipedal Robot, Dominic Nguyen</title>
-  <meta name="description" content="A wheeled robot that balances on two wheels for over five minutes using cascaded PID control, and is driven over Bluetooth. I led the firmware and electrical work.">
+  <title>Grass, a wheeled biped, by Dominic Nguyen</title>
+  <meta name="description" content="A two-legged robot that balances on its wheels, takes a shove and drives over Bluetooth. It has stayed up for more than five minutes.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/Biped.html">
-  <meta name="theme-color" content="#202123">
+  <meta name="theme-color" content="#121314">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Wheeled Bipedal Robot, Dominic Nguyen">
-  <meta property="og:description" content="A wheeled robot that balances on two wheels for over five minutes using cascaded PID control, and is driven over Bluetooth. I led the firmware and electrical work.">
+  <meta property="og:title" content="Grass, a wheeled biped, by Dominic Nguyen">
+  <meta property="og:description" content="A two-legged robot that balances on its wheels, takes a shove and drives over Bluetooth. It has stayed up for more than five minutes.">
   <meta property="og:url" content="https://dominicn817.github.io/portfolio/Biped.html">
-  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/Biped.jpg">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/grass.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/sections.js" defer></script>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="frame">
-    <header class="rail">
-      <p class="name"><a href="index.html">Dominic Nguyen</a></p>
-      <nav aria-label="Projects">
-        <ul class="rail-projects">
-        <li><a href="Drone.html" data-to="Drone">Trash Retrieval Drone</a></li>
-        <li><a href="Biped.html" data-to="Biped" aria-current="page">Wheeled Bipedal Robot</a>
-          <ul class="rail-sections">
-            <li><a href="#overview">Overview</a></li>
-            <li><a href="#video">Video</a></li>
-            <li><a href="#mechanical-design">Mechanical Design</a></li>
-            <li><a href="#components-circuit">Components &amp; Circuit</a></li>
-            <li><a href="#control-theory">Control Theory</a></li>
-            <li><a href="#firmware">Firmware</a></li>
-            <li><a href="#wireless-user-interface">Wireless User Interface</a></li>
-            <li><a href="#reflection">Reflection</a></li>
-          </ul>
-        </li>
-        <li><a href="actuator.html" data-to="actuator">9:1 Internal Cycloidal Actuator</a></li>
-        <li><a href="CycloidalReducer.html" data-to="CycloidalReducer">Cycloidal Reducer</a></li>
-        <li><a href="pms.html" data-to="pms">Propulsive Mechanical Spanner</a></li>
-        <li><a href="Spider.html" data-to="Spider">4-Legged Spider Robot</a></li>
-        </ul>
-      </nav>
-      <ul class="rail-links">
-        <li><a href="index.html#portfolio">All projects</a></li>
-        <li><a href="index.html#contact">About me</a></li>
-        <li><a href="assets/resume.pdf">Resume</a></li>
-        <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-        <li><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
+  <header class="bar">
+    <a class="me" href="index.html">Dominic Nguyen</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
       </ul>
-    </header>
-    <main id="main">
-      <div class="open">
-        <h1>Wheeled Bipedal Robot</h1>
-        <p class="lede">Grass balances on two wheels for over five minutes using cascaded PID control, and is driven over Bluetooth. I led the firmware and electrical work.</p>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-head">
+        <h1>Grass</h1>
+        <p>A two-legged robot that balances on its wheels, takes a shove and drives over Bluetooth. It has stayed up for more than five minutes.</p>
       </div>
-      <div class="cover"><img src="assets/web/Biped.webp" width="711" height="553" alt="Grass: Wheeled Bipedal Robot"></div>
-      <dl class="facts">
-        <div><dt>Year</dt><dd>2026</dd></div>
-        <div><dt>Duration</dt><dd>3 months</dd></div>
-        <div><dt>My Role</dt><dd>Firmware &amp; Electrical Lead</dd></div>
-        <div><dt>Team</dt><dd>Dominic Nguyen, Nicholas Yap</dd></div>
-        <div><dt>Status</dt><dd>Completed</dd></div>
-        <div class="all"><dt>Skills used</dt><dd>CAD / OnShape, 3D Printing (PLA &amp; TPU), Cascaded PID Control, Sensor Fusion &amp; Filtering, ESP32 Firmware (Arduino), Simulink Modelling, Bluetooth Low Energy (BLE), C# WinForms UI, Circuit Design (KiCad), Multiprocessing / RTOS</dd></div>
-      </dl>
+      <div class="machine" style="--size: 440px">
+        <div class="stand"><img src="assets/machines/grass.webp" width="325" height="416" alt="Two-legged robot with wheels for feet" class="fade-feet">
+        <ul class="parts">
+          <li class="l" style="--x: 30%; --y: 22%; --t: 28.2cqw; --reach: 150px"><span>Battery and electronics, kept high</span></li>
+          <li class="r" style="--x: 82%; --y: 38%; --t: 48.6cqw; --reach: 130px"><span>Motor wires run inside the legs</span></li>
+          <li class="l" style="--x: 66%; --y: 83%; --t: 106.2cqw; --reach: 330px"><span>Gearmotor with encoder</span></li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="credit"><p>Built over three months in 2026 with Nick Yap. I led the firmware and electronics.</p></section>
 
-      <section class="part" id="overview">
-        <h2>Overview</h2>
-        <p>Grass is a bipedal (two-legged), two-wheeled self-balancing robot with wireless user control that integrates mechanical, electrical, and software design into a single dynamic platform.</p>
-        <p>The system functions as an inverted pendulum on a cart, maintaining upright stability by actively driving two DC gearmotors mounted at the base of its legs. Because the system is inherently unstable, continuous feedback control is required to prevent tipping and to enable controlled motion.</p>
-        <p>Balance and motion are achieved using a dual cascaded PID control system: an inner loop that regulates tilt angle and an outer loop that manages translational velocity by generating a tilt setpoint. A custom C# WinForms interface communicates wirelessly via Bluetooth Low Energy for real-time command input and PID tuning.</p>
-      </section>
+    <section class="find">
+      <div class="say"><h2>See it balance</h2><p>Grass can stand still, drive forward and back, and recover from a push.</p></div>
+      <a class="film" href="https://www.youtube.com/watch?v=TUqeZ6tmTUU"><img src="assets/photos/grass-outside.webp" width="711" height="553" alt="Grass standing on a lawn in the sun" loading="lazy"><span>Watch on YouTube</span></a>
+    </section>
 
-      <section class="part" id="video">
-        <h2>Video</h2>
-        
-      </section>
+    <section class="find">
+      <div class="say">
+        <h2>Balance is one loop inside another</h2>
+        <p>Grass wants to fall over, so it never stops correcting. The outer loop compares wheel speed with the speed I ask for and answers with an angle to lean. The inner loop holds that lean by setting the motor current.</p><p>Ask for zero speed and it stands still. The controller runs on its own core of an ESP32, so reading sensors and handling Bluetooth can’t hold it up.</p>
+      </div>
+      <div class="loops"><svg viewBox="0 0 760 330" role="img" aria-label="Control diagram. A speed command goes into the speed loop, which sets a tilt target. The balance loop turns that into motor current. Wheel encoders feed the speed loop and the tilt sensor feeds the balance loop.">
+          <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
+          <g fill="none" stroke="#fff" stroke-width="1.5" marker-end="url(#a)"><path d="M10 90H128"/><path d="M280 90H368"/><path d="M520 90H608"/><path d="M684 120V286H204V122"/><path d="M684 200H444V122"/></g>
+          <g fill="#f1f1f0"><rect x="130" y="60" width="150" height="60" rx="4"/><rect x="370" y="60" width="150" height="60" rx="4"/><rect x="610" y="60" width="148" height="60" rx="4"/></g>
+          <g text-anchor="middle"><text class="on" x="205" y="96">Speed loop</text><text class="on" x="445" y="96">Balance loop</text><text class="on" x="684" y="96">Motors</text>
+          <text x="66" y="78">Speed</text><text x="324" y="78">Tilt</text><text x="564" y="78">Current</text><text x="564" y="190">Tilt sensor</text><text x="444" y="276">Wheel encoders</text></g>
+        </svg></div>
+    </section>
 
-      <section class="part" id="mechanical-design">
-        <h2>Mechanical Design</h2>
-        <figure><div class="shot"><img src="assets/web/GrassExplosion.webp" srcset="assets/web/GrassExplosion-800.webp 800w, assets/web/GrassExplosion.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="955" alt="Grass exploded view" loading="lazy"></div><figcaption>Grass exploded view</figcaption></figure>
-        <p>Grass was designed to be printed almost entirely out of PLA with the exception of the tires and the front and back bumpers, keeping costs and print time low. Because the robot would frequently fall during balance testing, the bumpers and battery tabs were printed in TPU for shock absorption and to protect the electronics hidden inside the chassis.</p>
-        <p>The chassis is split into several main components and designed around safety, easy access, proper ventilation, and modularity. Since the chassis acts as the point mass of the inverted pendulum, significant care was taken to keep the centre of mass high while balancing weight evenly front-to-back. The target height was selected based on inverted-pendulum calculations and the stall torque of the chosen motors. To keep the system lean, the legs feature weight-saving cut-outs and internal channels to route motor and encoder wires cleanly into the chassis.</p>
-        <div class="note"><strong>Key design decisions</strong><p>Power and signal wires are separated on opposite sides of the chassis to reduce electromagnetic crosstalk. Metal flange connectors replaced plastic shaft collars after repeated stripping under high torque. A medium wheel diameter was chosen after testing multiple sizes, striking a balance between reducing backlash and maintaining enough top speed to recover from disturbances.</p></div>
-      </section>
-
-      <section class="part" id="components-circuit">
-        <h2>Components &amp; Circuit</h2>
-        <figure><a class="shot sheet" href="assets/web/GrassCircuit.webp"><img src="assets/web/GrassCircuit.webp" srcset="assets/web/GrassCircuit-800.webp 800w, assets/web/GrassCircuit.webp 1026w" sizes="(max-width: 900px) 100vw, 1100px" width="1026" height="705" alt="Grass circuit" loading="lazy"></a><figcaption>Grass circuit. Select to open full size.</figcaption></figure>
-        <p>The electronics were selected by first calculating the maximum torque needed at a significant tilt angle, then working outward from the motor spec to choose every other part. Budget was a hard constraint, with a target of under two hundred dollars for all components.</p>
-        <div class="table-wrap"><table>
-              <thead><tr><th scope="col">Module</th><th scope="col">Component</th><th scope="col">Key Specs</th></tr></thead>
-              <tbody>
-              <tr><td>MCU</td><td data-label="Component">ESP32 WROOM</td><td data-label="Key Specs">Dual-core processor, onboard Wi-Fi and BLE, many GPIO pins</td></tr>
-              <tr><td>Motors and Encoders</td><td data-label="Component">FIT0493 DC Gearmotor (x2)</td><td data-label="Key Specs">Rated at twelve volts with high stall torque and a high-resolution quadrature encoder</td></tr>
-              <tr><td>Motor Controller</td><td data-label="Component">DFR0601 Dual Channel</td><td data-label="Key Specs">High current rating, dual channel, twelve volt input</td></tr>
-              <tr><td>IMU</td><td data-label="Component">MPU-6500</td><td data-label="Key Specs">Accelerometer and gyroscope with onboard low-pass filter, SPI interface</td></tr>
-              <tr><td>Battery</td><td data-label="Component">3S LiPo, 5200 mAh</td><td data-label="Key Specs">Approximately twelve volt output, over twenty minutes of runtime</td></tr>
-              <tr><td>Buck Converter</td><td data-label="Component">LM2596</td><td data-label="Key Specs">Steps the battery voltage down to five volts for logic components</td></tr>
-              </tbody>
-            </table></div>
-        <p>An emergency on/off switch is directly wired between the battery and all electronics and is accessible on the side of the chassis for a fast hardware-level disconnect. Hexagonal ventilation holes on the chassis allow airflow and visual monitoring of components without removing covers.</p>
-      </section>
-
-      <section class="part" id="control-theory">
-        <h2>Control Theory</h2>
-        <figure><a class="shot sheet" href="assets/web/BipedBlockDiagram.webp"><img src="assets/web/BipedBlockDiagram.webp" width="1787" height="682" alt="Cascaded PID block diagram" loading="lazy"></a><figcaption>Cascaded PID block diagram. Select to open full size.</figcaption></figure>
-        <p>The robot is modelled as a wheeled inverted pendulum. Two cascaded PID controllers form the core of the balance and motion system:</p>
-        <div class="note"><strong>Inner loop: Balancing PID</strong><p>Takes the current tilt angle from the IMU and a tilt setpoint from the outer loop. Outputs a desired motor current, capped at a safe maximum. The duty cycle is then calculated from the motor armature equation, accounting for back-EMF, rather than relying on simple open-loop voltage control. This loop runs on a dedicated core of the ESP32 at a high fixed frequency.</p></div>
-        <div class="note"><strong>Outer loop: Velocity PID</strong><p>Takes a user-commanded velocity setpoint and the current wheel velocity from the encoder. Outputs a tilt angle setpoint for the inner loop. Setting the velocity setpoint to zero makes Grass stand still; non-zero values cause controlled forward or backward motion. Capping the maximum duty cycle was critical, as uncapped PWM caused repeated motor overheating during early testing.</p></div>
-        <p>The system was first tuned manually, then a full Simulink model of the inverted pendulum was built to estimate initial PID gains and loop speeds before final hardware tuning. The tilt estimation loop runs at double the PID rate to ensure sensor data is never stale when the control loop fires.</p>
-      </section>
-
-      <section class="part" id="firmware">
-        <h2>Firmware</h2>
-        <p>The firmware runs on the dual-core ESP32 using FreeRTOS. The two cores are deliberately isolated to prevent timing interference:</p>
-        <div class="note"><strong>Core 0: Sensor and Communication</strong><p>An IMU task reads raw accelerometer and gyroscope data over SPI at a high fixed rate, applies scaling factors from the datasheet, and feeds the values into a Madgwick AHRS filter to produce a clean tilt angle estimate. A BLE server task handles all incoming command packets from the C# UI, parsing serial byte packets through a state machine to update PID coefficients, velocity setpoints, or trigger an e-stop.</p></div>
-        <div class="note"><strong>Core 1: PID and Motor Control</strong><p>A hardware timer fires via interrupt at a fixed rate, releasing a semaphore that wakes the PID task. The task reads encoder counts, computes wheel velocity through a double complementary filter to suppress noise spikes, then runs both PID loops using the FastPID integer-math library to minimise per-iteration delay. Motor direction and PWM are written to the motor controller, with a hard cutoff if tilt exceeds a safe threshold to protect hardware on a fall.</p></div>
-        <p>The IMU was initially connected over I2C, but motor noise caused repeated desyncing and sudden data shutdowns. Switching to SPI resolved both issues immediately. The Madgwick filter beta value was tuned to a low accelerometer weight and the onboard low-pass filter set to a cutoff around a hundred hertz, providing a smooth, low-latency tilt estimate that tracks slow tilts without reacting to vibration spikes.</p>
-      </section>
-
-      <section class="part" id="wireless-user-interface">
-        <h2>Wireless User Interface</h2>
-        <figure><a class="shot" href="assets/web/GrassUI.webp"><img src="assets/web/GrassUI.webp" srcset="assets/web/GrassUI-800.webp 800w, assets/web/GrassUI.webp 1221w" sizes="(max-width: 900px) 100vw, 1100px" width="1221" height="651" alt="User Interface" loading="lazy"></a><figcaption>User Interface. Select to open full size.</figcaption></figure>
-        <p>A custom C# WinForms application on a Windows PC acts as the BLE client. It scans for nearby BLE devices, pairs to the ESP32, and presents a virtual controller with directional buttons, a variable-speed slider, real-time PID tuning fields, a tilt-offset adjust, a sync button, and a large red E-Stop.</p>
-        <p>Commands are sent as plain UTF-8 strings with a leading command byte that tells the ESP32 what to do with the values that follow. BLE range exceeded the full length of the instrumentation lab with no measurable latency. Attempting to add a live telemetry chart overwhelmed the BLE stack and caused dangerous command lag, so it was removed in favour of stability.</p>
-      </section>
-
-      <section class="part" id="reflection">
-        <h2>Reflection</h2>
-        <div class="reflect"><h3>What Went Well</h3><p>The electronics and circuit design worked on the first try with no major iterations. Every component chosen met its rated specification. The mechanical chassis went through just one significant revision, and the BLE range far exceeded expectations, with Grass maintaining a stable connection from one end of the instrumentation lab to the other. Most importantly, the robot achieved all of its primary goals: self-balancing for over five minutes, forward and backward movement, impulse recovery, and wireless control.</p></div>
-        <div class="reflect"><h3>Challenges</h3><p>The motors were the largest source of problems. Two motors failed during testing: one overheated due to repeated high-speed direction reversals, and another had a brush burn out, causing significant delays waiting for replacements. Brushed DC gearmotors also introduced persistent backlash that the controller could not fully compensate for, resulting in small oscillations around the balance point. On the firmware side, I2C noise corruption from the motors required a full switch to SPI, and getting multiprocessing right on the ESP32, separating time-critical PID execution from sensing and BLE without priority inversions, took considerable experimentation. Trying to tune the PIDs by hand without a simulation cost several days of wasted effort before we built a Simulink model.</p></div>
-        <div class="reflect"><h3>What I Would Do Differently</h3><p>I would switch to higher rated and higher quality DC motors from the start. Using higher rated motors reduces the likelihood of brush burnout while higher quality motors reduce backlash and provide more symmetric response between the two wheels. I would also start with a Simulink model before touching hardware for any future control-theory project, as the simulation that saved us in the final week should have been the first step. On the firmware side, a more powerful MCU with additional cores would allow wireless data streaming without sacrificing control loop speed, removing the need for serial print workarounds during tuning. Finally, designing a PCB rather than using off-the-shelf modules would clean up wiring and reduce the overall chassis size.</p></div>
-      </section>
-
-      <section class="more">
-        <h2>More projects</h2>
-        <div class="tiles">
-        <article class="tile" id="t-actuator">
-          <div class="sheet"><img src="assets/web/ActuatorExplosion.webp" width="867" height="437" alt="Exploded view of the actuator showing the housing, stator, cycloidal stage, rotor, back plate and driver board" loading="lazy"></div>
-          <h2><a href="actuator.html">9:1 Internal Cycloidal Actuator</a></h2>
-        </article>
-        <article class="tile" id="t-CycloidalReducer">
-          <div><img src="assets/web/CycloidalReducer.webp" srcset="assets/web/CycloidalReducer-800.webp 800w, assets/web/CycloidalReducer.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1244" alt="Round green 3D-printed gearbox on a hexagonal stand" loading="lazy"></div>
-          <h2><a href="CycloidalReducer.html">Cycloidal Reducer</a></h2>
-        </article>
+    <section class="find">
+      <div class="say">
+        <h2>Motor noise was cutting off the tilt sensor</h2>
+        <p>The sensor first talked to the ESP32 over I2C. Electrical noise from the motors kept knocking the link out of step, and the readings would stop without warning. Moving it to SPI fixed that at once.</p><p>We also put power and signal wires on opposite sides of the body.</p>
+      </div>
+      <div class="show">
+          <figure><img src="assets/photos/grass-parts.webp" width="1500" height="895" alt="Grass pulled apart: covers, plates, main frame, thigh and calf legs, wheel rims and motor mounts" loading="lazy"><figcaption>The body is printed in PLA. The bumpers and battery tabs are soft TPU, because it falls a lot while being tuned.</figcaption></figure>
         </div>
-      </section>
-      <footer class="site-foot">&copy; 2026 Dominic Nguyen</footer>
-    </main>
-  </div>
+    </section>
+
+    <section class="find">
+      <div class="say">
+        <h2>Tuned live, from a laptop</h2>
+        <p>We wrote a Windows app in C# to drive Grass, change its controller gains while it balances and stop it in an emergency. A live chart was too much: the extra traffic delayed commands dangerously, so it came out.</p>
+      </div>
+      <div class="show">
+          <figure><img src="assets/photos/grass-app.webp" width="1221" height="651" alt="Control app with direction buttons, a speed slider, tuning fields and a red stop button, each labelled" loading="lazy"><figcaption>Every control in the app, labelled.</figcaption></figure>
+        </div>
+    </section>
+
+    <section class="find wide">
+      <div class="say">
+        <h2>What I’d do differently</h2>
+        <div><p>Simulate first. We lost several days tuning by hand before building a Simulink model that gave us sensible starting gains.</p><p>Use better motors. Two failed during testing, and slack in their gears left Grass rocking slightly around its balance point. That’s why I’m now building <a href="actuator.html">my own actuator</a>.</p></div>
+      </div>
+      
+    </section>
+
+    <a class="next" href="Drone.html">
+      <span>Next<strong>Trash retrieval drone</strong></span>
+      <img src="assets/machines/drone.webp" srcset="assets/machines/drone-s.webp 560w, assets/machines/drone.webp 1169w" sizes="400px" width="1169" height="767" alt="" loading="lazy">
+    </a>
+  </main>
+  <footer class="end">
+    <p>&copy; 2026 Dominic Nguyen</p>
+    <ul>
+      <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+    </ul>
+  </footer>
 </body>
 </html>

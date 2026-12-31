@@ -3,123 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cycloidal Reducer, Dominic Nguyen</title>
-  <meta name="description" content="A 3D-printed 25:1 gearbox for a NEMA 23 stepper motor, measured at 89% efficiency.">
+  <title>25:1 cycloidal reducer, by Dominic Nguyen</title>
+  <meta name="description" content="A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.">
   <link rel="canonical" href="https://dominicn817.github.io/portfolio/CycloidalReducer.html">
-  <meta name="theme-color" content="#202123">
+  <meta name="theme-color" content="#121314">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Cycloidal Reducer, Dominic Nguyen">
-  <meta property="og:description" content="A 3D-printed 25:1 gearbox for a NEMA 23 stepper motor, measured at 89% efficiency.">
+  <meta property="og:title" content="25:1 cycloidal reducer, by Dominic Nguyen">
+  <meta property="og:description" content="A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.">
   <meta property="og:url" content="https://dominicn817.github.io/portfolio/CycloidalReducer.html">
-  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/CycloidalReducer.jpg">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/reducer.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/sections.js" defer></script>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="frame">
-    <header class="rail">
-      <p class="name"><a href="index.html">Dominic Nguyen</a></p>
-      <nav aria-label="Projects">
-        <ul class="rail-projects">
-        <li><a href="Drone.html" data-to="Drone">Trash Retrieval Drone</a></li>
-        <li><a href="Biped.html" data-to="Biped">Wheeled Bipedal Robot</a></li>
-        <li><a href="actuator.html" data-to="actuator">9:1 Internal Cycloidal Actuator</a></li>
-        <li><a href="CycloidalReducer.html" data-to="CycloidalReducer" aria-current="page">Cycloidal Reducer</a>
-          <ul class="rail-sections">
-            <li><a href="#overview">Overview</a></li>
-            <li><a href="#how-a-cycloidal-drive-works">How a Cycloidal Drive Works</a></li>
-            <li><a href="#mechanical-design">Mechanical Design</a></li>
-            <li><a href="#efficiency-and-testing">Efficiency and Testing</a></li>
-            <li><a href="#reflection">Reflection</a></li>
-          </ul>
-        </li>
-        <li><a href="pms.html" data-to="pms">Propulsive Mechanical Spanner</a></li>
-        <li><a href="Spider.html" data-to="Spider">4-Legged Spider Robot</a></li>
-        </ul>
-      </nav>
-      <ul class="rail-links">
-        <li><a href="index.html#portfolio">All projects</a></li>
-        <li><a href="index.html#contact">About me</a></li>
-        <li><a href="assets/resume.pdf">Resume</a></li>
-        <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
-        <li><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
+  <header class="bar">
+    <a class="me" href="index.html">Dominic Nguyen</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
       </ul>
-    </header>
-    <main id="main">
-      <div class="open">
-        <h1>Cycloidal Reducer</h1>
-        <p class="lede">A 3D-printed 25:1 gearbox for a NEMA 23 stepper motor, measured at 89% efficiency.</p>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-head">
+        <h1>25:1 cycloidal reducer</h1>
+        <p>A gearbox printed in PLA that multiplies a stepper motor’s torque about 22 times.</p>
       </div>
-      <div class="cover"><img src="assets/web/CycloidalReducer.webp" srcset="assets/web/CycloidalReducer-800.webp 800w, assets/web/CycloidalReducer.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="1244" alt="25 to 1 Cycloidal Gearbox"></div>
-      <dl class="facts">
-        <div><dt>Year</dt><dd>2025</dd></div>
-        <div><dt>Duration</dt><dd>2 months</dd></div>
-        <div><dt>Motor</dt><dd>NEMA 23 Stepper</dd></div>
-        <div><dt>Reduction Ratio</dt><dd>25 : 1</dd></div>
-        <div><dt>Measured Efficiency</dt><dd>89%</dd></div>
-        <div><dt>Status</dt><dd>Completed</dd></div>
-        <div class="all"><dt>Skills used</dt><dd>CAD / SolidWorks, 3D Printing (PLA), Cycloidal Geometry, Tolerance Analysis, Mechanical Design, Efficiency Testing, Stepper Motor Integration</dd></div>
-      </dl>
+      <div class="machine" style="--size: 620px">
+        <div class="stand"><img src="assets/machines/reducer.webp" srcset="assets/machines/reducer-s.webp 560w, assets/machines/reducer.webp 1266w" sizes="(max-width: 860px) 90vw, 620px" width="1266" height="1265" alt="Round green printed gearbox seen from the front">
+        <ul class="parts">
+          <li class="r" style="--x: 50%; --y: 49%; --t: 49.0cqw; --reach: 360px"><span>Output</span></li>
+          <li class="r" style="--x: 87%; --y: 36%; --t: 36.0cqw; --reach: 130px"><span>Printed housing</span></li>
+          <li class="l" style="--x: 24%; --y: 27%; --t: 27.0cqw; --reach: 170px"><span>Edge of the disc</span></li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="credit"><p>A solo project, built over two months in 2025 for a NEMA 23 stepper motor.</p></section>
 
-      <section class="part" id="overview">
-        <h2>Overview</h2>
-        <p>This project is a compact cycloidal gearbox designed to significantly increase the output torque of a NEMA 23 stepper motor. A cycloidal drive achieves speed reduction through the eccentric rolling motion of cycloidal discs against a ring of pins, allowing for a high reduction ratio in a very small package.</p>
-        <p>The gearbox was designed, modelled, and printed entirely in-house. The drive runs at a reduction ratio of twenty-five to one and uses a dual disc arrangement offset by half a pitch to balance eccentric loads and reduce vibration. Nylon spacers are used at all contact points to reduce friction, with PLA pins inside the outer nylon spacers and M3 bolts carrying the inner nylon spacers. Efficiency testing against the NEMA 23's stall torque yielded a measured output of 89%, which is a strong result for a fully printed mechanism at this reduction ratio.</p>
-        <p>The project served as a deep dive into the geometry of cycloidal mechanisms, the tolerances involved in 3D printed drivetrains, and the practical tradeoffs between gear ratio, efficiency, and backlash in compact actuator design.</p>
-      </section>
-
-      <section class="part" id="how-a-cycloidal-drive-works">
-        <h2>How a Cycloidal Drive Works</h2>
-        <figure><div class="shot sheet"><img src="assets/web/ReducerCrossCAD.webp" width="807" height="524" alt="Cycloidal gearbox cross section" loading="lazy"></div><figcaption>Cycloidal gearbox cross section</figcaption></figure>
-        <p>A cycloidal drive reduces speed through the eccentric rolling motion of a cycloidal disc. An eccentric bearing on the input shaft causes the disc to wobble in a circular path. The outer edge of the disc is shaped as a curtate cycloid and rolls against a ring of fixed outer pins on the housing, causing the disc to rotate slowly in the opposite direction to the input. Output pins pass through holes in the disc and transfer this slow rotation to the output shaft, cancelling the wobble and producing smooth, concentric rotation.</p>
-        <p>The reduction ratio is determined by the number of outer pins. With 26 pins, the disc completes one full rotation for every twenty-five rotations of the input. Because many pins are in contact with the disc simultaneously, the load is distributed across multiple contact points at once, making cycloidal drives highly compact, backdriveable, and immune to backlash.</p>
-        <p>This design uses two cycloidal discs stacked and offset by half a pitch from each other. This balances the eccentric load on the input bearing, reduces vibration at high speed, and smooths the output torque by ensuring continuous engagement between the discs and the pin ring throughout the full rotation cycle.</p>
-      </section>
-
-      <section class="part" id="mechanical-design">
-        <h2>Mechanical Design</h2>
-        <figure><div class="shot sheet"><img src="assets/web/ReducerCAD.webp" width="784" height="550" alt="Cycloidal gearbox CAD" loading="lazy"></div><figcaption>Cycloidal gearbox CAD</figcaption></figure>
-        <p>The gearbox was modelled in SolidWorks. The cycloidal disc profile was generated parametrically from the pin circle radius, pin radius, and eccentricity, ensuring the disc geometry rolls cleanly against the pin ring without interference or excessive clearance. All major components were designed to be printed on a standard FDM printer in PLA without supports where possible.</p>
-        <div class="note"><strong>Key components</strong><p>The assembly consists of a housing with press-fit outer pins, an eccentric input shaft that mounts directly onto the stepper motor shaft, a cycloidal disc with output pin holes, an output carrier with output pins, and a pair of output shaft bearings. The eccentric bearing sits between the input shaft and the disc and is the single most tolerance-sensitive part of the assembly.</p></div>
-        <p>Tolerances throughout the design were kept deliberately loose on the first print to allow for manual fit testing and iterative tightening. Clearance between the cycloidal disc and the outer pins was the primary tuning parameter: too tight and the drive binds, too loose and backlash increases. Several disc iterations were printed before a satisfactory running fit was achieved.</p>
-      </section>
-
-      <section class="part" id="efficiency-and-testing">
-        <h2>Efficiency and Testing</h2>
-        <figure><div class="shot"><img src="assets/web/EfficiencyTest.webp" srcset="assets/web/EfficiencyTest-800.webp 800w, assets/web/EfficiencyTest.webp 1600w" sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="1200" alt="Gearbox efficiency testing" loading="lazy"></div><figcaption>Gearbox efficiency testing</figcaption></figure>
-        <p>Efficiency was measured by comparing the theoretical output torque, calculated from the input torque multiplied by the reduction ratio, against the actual torque delivered at the output shaft under a known load. The measured efficiency of 89% is a notably strong result for a fully printed drivetrain at a 25:1 ratio. Precision machined commercial cycloidal reducers typically achieve 90 to 95% under similar conditions, so reaching 89% with FDM-printed PLA and nylon spacers as the sole bearing surfaces is a meaningful outcome. Both the outer pins and the M3 output bolts carry nylon spacers that are free to roll against the disc, but friction between the bore of each spacer and the pin or bolt running through it is the primary source of loss.</p>
-        <div class="note"><strong>Sources of loss</strong><p>Both contact sets use a freely rolling nylon spacer, so the disc surface sees rolling contact at all points. The dominant friction is internal: the bore of each nylon spacer slides against its pin or bolt as the spacer rotates. This is a plain bearing interface with no lubrication groove or clearance fit, so resistance accumulates across all contact points simultaneously. Grease applied to these interfaces improved efficiency noticeably during testing, and the final measurement reflects the lubricated condition.</p></div>
-        <p>The 89% efficiency at this reduction ratio means very little of the motor's input power is lost to heat, and the stepper motor's usable holding torque at the output is increased by a factor of roughly 22. That was the primary goal of the project, and the result validates the design approach for printed cycloidal mechanisms.</p>
-      </section>
-
-      <section class="part" id="reflection">
-        <h2>Reflection</h2>
-        <div class="reflect"><h3>What Went Well</h3><p>The parametric disc profile worked correctly on the first generation, requiring no corrections to the underlying geometry. Assembly was straightforward once tolerances were dialled in, and the gearbox ran smoothly with minimal binding. The final measured efficiency of 89% exceeded initial expectations for a fully printed mechanism, validating the design approach and the decision to use lubrication at the contact surfaces. For a PLA drive with no precision ground surfaces, this result compares favourably against commercial machined alternatives.</p></div>
-        <div class="reflect"><h3>Challenges</h3><p>Getting the clearance between the cycloidal disc and the outer pin ring right took the most iteration. FDM printing introduces dimensional variance that is difficult to predict analytically, so several disc versions had to be printed and tested by hand before a reliable running fit was found. The eccentric bearing was also challenging: at this scale, even small amounts of slop in the bearing seat caused audible wobble and increased vibration at higher input speeds.</p></div>
-        <div class="reflect"><h3>What I Would Do Differently</h3><p>I would try to make the entire thing more compact by replacing the outer pins and nylon spacers with rounded teeth embedded into the casing, printed out of nylon. While using non-rotating components would slightly reduce the efficiency, the current size of the reducer is too large and it is quite difficult to find a proper use case for it.</p></div>
-      </section>
-
-      <section class="more">
-        <h2>More projects</h2>
-        <div class="tiles">
-        <article class="tile" id="t-pms">
-          <div><img src="assets/web/PMS.webp" srcset="assets/web/PMS-800.webp 800w, assets/web/PMS.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1243" alt="VEX robot standing on a table with its two arms folded upright" loading="lazy"></div>
-          <h2><a href="pms.html">Propulsive Mechanical Spanner</a></h2>
-        </article>
-        <article class="tile" id="t-Spider">
-          <div><img src="assets/web/Spider.webp" srcset="assets/web/Spider-800.webp 800w, assets/web/Spider.webp 1600w" sizes="(max-width: 640px) 100vw, 550px" width="1600" height="1244" alt="Small black four-legged robot with a smiling face on its screen" loading="lazy"></div>
-          <h2><a href="Spider.html">4-Legged Spider Robot</a></h2>
-        </article>
+    <section class="find">
+      <div class="say">
+        <h2>26 pins make 25 to 1</h2>
+        <p>An off-centre shaft rolls a lobed disc around a ring of 26 pins. Every turn of the motor moves the disc along by one lobe, so 25 turns in make one turn out. Many pins share the load at once, which keeps the gearbox small for its ratio.</p>
+      </div>
+      <div class="show">
+          <figure><div class="bench"><img src="assets/machines/reducer-front.webp" width="448" height="447" alt="Front view of the gearbox with 26 pins around a lobed disc" loading="lazy"></div><figcaption>The disc in blue, inside its ring of pins.</figcaption></figure>
         </div>
-      </section>
-      <footer class="site-foot">&copy; 2026 Dominic Nguyen</footer>
-    </main>
-  </div>
+    </section>
+
+    <section class="find">
+      <div class="say">
+        <h2>A second disc cancels the wobble</h2>
+        <p>One disc swinging off centre would shake the gearbox. A second, set half a pitch away, balances it and smooths the output.</p>
+      </div>
+      <div class="show">
+          <figure><div class="bench"><img src="assets/machines/reducer-section.webp" width="198" height="447" alt="Side section of the gearbox showing two thin discs side by side" loading="lazy"></div><figcaption>The two discs, seen from the side.</figcaption></figure>
+        </div>
+    </section>
+
+    <section class="find wide">
+      <div class="say">
+        <h2>89% efficient, and printed</h2>
+        <div><p>I compared the torque coming out with what the ratio should give. The result was 89%. Machined commercial units usually reach 90 to 95%.</p><p>Most of the loss comes from nylon spacers sliding on the pins they ride on. Grease helped noticeably, and the figure includes it.</p></div>
+      </div>
+      
+    </section>
+
+    <section class="find wide">
+      <div class="say">
+        <h2>What I’d do differently</h2>
+        <div><p>The fit between disc and pins took several prints to get right: too tight and it binds, too loose and it has play. It’s also bigger than it needs to be. I’d replace the pins and spacers with rounded teeth printed straight into a nylon housing, and accept slightly lower efficiency.</p></div>
+      </div>
+      
+    </section>
+
+    <a class="next" href="gap-crossing-robot.html">
+      <span>Next<strong>Gap-crossing robot</strong></span>
+      <img src="assets/machines/gap-robot.webp" srcset="assets/machines/gap-robot-s.webp 560w, assets/machines/gap-robot.webp 643w" sizes="400px" width="643" height="1224" alt="" loading="lazy">
+    </a>
+  </main>
+  <footer class="end">
+    <p>&copy; 2026 Dominic Nguyen</p>
+    <ul>
+      <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+    </ul>
+  </footer>
 </body>
 </html>
