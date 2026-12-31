@@ -1,632 +1,181 @@
 <!DOCTYPE html>
-<html class="no-js">
+<html lang="en">
 <head>
-    <title>Grass: Wheeled Bipedal Robot · Dominic Nguyen</title>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-    <link href='https://fonts.googleapis.com/css?family=Dosis:200,300,400,500|Lato:300,400,700,900|Raleway:400,200,300,500,100|Titillium+Web:400,200,300italic,300,200italic' rel='stylesheet' type='text/css'>
-
-    <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-        :root {
-            --dark:    #1a1a1a;
-            --mid:     #2d2d2d;
-            --light:   #f5f5f5;
-            --white:   #ffffff;
-            --accent:  #888;
-            --border:  #e0e0e0;
-        }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: 'Lato', sans-serif;
-            font-weight: 300;
-            color: var(--dark);
-            background: var(--white);
-            line-height: 1.7;
-        }
-
-        /* ── Navigation ── */
-        #navigation {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: var(--dark);
-            padding: 18px 0;
-        }
-
-        .nav-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 30px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo-text {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 300;
-            font-size: 1.4rem;
-            color: var(--white);
-            text-decoration: none;
-            letter-spacing: 0.05em;
-        }
-
-        .back-link {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.85rem;
-            color: var(--accent);
-            text-decoration: none;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            transition: color 0.2s;
-        }
-
-        .back-link:hover { color: var(--white); }
-
-        /* ── Hero ── */
-        #hero {
-            background: var(--dark);
-            color: var(--white);
-            padding: 90px 30px 70px;
-            text-align: center;
-        }
-
-        .project-category {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.78rem;
-            letter-spacing: 0.25em;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 18px;
-        }
-
-        #hero h1 {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 200;
-            font-size: clamp(2.4rem, 6vw, 4rem);
-            letter-spacing: 0.04em;
-            line-height: 1.1;
-            margin-bottom: 16px;
-        }
-
-        .hero-byline {
-            font-family: 'Lato', sans-serif;
-            font-weight: 300;
-            font-size: 0.95rem;
-            color: var(--accent);
-            letter-spacing: 0.05em;
-        }
-
-        /* ── Hero Image ── */
-        .hero-image-wrap {
-            max-width: 600px;
-            margin: 0 auto;
-            transform: translateY(-50px);
-        }
-
-        .hero-image-wrap img {
-            width: 100%;
-            display: block;
-            border: 1px solid var(--border);
-            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
-        }
-
-        /* ── Content ── */
-        #content {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 80px 30px 60px;
-        }
-
-        /* ── Section title ── */
-        .block_title {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 200;
-            font-size: 2rem;
-            letter-spacing: 0.08em;
-            color: var(--dark);
-            text-align: center;
-            margin-bottom: 14px;
-        }
-
-        .section-rule {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-bottom: 40px;
-        }
-
-        .section-rule::before,
-        .section-rule::after {
-            content: '';
-            flex: 1;
-            height: 1px;
-            background: var(--border);
-        }
-
-        /* ── Overview ── */
-        #overview {
-            margin-bottom: 70px;
-        }
-
-        .overview-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: start;
-        }
-
-        .overview-text p {
-            font-size: 1rem;
-            color: #444;
-            margin-bottom: 16px;
-        }
-
-        .meta-list {
-            list-style: none;
-            border-top: 1px solid var(--border);
-        }
-
-        .meta-list li {
-            display: flex;
-            justify-content: space-between;
-            padding: 12px 0;
-            border-bottom: 1px solid var(--border);
-            font-size: 0.88rem;
-        }
-
-        .meta-list li .label {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 400;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            font-size: 0.75rem;
-            color: var(--accent);
-            padding-top: 2px;
-        }
-
-        .meta-list li .value {
-            font-weight: 400;
-            color: var(--dark);
-            text-align: right;
-        }
-
-        /* ── Details / Skills tags ── */
-        #details {
-            margin-bottom: 70px;
-        }
-
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 8px;
-        }
-
-        .tag {
-            font-family: 'Raleway', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 400;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            border: 1px solid var(--dark);
-            padding: 5px 14px;
-            color: var(--dark);
-        }
-
-        /* ── Steps / Process ── */
-        #process {
-            margin-bottom: 70px;
-        }
-
-        .steps {
-            counter-reset: step;
-            display: flex;
-            flex-direction: column;
-            gap: 30px;
-        }
-
-        .step {
-            display: grid;
-            grid-template-columns: 48px 1fr;
-            gap: 20px;
-            align-items: start;
-        }
-
-        .step-num {
-            counter-increment: step;
-            font-family: 'Dosis', sans-serif;
-            font-weight: 200;
-            font-size: 2rem;
-            color: var(--border);
-            line-height: 1;
-        }
-
-        .step-body h4 {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 400;
-            font-size: 1.05rem;
-            margin-bottom: 6px;
-            letter-spacing: 0.04em;
-        }
-
-        .step-body p {
-            font-size: 0.95rem;
-            color: #555;
-        }
-
-        /* ── Gallery ── */
-        #gallery {
-            margin-bottom: 70px;
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 16px;
-        }
-
-        .gallery-grid img {
-            width: 100%;
-            display: block;
-            border: 1px solid var(--border);
-            transition: opacity 0.2s;
-        }
-
-        .gallery-grid img:hover { opacity: 0.85; }
-
-        /* ── Back to projects CTA ── */
-        #cta {
-            text-align: center;
-            padding: 60px 30px;
-            border-top: 1px solid var(--border);
-        }
-
-        .btn-outline {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 300;
-            font-size: 0.82rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--dark);
-            border: 1px solid var(--dark);
-            padding: 14px 36px;
-            text-decoration: none;
-            display: inline-block;
-            transition: background 0.2s, color 0.2s;
-        }
-
-        .btn-outline:hover {
-            background: var(--dark);
-            color: var(--white);
-        }
-
-        /* ── Footer ── */
-        footer {
-            background: var(--dark);
-            color: var(--accent);
-            text-align: center;
-            padding: 24px;
-            font-family: 'Raleway', sans-serif;
-            font-size: 0.78rem;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
-
-        /* ── Component section headings ── */
-        .component-heading {
-            font-family: 'Dosis', sans-serif;
-            font-weight: 300;
-            font-size: 1.3rem;
-            letter-spacing: 0.06em;
-            margin-bottom: 14px;
-        }
-
-        .component-text {
-            font-size: 0.97rem;
-            color: #555;
-            line-height: 1.85;
-        }
-
-        /* ── Spec table ── */
-        .spec-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.88rem;
-            margin-top: 20px;
-        }
-
-        .spec-table th {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 400;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            font-size: 0.72rem;
-            color: var(--accent);
-            text-align: left;
-            padding: 10px 12px;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .spec-table td {
-            padding: 10px 12px;
-            border-bottom: 1px solid var(--border);
-            color: #444;
-            vertical-align: top;
-        }
-
-        .spec-table tr:last-child td { border-bottom: none; }
-
-        /* ── Callout box ── */
-        .callout {
-            border-left: 3px solid var(--dark);
-            padding: 16px 20px;
-            background: var(--light);
-            margin: 24px 0;
-            font-size: 0.94rem;
-            color: #444;
-        }
-
-        .callout strong {
-            font-family: 'Raleway', sans-serif;
-            font-weight: 400;
-            font-size: 0.72rem;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            display: block;
-            margin-bottom: 6px;
-            color: var(--accent);
-        }
-
-        /* ── Responsive ── */
-        @media (max-width: 680px) {
-            .overview-grid { grid-template-columns: 1fr; gap: 30px; }
-            .gallery-grid  { grid-template-columns: 1fr; }
-            .hero-image-wrap { transform: translateY(20px); }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wheeled Bipedal Robot by Dominic Nguyen</title>
+  <meta name="description" content="Grass balances on two wheels using cascaded PID control and is driven over Bluetooth. I led the firmware and electrical work.">
+  <link rel="canonical" href="https://dominicn817.github.io/portfolio/Biped.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wheeled Bipedal Robot by Dominic Nguyen">
+  <meta property="og:description" content="Grass balances on two wheels using cascaded PID control and is driven over Bluetooth. I led the firmware and electrical work.">
+  <meta property="og:url" content="https://dominicn817.github.io/portfolio/Biped.html">
+  <meta property="og:image" content="https://dominicn817.github.io/portfolio/assets/share/Biped.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-nav on-green">
+    <nav class="wrap" aria-label="Main">
+      <a class="site-name" href="index.html">Dominic Nguyen</a>
+      <ul>
+        <li><a href="index.html#portfolio">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="assets/resume.pdf">Resume</a></li>
+        <li class="wide-only"><a href="https://instagram.com/dominicnguyen">Instagram</a></li>
+        <li class="wide-only"><a href="https://www.linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Navigation -->
-    <section id="navigation">
-        <div class="nav-inner">
-            <a href="index.html" class="logo-text">Dominic Nguyen</a>
-            <a href="index.html#portfolio" class="back-link">← All Projects</a>
-        </div>
-    </section>
-
-    <!-- Hero -->
-    <section id="hero">
-        <p class="project-category">Dominic Nguyen & Nick Yap</p>
-        <h1>Wheeled Bipedal Robot</h1>
-        <p class="hero-byline">Mechanical Design &nbsp;·&nbsp; Electrical &nbsp;·&nbsp; Firmware</p>
-    </section>
-
-    <!-- Hero Image -->
-    <div style="background: var(--dark); padding-bottom: 60px;">
-        <div class="hero-image-wrap">
-            <img src="assets/images/Biped.png" alt="Grass: Wheeled Bipedal Robot">
-        </div>
+  <main id="main">
+    <div class="title on-green">
+      <div class="wrap">
+      <h1>Wheeled Bipedal Robot</h1>
+      <p>Mechanical Design, Electrical, Firmware<br>Dominic Nguyen &amp; Nick Yap</p>
+      </div>
     </div>
+    <div class="wrap">
+      <div class="cover"><img src="assets/web/Biped.webp" width="711" height="553" alt="Grass: Wheeled Bipedal Robot"></div>
 
-    <!-- Main Content -->
-    <div id="content">
-
-        <!-- Overview -->
-        <section id="overview">
-            <div class="section-rule"><h2 class="block_title">Overview</h2></div>
-            <div class="overview-grid">
-                <div class="overview-text">
-                    <p>Grass is a bipedal (two-legged), two-wheeled self-balancing robot with wireless user control that integrates mechanical, electrical, and software design into a single dynamic platform.</p>
-                    <p>The system functions as an inverted pendulum on a cart, maintaining upright stability by actively driving two DC gearmotors mounted at the base of its legs. Because the system is inherently unstable, continuous feedback control is required to prevent tipping and to enable controlled motion.</p>
-                    <p>Balance and motion are achieved using a dual cascaded PID control system: an inner loop that regulates tilt angle and an outer loop that manages translational velocity by generating a tilt setpoint. A custom C# WinForms interface communicates wirelessly via Bluetooth Low Energy for real-time command input and PID tuning.</p>
-                </div>
-                <ul class="meta-list">
-                    <li><span class="label">Year</span>       <span class="value">2026</span></li>
-                    <li><span class="label">Duration</span>   <span class="value">3 months</span></li>
-                    <li><span class="label">My Role</span>    <span class="value">Firmware & Electrical Lead</span></li>
-                    <li><span class="label">Team</span>       <span class="value">Dominic Nguyen, Nicholas Yap</span></li>
-                    <li><span class="label">Status</span>     <span class="value">Completed</span></li>
-                </ul>
+      <section class="block" id="overview">
+        <h2>Overview</h2>
+        <div class="body">
+          <div class="overview">
+            <div>
+              <p>Grass is a bipedal (two-legged), two-wheeled self-balancing robot with wireless user control that integrates mechanical, electrical, and software design into a single dynamic platform.</p>
+              <p>The system functions as an inverted pendulum on a cart, maintaining upright stability by actively driving two DC gearmotors mounted at the base of its legs. Because the system is inherently unstable, continuous feedback control is required to prevent tipping and to enable controlled motion.</p>
+              <p>Balance and motion are achieved using a dual cascaded PID control system: an inner loop that regulates tilt angle and an outer loop that manages translational velocity by generating a tilt setpoint. A custom C# WinForms interface communicates wirelessly via Bluetooth Low Energy for real-time command input and PID tuning.</p>
             </div>
-        </section>
+            <dl class="facts">
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Duration</dt><dd>3 months</dd></div>
+              <div><dt>My Role</dt><dd>Firmware &amp; Electrical Lead</dd></div>
+              <div><dt>Team</dt><dd>Dominic Nguyen, Nicholas Yap</dd></div>
+              <div><dt>Status</dt><dd>Completed</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
 
-        <!-- Skills Used -->
-        <section id="details">
-            <div class="section-rule"><h2 class="block_title">Skills Used</h2></div>
-            <div class="tags">
-                <span class="tag">CAD / OnShape</span>
-                <span class="tag">3D Printing (PLA & TPU)</span>
-                <span class="tag">Cascaded PID Control</span>
-                <span class="tag">Sensor Fusion & Filtering</span>
-                <span class="tag">ESP32 Firmware (Arduino)</span>
-                <span class="tag">Simulink Modelling</span>
-                <span class="tag">Bluetooth Low Energy (BLE)</span>
-                <span class="tag">C# WinForms UI</span>
-                <span class="tag">Circuit Design (KiCad)</span>
-                <span class="tag">Multiprocessing / RTOS</span>
-            </div>
-        </section>
+      <section class="block" id="details">
+        <h2>Skills Used</h2>
+        <div class="body">
+          <ul class="skills">
+            <li>CAD / OnShape</li>
+            <li>3D Printing (PLA &amp; TPU)</li>
+            <li>Cascaded PID Control</li>
+            <li>Sensor Fusion &amp; Filtering</li>
+            <li>ESP32 Firmware (Arduino)</li>
+            <li>Simulink Modelling</li>
+            <li>Bluetooth Low Energy (BLE)</li>
+            <li>C# WinForms UI</li>
+            <li>Circuit Design (KiCad)</li>
+            <li>Multiprocessing / RTOS</li>
+          </ul>
+        </div>
+      </section>
 
-        <!-- Video -->
-        <section id="video" style="margin-bottom: 70px;">
-            <div class="section-rule"><h2 class="block_title">Video</h2></div>
-            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-                <iframe
-                    src="https://www.youtube.com/embed/TUqeZ6tmTUU"
-                    title="Grass: Wheeled Bipedal Robot"
-                    frameborder="0"
-                    allowfullscreen
-                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 1px solid var(--border);">
-                </iframe>
-            </div>
-        </section>
+      <section class="block" id="video">
+        <h2>Video</h2>
+        <div class="body">
+          <div class="video"><iframe src="https://www.youtube.com/embed/TUqeZ6tmTUU" title="Grass: Wheeled Bipedal Robot" loading="lazy" allowfullscreen></iframe></div>
+        </div>
+      </section>
 
-        <!-- Details -->
-        <section id="components" style="margin-bottom: 70px;">
-            <div class="section-rule"><h2 class="block_title">Details</h2></div>
+      <section class="block">
+        <h2>Mechanical Design</h2>
+        <div class="body">
+          <div class="picture-full"><img src="assets/web/GrassExplosion.webp" srcset="assets/web/GrassExplosion-800.webp 800w, assets/web/GrassExplosion.webp 1600w" sizes="(max-width: 960px) 100vw, 860px" width="1600" height="955" alt="Grass exploded view" loading="lazy"></div>
+          <p>Grass was designed to be printed almost entirely out of PLA with the exception of the tires and the front and back bumpers, keeping costs and print time low. Because the robot would frequently fall during balance testing, the bumpers and battery tabs were printed in TPU for shock absorption and to protect the electronics hidden inside the chassis.</p>
+          <p>The chassis is split into several main components and designed around safety, easy access, proper ventilation, and modularity. Since the chassis acts as the point mass of the inverted pendulum, significant care was taken to keep the centre of mass high while balancing weight evenly front-to-back. The target height was selected based on inverted-pendulum calculations and the stall torque of the chosen motors. To keep the system lean, the legs feature weight-saving cut-outs and internal channels to route motor and encoder wires cleanly into the chassis.</p>
+          <div class="note"><strong>Key design decisions</strong><p>Power and signal wires are separated on opposite sides of the chassis to reduce electromagnetic crosstalk. Metal flange connectors replaced plastic shaft collars after repeated stripping under high torque. A medium wheel diameter was chosen after testing multiple sizes, striking a balance between reducing backlash and maintaining enough top speed to recover from disturbances.</p></div>
+        </div>
+      </section>
 
-            <!-- Mechanical -->
-            <div style="margin-bottom: 50px;">
-                <h3 class="component-heading">Mechanical Design</h3>
-                <img src="assets/images/GrassExplosion.jpg" alt="Grass exploded view" style="width: 100%; border: 1px solid var(--border); margin-bottom: 16px;">
-                <p class="component-text">Grass was designed to be printed almost entirely out of PLA with the exception of the tires and the front and back bumpers, keeping costs and print time low. Because the robot would frequently fall during balance testing, the bumpers and battery tabs were printed in TPU for shock absorption and to protect the electronics hidden inside the chassis.</p>
-                <p class="component-text" style="margin-top: 12px;">The chassis is split into several main components and designed around safety, easy access, proper ventilation, and modularity. Since the chassis acts as the point mass of the inverted pendulum, significant care was taken to keep the centre of mass high while balancing weight evenly front-to-back. The target height was selected based on inverted-pendulum calculations and the stall torque of the chosen motors. To keep the system lean, the legs feature weight-saving cut-outs and internal channels to route motor and encoder wires cleanly into the chassis.</p>
+      <section class="block">
+        <h2>Components &amp; Circuit</h2>
+        <div class="body">
+          <a class="drawing-link" href="assets/web/GrassCircuit.webp" title="Open full size"><img src="assets/web/GrassCircuit.webp" srcset="assets/web/GrassCircuit-800.webp 800w, assets/web/GrassCircuit.webp 1026w" sizes="(max-width: 960px) 100vw, 860px" width="1026" height="705" alt="Grass circuit" loading="lazy"></a>
+          <p>The electronics were selected by first calculating the maximum torque needed at a significant tilt angle, then working outward from the motor spec to choose every other part. Budget was a hard constraint, with a target of under two hundred dollars for all components.</p>
+          <div class="table-wrap"><table>
+              <thead><tr><th scope="col">Module</th><th scope="col">Component</th><th scope="col">Key Specs</th></tr></thead>
+              <tbody>
+              <tr><td>MCU</td><td data-label="Component">ESP32 WROOM</td><td data-label="Key Specs">Dual-core processor, onboard Wi-Fi and BLE, many GPIO pins</td></tr>
+              <tr><td>Motors and Encoders</td><td data-label="Component">FIT0493 DC Gearmotor (x2)</td><td data-label="Key Specs">Rated at twelve volts with high stall torque and a high-resolution quadrature encoder</td></tr>
+              <tr><td>Motor Controller</td><td data-label="Component">DFR0601 Dual Channel</td><td data-label="Key Specs">High current rating, dual channel, twelve volt input</td></tr>
+              <tr><td>IMU</td><td data-label="Component">MPU-6500</td><td data-label="Key Specs">Accelerometer and gyroscope with onboard low-pass filter, SPI interface</td></tr>
+              <tr><td>Battery</td><td data-label="Component">3S LiPo, 5200 mAh</td><td data-label="Key Specs">Approximately twelve volt output, over twenty minutes of runtime</td></tr>
+              <tr><td>Buck Converter</td><td data-label="Component">LM2596</td><td data-label="Key Specs">Steps the battery voltage down to five volts for logic components</td></tr>
+              </tbody>
+            </table></div>
+          <p>An emergency on/off switch is directly wired between the battery and all electronics and is accessible on the side of the chassis for a fast hardware-level disconnect. Hexagonal ventilation holes on the chassis allow airflow and visual monitoring of components without removing covers.</p>
+        </div>
+      </section>
 
-                <div class="callout">
-                    <strong>Key design decisions</strong>
-                    Power and signal wires are separated on opposite sides of the chassis to reduce electromagnetic crosstalk. Metal flange connectors replaced plastic shaft collars after repeated stripping under high torque. A medium wheel diameter was chosen after testing multiple sizes, striking a balance between reducing backlash and maintaining enough top speed to recover from disturbances.
-                </div>
-            </div>
+      <section class="block">
+        <h2>Control Theory</h2>
+        <div class="body">
+          <a class="drawing-link" href="assets/web/BipedBlockDiagram.webp" title="Open full size"><img src="assets/web/BipedBlockDiagram.webp" width="1787" height="682" alt="Cascaded PID block diagram" loading="lazy"></a>
+          <p>The robot is modelled as a wheeled inverted pendulum. Two cascaded PID controllers form the core of the balance and motion system:</p>
+          <div class="note"><strong>Inner loop: Balancing PID</strong><p>Takes the current tilt angle from the IMU and a tilt setpoint from the outer loop. Outputs a desired motor current, capped at a safe maximum. The duty cycle is then calculated from the motor armature equation, accounting for back-EMF, rather than relying on simple open-loop voltage control. This loop runs on a dedicated core of the ESP32 at a high fixed frequency.</p></div>
+          <div class="note"><strong>Outer loop: Velocity PID</strong><p>Takes a user-commanded velocity setpoint and the current wheel velocity from the encoder. Outputs a tilt angle setpoint for the inner loop. Setting the velocity setpoint to zero makes Grass stand still; non-zero values cause controlled forward or backward motion. Capping the maximum duty cycle was critical, as uncapped PWM caused repeated motor overheating during early testing.</p></div>
+          <p>The system was first tuned manually, then a full Simulink model of the inverted pendulum was built to estimate initial PID gains and loop speeds before final hardware tuning. The tilt estimation loop runs at double the PID rate to ensure sensor data is never stale when the control loop fires.</p>
+        </div>
+      </section>
 
-            <!-- Components / Electronics -->
-            <div style="margin-bottom: 50px;">
-                <h3 class="component-heading">Components & Circuit</h3>
-                <img src="assets/images/GrassCircuit.jpg" alt="Grass circuit" style="width: 100%; border: 1px solid var(--border); margin-bottom: 16px;">
-                <p class="component-text">The electronics were selected by first calculating the maximum torque needed at a significant tilt angle, then working outward from the motor spec to choose every other part. Budget was a hard constraint, with a target of under two hundred dollars for all components.</p>
+      <section class="block">
+        <h2>Firmware</h2>
+        <div class="body">
+          <p>The firmware runs on the dual-core ESP32 using FreeRTOS. The two cores are deliberately isolated to prevent timing interference:</p>
+          <div class="note"><strong>Core 0: Sensor and Communication</strong><p>An IMU task reads raw accelerometer and gyroscope data over SPI at a high fixed rate, applies scaling factors from the datasheet, and feeds the values into a Madgwick AHRS filter to produce a clean tilt angle estimate. A BLE server task handles all incoming command packets from the C# UI, parsing serial byte packets through a state machine to update PID coefficients, velocity setpoints, or trigger an e-stop.</p></div>
+          <div class="note"><strong>Core 1: PID and Motor Control</strong><p>A hardware timer fires via interrupt at a fixed rate, releasing a semaphore that wakes the PID task. The task reads encoder counts, computes wheel velocity through a double complementary filter to suppress noise spikes, then runs both PID loops using the FastPID integer-math library to minimise per-iteration delay. Motor direction and PWM are written to the motor controller, with a hard cutoff if tilt exceeds a safe threshold to protect hardware on a fall.</p></div>
+          <p>The IMU was initially connected over I2C, but motor noise caused repeated desyncing and sudden data shutdowns. Switching to SPI resolved both issues immediately. The Madgwick filter beta value was tuned to a low accelerometer weight and the onboard low-pass filter set to a cutoff around a hundred hertz, providing a smooth, low-latency tilt estimate that tracks slow tilts without reacting to vibration spikes.</p>
+        </div>
+      </section>
 
-                <table class="spec-table">
-                    <thead>
-                        <tr>
-                            <th>Module</th>
-                            <th>Component</th>
-                            <th>Key Specs</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>MCU</td>
-                            <td>ESP32 WROOM</td>
-                            <td>Dual-core processor, onboard Wi-Fi and BLE, many GPIO pins</td>
-                        </tr>
-                        <tr>
-                            <td>Motors and Encoders</td>
-                            <td>FIT0493 DC Gearmotor (x2)</td>
-                            <td>Rated at twelve volts with high stall torque and a high-resolution quadrature encoder</td>
-                        </tr>
-                        <tr>
-                            <td>Motor Controller</td>
-                            <td>DFR0601 Dual Channel</td>
-                            <td>High current rating, dual channel, twelve volt input</td>
-                        </tr>
-                        <tr>
-                            <td>IMU</td>
-                            <td>MPU-6500</td>
-                            <td>Accelerometer and gyroscope with onboard low-pass filter, SPI interface</td>
-                        </tr>
-                        <tr>
-                            <td>Battery</td>
-                            <td>3S LiPo, 5200 mAh</td>
-                            <td>Approximately twelve volt output, over twenty minutes of runtime</td>
-                        </tr>
-                        <tr>
-                            <td>Buck Converter</td>
-                            <td>LM2596</td>
-                            <td>Steps the battery voltage down to five volts for logic components</td>
-                        </tr>
-                    </tbody>
-                </table>
+      <section class="block">
+        <h2>Wireless User Interface</h2>
+        <div class="body">
+          <a class="drawing-link" href="assets/web/GrassUI.webp" title="Open full size"><img src="assets/web/GrassUI.webp" srcset="assets/web/GrassUI-800.webp 800w, assets/web/GrassUI.webp 1221w" sizes="(max-width: 960px) 100vw, 860px" width="1221" height="651" alt="User Interface" loading="lazy"></a>
+          <p>A custom C# WinForms application on a Windows PC acts as the BLE client. It scans for nearby BLE devices, pairs to the ESP32, and presents a virtual controller with directional buttons, a variable-speed slider, real-time PID tuning fields, a tilt-offset adjust, a sync button, and a large red E-Stop.</p>
+          <p>Commands are sent as plain UTF-8 strings with a leading command byte that tells the ESP32 what to do with the values that follow. BLE range exceeded the full length of the instrumentation lab with no measurable latency. Attempting to add a live telemetry chart overwhelmed the BLE stack and caused dangerous command lag, so it was removed in favour of stability.</p>
+        </div>
+      </section>
 
-                <p class="component-text" style="margin-top: 16px;">An emergency on/off switch is directly wired between the battery and all electronics and is accessible on the side of the chassis for a fast hardware-level disconnect. Hexagonal ventilation holes on the chassis allow airflow and visual monitoring of components without removing covers.</p>
-            </div>
+      <section class="block" id="process">
+        <h2>Reflection</h2>
+        <div class="body">
+          <h3>What Went Well</h3>
+          <p>The electronics and circuit design worked on the first try with no major iterations. Every component chosen met its rated specification. The mechanical chassis went through just one significant revision, and the BLE range far exceeded expectations, with Grass maintaining a stable connection from one end of the instrumentation lab to the other. Most importantly, the robot achieved all of its primary goals: self-balancing for over five minutes, forward and backward movement, impulse recovery, and wireless control.</p>
+          <h3>Challenges</h3>
+          <p>The motors were the largest source of problems. Two motors failed during testing: one overheated due to repeated high-speed direction reversals, and another had a brush burn out, causing significant delays waiting for replacements. Brushed DC gearmotors also introduced persistent backlash that the controller could not fully compensate for, resulting in small oscillations around the balance point. On the firmware side, I2C noise corruption from the motors required a full switch to SPI, and getting multiprocessing right on the ESP32, separating time-critical PID execution from sensing and BLE without priority inversions, took considerable experimentation. Trying to tune the PIDs by hand without a simulation cost several days of wasted effort before we built a Simulink model.</p>
+          <h3>What I Would Do Differently</h3>
+          <p>I would switch to higher rated and higher quality DC motors from the start. Using higher rated motors reduces the likelihood of brush burnout while higher quality motors reduce backlash and provide more symmetric response between the two wheels. I would also start with a Simulink model before touching hardware for any future control-theory project, as the simulation that saved us in the final week should have been the first step. On the firmware side, a more powerful MCU with additional cores would allow wireless data streaming without sacrificing control loop speed, removing the need for serial print workarounds during tuning. Finally, designing a PCB rather than using off-the-shelf modules would clean up wiring and reduce the overall chassis size.</p>
+        </div>
+      </section>
+    </div>
+    <nav class="next" aria-label="More projects">
+      <div class="wrap">
+        <p>Next project: <a href="CycloidalReducer.html">Cycloidal Reducer</a></p>
+        <a href="index.html#portfolio">All projects</a>
+      </div>
+    </nav>
+  </main>
 
-            <!-- Control Theory -->
-            <div style="margin-bottom: 50px;">
-                <h3 class="component-heading">Control Theory</h3>
-                <img src="assets/images/BipedBlockDiagram.png" alt="Cascaded PID block diagram" style="width: 100%; border: 1px solid var(--border); margin-bottom: 16px;">
-                <p class="component-text">The robot is modelled as a wheeled inverted pendulum. Two cascaded PID controllers form the core of the balance and motion system:</p>
-
-                <div class="callout" style="margin-top: 16px;">
-                    <strong>Inner loop: Balancing PID</strong>
-                    Takes the current tilt angle from the IMU and a tilt setpoint from the outer loop. Outputs a desired motor current, capped at a safe maximum. The duty cycle is then calculated from the motor armature equation, accounting for back-EMF, rather than relying on simple open-loop voltage control. This loop runs on a dedicated core of the ESP32 at a high fixed frequency.
-                </div>
-
-                <div class="callout">
-                    <strong>Outer loop: Velocity PID</strong>
-                    Takes a user-commanded velocity setpoint and the current wheel velocity from the encoder. Outputs a tilt angle setpoint for the inner loop. Setting the velocity setpoint to zero makes Grass stand still; non-zero values cause controlled forward or backward motion. Capping the maximum duty cycle was critical, as uncapped PWM caused repeated motor overheating during early testing.
-                </div>
-
-                <p class="component-text">The system was first tuned manually, then a full Simulink model of the inverted pendulum was built to estimate initial PID gains and loop speeds before final hardware tuning. The tilt estimation loop runs at double the PID rate to ensure sensor data is never stale when the control loop fires.</p>
-            </div>
-
-            <!-- Firmware -->
-            <div style="margin-bottom: 50px;">
-                <h3 class="component-heading">Firmware</h3>
-                <p class="component-text">The firmware runs on the dual-core ESP32 using FreeRTOS. The two cores are deliberately isolated to prevent timing interference:</p>
-
-                <div class="callout">
-                    <strong>Core 0: Sensor and Communication</strong>
-                    An IMU task reads raw accelerometer and gyroscope data over SPI at a high fixed rate, applies scaling factors from the datasheet, and feeds the values into a Madgwick AHRS filter to produce a clean tilt angle estimate. A BLE server task handles all incoming command packets from the C# UI, parsing serial byte packets through a state machine to update PID coefficients, velocity setpoints, or trigger an e-stop.
-                </div>
-
-                <div class="callout">
-                    <strong>Core 1: PID and Motor Control</strong>
-                    A hardware timer fires via interrupt at a fixed rate, releasing a semaphore that wakes the PID task. The task reads encoder counts, computes wheel velocity through a double complementary filter to suppress noise spikes, then runs both PID loops using the FastPID integer-math library to minimise per-iteration delay. Motor direction and PWM are written to the motor controller, with a hard cutoff if tilt exceeds a safe threshold to protect hardware on a fall.
-                </div>
-
-                <p class="component-text">The IMU was initially connected over I2C, but motor noise caused repeated desyncing and sudden data shutdowns. Switching to SPI resolved both issues immediately. The Madgwick filter beta value was tuned to a low accelerometer weight and the onboard low-pass filter set to a cutoff around a hundred hertz, providing a smooth, low-latency tilt estimate that tracks slow tilts without reacting to vibration spikes.</p>
-            </div>
-
-            <!-- Wireless UI -->
-            <div style="margin-bottom: 50px;">
-                <h3 class="component-heading">Wireless User Interface</h3>
-                <img src="assets/images/GrassUI.jpg" alt="User Interface" style="width: 100%; border: 1px solid var(--border); margin-bottom: 16px;">
-                <p class="component-text">A custom C# WinForms application on a Windows PC acts as the BLE client. It scans for nearby BLE devices, pairs to the ESP32, and presents a virtual controller with directional buttons, a variable-speed slider, real-time PID tuning fields, a tilt-offset adjust, a sync button, and a large red E-Stop.</p>
-                <p class="component-text" style="margin-top: 12px;">Commands are sent as plain UTF-8 strings with a leading command byte that tells the ESP32 what to do with the values that follow. BLE range exceeded the full length of the instrumentation lab with no measurable latency. Attempting to add a live telemetry chart overwhelmed the BLE stack and caused dangerous command lag, so it was removed in favour of stability.</p>
-            </div>
-
-        </section>
-
-        <!-- Reflection -->
-        <section id="process">
-            <div class="section-rule"><h2 class="block_title">Reflection</h2></div>
-
-            <div class="step">
-                <div class="step-num">✦</div>
-                <div class="step-body">
-                    <h4>What Went Well</h4>
-                    <p>The electronics and circuit design worked on the first try with no major iterations. Every component chosen met its rated specification. The mechanical chassis went through just one significant revision, and the BLE range far exceeded expectations, with Grass maintaining a stable connection from one end of the instrumentation lab to the other. Most importantly, the robot achieved all of its primary goals: self-balancing for over five minutes, forward and backward movement, impulse recovery, and wireless control.</p>
-                </div>
-            </div>
-
-            <div class="step" style="margin-top: 30px;">
-                <div class="step-num">✦</div>
-                <div class="step-body">
-                    <h4>Challenges</h4>
-                    <p>The motors were the largest source of problems. Two motors failed during testing: one overheated due to repeated high-speed direction reversals, and another had a brush burn out, causing significant delays waiting for replacements. Brushed DC gearmotors also introduced persistent backlash that the controller could not fully compensate for, resulting in small oscillations around the balance point. On the firmware side, I2C noise corruption from the motors required a full switch to SPI, and getting multiprocessing right on the ESP32, separating time-critical PID execution from sensing and BLE without priority inversions, took considerable experimentation. Trying to tune the PIDs by hand without a simulation cost several days of wasted effort before we built a Simulink model.</p>
-                </div>
-            </div>
-
-            <div class="step" style="margin-top: 30px;">
-                <div class="step-num">✦</div>
-                <div class="step-body">
-                    <h4>What I Would Do Differently</h4>
-                    <p>I would switch to higher rated and higher quality DC motors from the start. Using higher rated motors reduces the likelihood of brush burnout while higher quality motors reduce backlash and provide more symmetric response between the two wheels. I would also start with a Simulink model before touching hardware for any future control-theory project, as the simulation that saved us in the final week should have been the first step. On the firmware side, a more powerful MCU with additional cores would allow wireless data streaming without sacrificing control loop speed, removing the need for serial print workarounds during tuning. Finally, designing a PCB rather than using off-the-shelf modules would clean up wiring and reduce the overall chassis size.</p>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- CTA -->
-        <section id="cta">
-            <a href="index.html#portfolio" class="btn-outline">← Back to all projects</a>
-        </section>
-
-    </div><!-- /content -->
-
-    <footer>
-        &copy; 2026 Dominic Nguyen
-    </footer>
-
+  <footer class="site-foot on-green">
+    <div class="wrap">
+      <p>&copy; 2026 Dominic Nguyen</p>
+      <ul>
+        <li><a href="mailto:DominicNguyen817@gmail.com">Email</a></li>
+        <li><a href="https://instagram.com/dominicnguyn">Instagram</a></li>
+        <li><a href="https://linkedin.com/in/dominicn17">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
